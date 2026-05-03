@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>АгроТранс | Перевозка сельхозтехники по России и СНГ</title>
+    <meta name="description" content="Профессиональная перевозка сельскохозяйственной техники: комбайны, тракторы, сеялки, опрыскиватели. Свой автопарк, страхование, GPS-мониторинг.">
+    <meta name="keywords" content="перевозка сельхозтехники, доставка комбайнов, транспортировка тракторов, перевозка негабаритных грузов">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+</head>
+<body>
+    <!-- Навигация -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo">
+                    <span class="logo-text">АгроТранс</span>
+                </a>
+                
+                <ul class="nav-menu">
+                    <li><a href="#about" class="nav-link">О компании</a></li>
+                    <li><a href="#services" class="nav-link">Услуги</a></li>
+                    <li><a href="#transport-types" class="nav-link">Мы перевозим</a></li>
+                    <li><a href="#fleet" class="nav-link">Автопарк</a></li>
+                    <li><a href="#trucks" class="nav-link">Тягачи</a></li>
+                    <li><a href="#cases" class="nav-link">Кейсы</a></li>
+                    <li><a href="#contact" class="nav-link">Контакты</a></li>
+                </ul>
+                
+                <div class="nav-contact">
+                    <a href="tel:+78001234567" class="phone-link">
+                        <i class="fas fa-phone"></i>
+                        <span>+7 800 123-45-67</span>
+                    </a>
+                </div>
+                
+                <button class="menu-toggle" aria-label="Открыть меню">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Герой-секция с фоном -->
+    <section class="hero" style="background-image: url('images/hero/combine-hero.jpg');">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Перевозка сельскохозяйственной техники по всей России</h1>
+                <p class="hero-subtitle">Аккуратная и надёжная доставка сельхозтехники — от компактных тракторов до крупногабаритных комбайнов. Работаем по России и СНГ с использованием собственного автопарка.</p>
+                <div class="hero-actions">
+                    <a href="#contact" class="btn btn-primary">Заказать перевозку</a>
+                    <a href="#contact" class="btn btn-secondary">Рассчитать стоимость</a>
+                </div>
+                <div class="hero-features">
+                    <div class="feature-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Свой автопарк тралов</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Страхование грузов</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>GPS-мониторинг</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- О компании -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">О компании</h2>
+                    <p><strong>АгроТранс</strong> — современная транспортная компания, специализирующаяся на перевозке сельскохозяйственной техники. Мы работаем на рынке более 10 лет, выполнив сотни успешных проектов по доставке негабаритных грузов по всей России и странам СНГ.</p>
+                    <p>Наша задача — обеспечить спокойную и своевременную доставку вашей техники, взяв на себя всю организационную часть: от разработки маршрута до оформления разрешительных документов.</p>
+                    
+                    <div class="about-stats">
+                        <div class="stat scroll-animate">
+                            <div class="stat-number" data-count="10">0</div>
+                            <div class="stat-label">лет опыта</div>
+                        </div>
+                        <div class="stat scroll-animate">
+                            <div class="stat-number" data-count="500">0</div>
+                            <div class="stat-label">успешных перевозок</div>
+                        </div>
+                        <div class="stat scroll-animate">
+                            <div class="stat-number" data-count="89">0</div>
+                            <div class="stat-label">регионов РФ</div>
+                        </div>
+                        <div class="stat scroll-animate">
+                            <div class="stat-number" data-count="25">0</div>
+                            <div class="stat-label">единиц техники</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="images/company/company-team.jpg" alt="Наша команда" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Дополнительные услуги -->
+    <section id="services" class="additional-services" style="background-image: url('images/services/services-bg.jpg');">
+        <div class="container">
+            <h2 class="section-title">Дополнительные услуги</h2>
+            <p class="section-subtitle">Мы берём на себя все организационные задачи для вашего удобства</p>
+            
+            <div class="services-cards">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-route"></i>
+                    </div>
+                    <h3>Расчёт маршрута</h3>
+                    <p>Оптимизация логистики с учётом габаритов груза, дорожных условий и разрешительных требований. Разрабатываем оптимальный маршрут для минимизации времени и затрат.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <h3>Оформление разрешений</h3>
+                    <p>Полный пакет документов для перевозки негабаритных и тяжеловесных грузов по территории РФ и СНГ. Согласование с контролирующими органами.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-car-side"></i>
+                    </div>
+                    <h3>Сопровождение ГИБДД</h3>
+                    <p>Организация сопровождения автомобилями прикрытия и согласование с контролирующими органами. Обеспечение безопасного проезда по сложным участкам.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Почему выбирают нас (переделанный дизайн) -->
+    <section class="why-us" style="background-image: url('images/why-us/why-choose-us-bg.jpg');">
+        <div class="container">
+            <div class="why-us-content">
+                <div class="why-us-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-truck-moving"></i>
+                        <p>Наш автопарк в работе</p>
+                    </div>
+                </div>
+                <div class="why-us-text">
+                    <h2 class="section-title">Почему клиенты выбирают нас</h2>
+                    
+                    <div class="benefits-list">
+                        <div class="benefit-item">
+                            <div class="benefit-number">01</div>
+                            <div class="benefit-content">
+                                <h3>Собственный автопарк</h3>
+                                <p>Тралы грузоподъёмностью до 60 тонн, специально оборудованные для перевозки сельхозтехники. Все транспортные средства проходят регулярное техническое обслуживание.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="benefit-item">
+                            <div class="benefit-number">02</div>
+                            <div class="benefit-content">
+                                <h3>Оформление разрешений</h3>
+                                <p>Полный комплект документов для перевозки негабаритных и тяжеловесных грузов. Мы берём на себя все бюрократические процедуры и согласования с контролирующими органами.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="benefit-item">
+                            <div class="benefit-number">03</div>
+                            <div class="benefit-content">
+                                <h3>Страхование грузов</h3>
+                                <p>Финансовая защита вашей техники на всех этапах перевозки. Страховой полис на сумму до 50 миллионов рублей по желанию клиента.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="benefit-item">
+                            <div class="benefit-number">04</div>
+                            <div class="benefit-content">
+                                <h3>GPS-контроль 24/7</h3>
+                                <p>Круглосуточный мониторинг движения транспорта. Вы можете отслеживать местоположение вашего груза в реальном времени через личный кабинет.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Мы перевозим (шахматный порядок с фонами) -->
+    <section id="transport-types" class="transport-types">
+        <!-- Комбайны -->
+        <div class="transport-row" style="background-image: url('images/transport-types/combine-bg.jpg');">
+            <div class="container">
+                <div class="transport-content left">
+                    <h3>Комбайны</h3>
+                    <p>Организуем перевозку зерноуборочных, кормоуборочных и специализированных комбайнов. Гарантируем безопасную погрузку, грамотную фиксацию и контроль на протяжении всего пути.</p>
+                    <ul class="transport-features">
+                        <li>Зерноуборочные, кормоуборочные, свеклоуборочные</li>
+                        <li>Вес: до 25 тонн</li>
+                        <li>Габариты: до 4.5 × 3.8 × 4.1 м</li>
+                        <li>Специальные крепления для защиты</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Тракторы -->
+        <div class="transport-row" style="background-image: url('images/transport-types/tractor-bg.jpg');">
+            <div class="container">
+                <div class="transport-content right">
+                    <h3>Тракторы</h3>
+                    <p>Доставляем колёсные и гусеничные тракторы разных размеров. Подбираем оптимальный трал под вес и габариты техники, обеспечивая максимальную безопасность при транспортировке.</p>
+                    <ul class="transport-features">
+                        <li>Колёсные и гусеничные модели</li>
+                        <li>Вес: до 40 тонн</li>
+                        <li>Тяжёлые промышленные тракторы</li>
+                        <li>Низкорамные тралы для удобной погрузки</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Опрыскиватели -->
+        <div class="transport-row" style="background-image: url('images/transport-types/sprayer-bg.jpg');">
+            <div class="container">
+                <div class="transport-content left">
+                    <h3>Опрыскиватели</h3>
+                    <p>Транспортируем прицепные и самоходные опрыскиватели, учитывая особенности их массы и ширины. Обеспечиваем защиту хрупких элементов конструкции.</p>
+                    <ul class="transport-features">
+                        <li>Прицепные и самоходные системы</li>
+                        <li>Ширина захвата: до 36 метров</li>
+                        <li>Защита распылителей и насосов</li>
+                        <li>Специальные упаковочные материалы</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Сеялки и культиваторы -->
+        <div class="transport-row" style="background-image: url('images/transport-types/seeder-bg.jpg');">
+            <div class="container">
+                <div class="transport-content right">
+                    <h3>Сеялки и культиваторы</h3>
+                    <p>Работаем с широкозахватными агрегатами до 15 метров. При необходимости организуем частичное снятие секций для соблюдения норм габарита и безопасной транспортировки.</p>
+                    <ul class="transport-features">
+                        <li>Широкозахватные сеялки прямого посева</li>
+                        <li>Длина: до 15 метров</li>
+                        <li>Частичная разборка для транспортировки</li>
+                        <li>Культиваторы и бороны всех типов</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Погрузчики -->
+        <div class="transport-row" style="background-image: url('images/transport-types/loader-bg.jpg');">
+            <div class="container">
+                <div class="transport-content left">
+                    <h3>Погрузчики</h3>
+                    <p>Осуществляем доставку фронтальных, телескопических погрузчиков и экскаваторов-погрузчиков. Специальные тралы с низкой погрузочной высотой.</p>
+                    <ul class="transport-features">
+                        <li>Фронтальные и телескопические модели</li>
+                        <li>Экскаваторы-погрузчики</li>
+                        <li>Вес: до 20 тонн</li>
+                        <li>Низкая погрузочная высота</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Навесное оборудование -->
+        <div class="transport-row" style="background-image: url('images/transport-types/equipment-bg.jpg');">
+            <div class="container">
+                <div class="transport-content right">
+                    <h3>Навесное оборудование</h3>
+                    <p>Транспортировка плугов, борон, катков, разбрасывателей и других сельхозорудий. Специальные крепления для защиты от повреждений в пути.</p>
+                    <ul class="transport-features">
+                        <li>Плуги, бороны, катки всех типов</li>
+                        <li>Разбрасыватели удобрений</li>
+                        <li>Специальные крепления</li>
+                        <li>Многоуровневая погрузка</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Автопарк -->
+    <section id="fleet" class="fleet">
+        <div class="container">
+            <h2 class="section-title">Автопарк</h2>
+            <p class="section-subtitle">Современные низкорамные платформы и тягачи грузоподъёмностью до 60 тонн</p>
+            
+            <div class="fleet-content">
+                <div class="fleet-item">
+                    <div class="fleet-image">
+                        <img src="images/fleet/lowboy-trailer.jpg" alt="Низкорамный трал" loading="lazy">
+                    </div>
+                    <div class="fleet-text">
+                        <h3>Низкорамные тралы</h3>
+                        <p>Для перевозки крупной сельхозтехники с заниженной высотой погрузки. Идеален для комбайнов и тракторов с высоким клиренсом.</p>
+                        <div class="fleet-specs">
+                            <div class="spec">
+                                <span class="spec-label">Грузоподъёмность:</span>
+                                <span class="spec-value">40-60 тонн</span>
+                            </div>
+                            <div class="spec">
+                                <span class="spec-label">Размер платформы:</span>
+                                <span class="spec-value">12-18 × 3.2 м</span>
+                            </div>
+                            <div class="spec">
+                                <span class="spec-label">Высота погрузки:</span>
+                                <span class="spec-value">0.9-1.1 м</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="fleet-item reverse">
+                    <div class="fleet-text">
+                        <h3>Раздвижные платформы</h3>
+                        <p>Телескопическая конструкция для перевозки длинномерной техники. Регулируемая длина от 6 до 15 метров.</p>
+                        <div class="fleet-specs">
+                            <div class="spec">
+                                <span class="spec-label">Грузоподъёмность:</span>
+                                <span class="spec-value">25-40 тонн</span>
+                            </div>
+                            <div class="spec">
+                                <span class="spec-label">Длина платформы:</span>
+                                <span class="spec-value">6-15 м (регулируемая)</span>
+                            </div>
+                            <div class="spec">
+                                <span class="spec-label">Регулировка:</span>
+                                <span class="spec-value">Гидравлическая</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="fleet-image">
+                        <img src="images/fleet/extendable-trailer.jpg" alt="Раздвижная платформа" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Тягачи (фоновые изображения) -->
+    <section id="trucks" class="trucks">
+        <!-- MAN -->
+        <div class="truck-section" style="background-image: url('images/trucks/man-truck-bg.jpg');">
+            <div class="container">
+                <div class="truck-content">
+                    <h3>MAN TGX</h3>
+                    <p>Мощный немецкий тягач с двигателем 520 л.с. и системой активной безопасности. Идеален для дальних перевозок по сложным маршрутам.</p>
+                    <div class="truck-specs">
+                        <div class="spec">
+                            <i class="fas fa-horse-head"></i>
+                            <span>Мощность: 520 л.с.</span>
+                        </div>
+                        <div class="spec">
+                            <i class="fas fa-leaf"></i>
+                            <span>Экокласс: Euro 6</span>
+                        </div>
+                        <div class="spec">
+                            <i class="fas fa-cogs"></i>
+                            <span>Колёсная формула: 6×4</span>
+                        </div>
+                        <div class="spec">
+                            <i class="fas fa-gas-pump"></i>
+                            <span>Расход: 28-32 л/100км</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Volvo -->
+        <div class="truck-section" style="background-image: url('images/trucks/volvo-truck-bg.jpg');">
+            <div class="container">
+                <div class="truck-content right">
+                    <h3>Volvo FH</h3>
+                    <p>Шведский тягач премиум-класса с двигателем 540 л.с. Комфортная кабина для дальнобойщиков и передовые системы безопасности.</p>
+                    <div class="truck-specs">
+                        <div class="spec">
+                            <i class="fas fa-horse-head"></i>
+                            <span>Мощность: 540 л.с.</span>
+                        </div>
+                        <div class="spec">
+                            <i class="fas fa-leaf"></i>
+                            <span>Экокласс: Euro 6</span>
+                        </div>
+                        <div class="spec">
+                            <i class="fas fa-cogs"></i>
+                            <span>Колёсная формула: 6×4</span>
+                        </div>
+                        <div class="spec">
+                            <i class="fas fa-tachometer-alt"></i>
+                            <span>Крутящий момент: 2600 Нм</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Scania -->
+        <div class="truck-section" style="background-image: url('images/trucks/scania-truck-bg.jpg');">
+            <div class="container">
+                <div class="truck-content">
+                    <h3>Scania R-series</h3>
+                    <p>Экономичный и надёжный шведский тягач с оптимальным расходом топлива. Отличный выбор для регулярных перевозок на средние расстояния.</p>
+                    <div class="truck-specs">
+                        <div class="spec">
+                            <i class="fas fa-horse-head"></i>
+                            <span>Мощность: 500 л.с.</span>
+                        </div>
+                        <div class="spec">
+                            <i class="fas fa-leaf"></i>
+                            <span>Экокласс: Euro 6</span>
+                        </div>
+                        <div class="spec">
+                            <i class="fas fa-cogs"></i>
+                            <span>Колёсная формула: 6×4</span>
+                        </div>
+                        <div class="spec">
+                            <i class="fas fa-gas-pump"></i>
+                            <span>Расход: 26-30 л/100км</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Кейсы -->
+    <section id="cases" class="cases">
+        <div class="container">
+            <h2 class="section-title">Кейсы</h2>
+            <p class="section-subtitle">Примеры выполненных перевозок сельхозтехники</p>
+            
+            <div class="cases-grid">
+                <div class="case-card">
+                    <div class="case-image">
+                        <img src="images/cases/case-1.jpg" alt="Перевозка комбайна John Deere" loading="lazy">
+                    </div>
+                    <div class="case-content">
+                        <h3>Перевозка зерноуборочного комбайна John Deere S690</h3>
+                        <div class="case-details">
+                            <div class="detail">
+                                <span class="detail-label">Маршрут</span>
+                                <span class="detail-value">Воронеж → Краснодар</span>
+                            </div>
+                            <div class="detail">
+                                <span class="detail-label">Техника</span>
+                                <span class="detail-value">Комбайн John Deere S690</span>
+                            </div>
+                            <div class="detail">
+                                <span class="detail-label">Вес и габариты</span>
+                                <span class="detail-value">18 т, 4.2 × 3.8 × 4.1 м</span>
+                            </div>
+                            <div class="detail">
+                                <span class="detail-label">Срок</span>
+                                <span class="detail-value">3 дня</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="case-card">
+                    <div class="case-image">
+                        <img src="images/cases/case-2.jpg" alt="Перевозка гусеничных тракторов" loading="lazy">
+                    </div>
+                    <div class="case-content">
+                        <h3>Перевозка гусеничных тракторов Challenger MT775</h3>
+                        <div class="case-details">
+                            <div class="detail">
+                                <span class="detail-label">Маршрут</span>
+                                <span class="detail-value">Екатеринбург → Омск</span>
+                            </div>
+                            <div class="detail">
+                                <span class="detail-label">Техника</span>
+                                <span class="detail-value">2 трактора Challenger MT775</span>
+                            </div>
+                            <div class="detail">
+                                <span class="detail-label">Вес и габариты</span>
+                                <span class="detail-value">22 т каждый, 7.2 × 3.5 × 3.9 м</span>
+                            </div>
+                            <div class="detail">
+                                <span class="detail-label">Срок</span>
+                                <span class="detail-value">4 дня</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h2 class="section-title">Контакты</h2>
+                    <p class="contact-subtitle">Готовы выполнить перевозку вашей техники. Оставьте заявку — мы рассчитаем стоимость в течение 10–15 минут.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Телефон</h4>
+                                <a href="tel:+78001234567">+7 800 123-45-67</a>
+                                <p>Бесплатный звонок по России, круглосуточно</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Email</h4>
+                                <a href="mailto:info@agrotrans.ru">info@agrotrans.ru</a>
+                                <p>Для коммерческих предложений и вопросов</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Адрес</h4>
+                                <p>г. Москва, ул. Транспортная, д. 15, офис 304</p>
+                                <p>Пн-Пт: 9:00-18:00, Сб-Вс: по записи</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-social">
+                        <h4>Напишите нам</h4>
+                        <div class="social-buttons">
+                            <a href="https://wa.me/78001234567" class="social-btn whatsapp" target="_blank">
+                                <i class="fab fa-whatsapp"></i>
+                                WhatsApp
+                            </a>
+                            <a href="https://t.me/agrotrans" class="social-btn telegram" target="_blank">
+                                <i class="fab fa-telegram"></i>
+                                Telegram
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Оставить заявку</h3>
+                    <p>Заполните форму, и наш менеджер свяжется с вами для уточнения деталей</p>
+                    
+                    <form class="contact-form-main">
+                        <div class="form-group">
+                            <input type="text" class="form-input" placeholder="Ваше имя *" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="tel" class="form-input" placeholder="Ваш телефон *" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" class="form-input" placeholder="Email">
+                        </div>
+                        
+                        <div class="form-group">
+                            <select class="form-select">
+                                <option value="" disabled selected>Тип техники</option>
+                                <option value="combine">Комбайн</option>
+                                <option value="tractor">Трактор</option>
+                                <option value="sprayer">Опрыскиватель</option>
+                                <option value="seeder">Сеялка</option>
+                                <option value="loader">Погрузчик</option>
+                                <option value="other">Другое</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea class="form-textarea" placeholder="Описание техники и маршрута (откуда - куда)" rows="4"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <i class="fas fa-paper-plane"></i>
+                            Отправить заявку
+                        </button>
+                        
+                        <p class="form-note">Нажимая кнопку, вы соглашаетесь с политикой обработки персональных данных</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="#" class="logo">
+                        <span class="logo-text">АгроТранс</span>
+                    </a>
+                    <p class="footer-description">Профессиональная перевозка сельскохозяйственной техники по России и СНГ. Собственный автопарк, страховка, полный пакет документов.</p>
+                    <div class="footer-legal">
+                        <p>ОГРН 1234567890123</p>
+                        <p>ИНН 1234567890</p>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Компания</h4>
+                        <ul>
+                            <li><a href="#about">О нас</a></li>
+                            <li><a href="#services">Услуги</a></li>
+                            <li><a href="#transport-types">Мы перевозим</a></li>
+                            <li><a href="#fleet">Автопарк</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4>Контакты</h4>
+                        <ul>
+                            <li><a href="tel:+78001234567">+7 800 123-45-67</a></li>
+                            <li><a href="mailto:info@agrotrans.ru">info@agrotrans.ru</a></li>
+                            <li><a href="#contact">Адрес и реквизиты</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4>Документы</h4>
+                        <ul>
+                            <li><a href="#">Лицензии и сертификаты</a></li>
+                            <li><a href="#">Договор перевозки</a></li>
+                            <li><a href="#">Политика конфиденциальности</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2023 ООО «АгроТранс». Все права защищены.</p>
+                <p>Перевозка сельскохозяйственной техники по России и странам СНГ</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/form.js"></script>
+</body>
+</html>

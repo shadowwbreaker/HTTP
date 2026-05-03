@@ -1,0 +1,26 @@
+{
+  "name": "ai-website-builder-load-test",
+  "version": "1.0.0",
+  "description": "Load testing suite for AI Website Builder platform",
+  "main": "loadTest.js",
+  "scripts": {
+    "test": "node loadTest.js",
+    "test:small": "node loadTest.js 10 2",
+    "test:medium": "node loadTest.js 50 3",
+    "test:large": "node loadTest.js 100 5",
+    "test:xlarge": "node loadTest.js 200 10"
+  },
+  "dependencies": {
+    "axios": "^1.6.2",
+    "uuid": "^9.0.1"
+  },
+  "keywords": [
+    "load-testing",
+    "performance",
+    "ai",
+    "website-builder",
+    "stress-test"
+  ],
+  "author": "AI Website Builder Team",
+  "license": "MIT"
+}

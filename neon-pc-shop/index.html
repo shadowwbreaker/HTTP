@@ -1,0 +1,1043 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuantumPC - Профессиональные игровые компьютеры</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css" />
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <!-- Навигация -->
+    <header id="header" class="site-header py-3 px-3 px-lg-5 position-absolute top-0 start-0 w-100 z-1">
+        <div class="container-fluid">
+            <div class="row">
+                <nav class="navbar navbar-expand-lg">
+                    <button class="navbar-toggler d-flex d-lg-none order-3 p-0 border-0 shadow-none" type="button"
+                        data-bs-toggle="offcanvas" data-bs-target="#bdNavbar" aria-controls="bdNavbar"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                        <svg class="navbar-icon text-white" width="30" height="30">
+                            <use xlink:href="#navbar-icon"></use>
+                        </svg>
+                    </button>
+                    <a href="index.html" class="navbar-brand order-2 order-lg-2 d-flex d-lg-none">
+                        <img src="images/logo/logo-main.png" alt="QuantumPC">
+                    </a>
+                    <div class="offcanvas offcanvas-end bg-black order-3" tabindex="-1" id="bdNavbar"
+                        aria-labelledby="bdNavbarOffcanvasLabel">
+                        <div class="offcanvas-body align-items-center">
+                            <div class="offcanvas-header p-0 py-4 ms-2">
+                                <button type="button" class="btn-close btn-close-white shadow-none"
+                                    data-bs-dismiss="offcanvas" aria-label="Close" data-bs-target="#bdNavbar"></button>
+                            </div>
+                            <div class="col-md-2 d-flex">
+                                <a href="index.html" class="navbar-brand order-2 order-lg-2 d-none d-lg-flex">
+                                    <img src="images/logo/logo-main.png" alt="QuantumPC">
+                                </a>
+                            </div>
+                            <div class="col-md-5 offset-lg-2">
+                                <div class="navbar-collapse order-1 order-lg-1 ms-3 ms-lg-0" id="navbarMenu">
+                                    <ul class="navbar-nav d-flex justify-content-center">
+                                        <li class="nav-item me-4">
+                                            <a class="nav-link nav-link-ltr text-white pb-1 pe-0"
+                                                href="#home">Главная</a>
+                                        </li>
+                                        <li class="nav-item me-4">
+                                            <a class="nav-link nav-link-ltr text-white pb-1 pe-0"
+                                                href="#about">О компании</a>
+                                        </li>
+                                        <li class="nav-item me-4">
+                                            <a class="nav-link nav-link-ltr text-white pb-1 pe-0"
+                                                href="#products">Сборки</a>
+                                        </li>
+                                        <li class="nav-item me-4">
+                                            <a class="nav-link nav-link-ltr text-white pb-1 pe-0"
+                                                href="#configurator">Конфигуратор</a>
+                                        </li>
+                                        <li class="nav-item me-4">
+                                            <a class="nav-link nav-link-ltr text-white pb-1 pe-0"
+                                                href="#guarantee">Гарантия</a>
+                                        </li>
+                                        <li class="nav-item me-4">
+                                            <a class="nav-link nav-link-ltr text-white pb-1 pe-0"
+                                                href="#contacts">Контакты</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col-md-3">
+                                <ul
+                                    class="user-items list-unstyled d-none d-lg-flex justify-content-end align-items-center order-3 flex-grow-1 gap-4 m-0">
+                                    <li>
+                                        <a href="#" class="search-button">
+                                            <svg class="text-white search" width="20" height="20">
+                                                <use xlink:href="#search"></use>
+                                            </svg>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasCart"
+                                            aria-controls="offcanvasCart">
+                                            <svg class="text-white cart" width="20" height="20">
+                                                <use xlink:href="#cart"></use>
+                                            </svg>
+                                            <span class="badge bg-primary rounded-circle position-absolute top-0 start-100 translate-middle pt-2">0</span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#">
+                                            <svg class="text-white man" width="20" height="20">
+                                                <use xlink:href="#man"></use>
+                                            </svg>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Главная -->
+    <main id="home" class="billboard">
+        <div class="position-relative"
+            style="background: url('images/backgrounds/main-bg.jpg'); background-size: cover; background-repeat: no-repeat; background-position: center; height: 100vh;">
+            <div class="container">
+                <div class="offset-2 position-absolute top-50 start-0 translate-middle-y">
+                    <p class="fs-2 text-white">до 30% скидка</p>
+                    <h2 class="display-1 text-white fw-medium mt-3">Лучшие игровые <br> компьютеры</h2>
+                    <a href="#products" class="ui-btn mt-3">
+                        <span>Смотреть сборки</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Коллекции -->
+    <section id="collection">
+        <div class="container-fluid">
+            <div class="row mt-4">
+                <div class="col-lg-6 ps-lg-0">
+                    <div class="position-relative img-fluid"
+                        style=" background: url(images/products/pc-gaming-pro.jpg);background-size: cover; background-repeat: no-repeat; background-position: center; height: 80vh;">
+                        <div class="text position-absolute text-center m-auto w-100 top-50 bg-white bg-opacity-10 py-5">
+                            <h3 class="display-4 fw-medium text-white mb-3">Лучшие предложения</h3>
+                            <p class="fs-3 text-white">До 45% скидка на игровые ПК</p>
+                            <div>
+                                <a href="#products" class="ui-btn mt-3">
+                                    <span>Купить сейчас</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 pe-lg-0">
+                    <div class="position-relative img-fluid"
+                        style="background: url(images/products/pc-streaming.jpg);background-size: cover; background-repeat: no-repeat; background-position: center; height: 80vh;">
+                        <div class="text position-absolute text-center m-auto w-100 top-50 bg-white bg-opacity-10 py-5">
+                            <h3 class="display-4 fw-medium text-white mb-3">Хиты продаж</h3>
+                            <p class="fs-3 text-white">Цены от 100 000 ₽</p>
+                            <div>
+                                <a href="#products" class="ui-btn mt-3">
+                                    <span>Купить сейчас</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Новые поступления -->
+    <section id="new-arrivals" class="position-relative padding-medium">
+        <div class="container-fluid">
+            <div class="d-block d-md-flex justify-content-between align-items-center mb-4">
+                <h3 class="display-5 fw-medium">НОВЫЕ ПОСТУПЛЕНИЯ</h3>
+                <div><a href="#products" class="ui-btn">СМОТРЕТЬ ВСЕ</a></div>
+            </div>
+            <div class="swiper mySwiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="card-modern">
+                            <div class="content">
+                                <img src="images/products/item8.jpg" alt="Quantum Gamer Pro" class="img-fluid">
+                                <h5 class="item-name">Quantum Gamer Pro</h5>
+                                <p class="item-specs">RTX 4070 Ti, Intel i7-13700K, 32GB DDR5</p>
+                                <div class="d-flex justify-content-between align-items-center mt-3">
+                                    <h5 class="money fw-bold">145 000 ₽</h5>
+                                    <button class="btn-glow">В корзину</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="card-modern">
+                            <div class="content">
+                                <img src="images/products/item4.jpg" alt="Stream Master" class="img-fluid">
+                                <h5 class="item-name">Stream Master</h5>
+                                <p class="item-specs">RTX 4080, Intel i9-13900K, 64GB DDR5</p>
+                                <div class="d-flex justify-content-between align-items-center mt-3">
+                                    <h5 class="money fw-bold">195 000 ₽</h5>
+                                    <button class="btn-glow">В корзину</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="card-modern">
+                            <div class="content">
+                                <img src="images/products/item3.jpg" alt="Quantum Force X" class="img-fluid">
+                                <h5 class="item-name">Quantum Force X</h5>
+                                <p class="item-specs">RTX 4090, Intel i9-14900K, 128GB DDR5</p>
+                                <div class="d-flex justify-content-between align-items-center mt-3">
+                                    <h5 class="money fw-bold">285 000 ₽</h5>
+                                    <button class="btn-glow">В корзину</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="card-modern">
+                            <div class="content">
+                                <img src="images/products/item6.jpg" alt="Neon Starter" class="img-fluid">
+                                <h5 class="item-name">Neon Starter</h5>
+                                <p class="item-specs">RTX 4060, Intel i5-13600K, 16GB DDR5</p>
+                                <div class="d-flex justify-content-between align-items-center mt-3">
+                                    <h5 class="money fw-bold">89 000 ₽</h5>
+                                    <button class="btn-glow">В корзину</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination new-arrival-pagination position-relative d-block d-lg-none mt-4"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- О компании -->
+    <section id="about" class="padding-medium position-relative">
+        <!-- Анимированный фон -->
+        <div class="about-bg-animation">
+            <div id="triangle">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+                    <g id="Layer_1-2" data-name="Layer 1">
+                        <polygon class="cls-1" points="200 100 300 300 100 300 200 100"/>
+                        <polygon class="cls-2" points="200 150 275 300 125 300 200 150"/>
+                        <polygon class="cls-3" points="200 200 250 300 150 300 200 200"/>
+                    </g>
+                </svg>
+            </div>
+        </div>
+        
+        <div class="container">
+            <h2 class="section-title text-center mb-5">
+                <span class="title-decor">О КОМПАНИИ</span>
+                <span class="neon-text">QUANTUMPC</span>
+            </h2>
+            <div class="row">
+                <div class="col-md-6 mb-4 mb-md-0">
+                    <h3 class="mb-4">Профессиональная сборка с 2020 года</h3>
+                    <p class="mb-4">QuantumPC — это команда инженеров и энтузиастов, создающая компьютеры премиум-класса. Мы специализируемся на сборке высокопроизводительных систем для профессиональных геймеров, стримеров и создателей контента.</p>
+                    <p class="mb-4">Каждый компьютер собирается индивидуально под задачи клиента с использованием только проверенных компонентов от ведущих производителей.</p>
+                    <p class="mb-4">Наша миссия — предоставить клиентам не просто компьютер, а полноценное решение, которое превзойдет их ожидания по производительности, надежности и эстетике. Мы понимаем, что для каждого пользователя компьютер — это инструмент, который должен работать безупречно в самых требовательных условиях.</p>
+                    <p class="mb-4">За годы работы мы собрали более 2000 систем для клиентов по всей России. Наши компьютеры используются профессиональными киберспортсменами, стримерами с многотысячной аудиторией, дизайнерами и инженерами, работающими с ресурсоемкими приложениями.</p>
+                    
+                    <div class="row mt-5">
+                        <div class="col-md-6 mb-4">
+                            <div class="feature-item">
+                                <div class="feature-icon">
+                                    <i class="fas fa-user-cog"></i>
+                                </div>
+                                <div class="feature-content">
+                                    <h4>Индивидуальный подход</h4>
+                                    <p>Каждый компьютер собирается под конкретные задачи клиента с учетом всех требований и пожеланий</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-4">
+                            <div class="feature-item">
+                                <div class="feature-icon">
+                                    <i class="fas fa-tools"></i>
+                                </div>
+                                <div class="feature-content">
+                                    <h4>Профессиональная сборка</h4>
+                                    <p>Сертифицированные инженеры с опытом работы от 5 лет обеспечивают качественную сборку и кабель-менеджмент</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-4">
+                            <div class="feature-item">
+                                <div class="feature-icon">
+                                    <i class="fas fa-shield-alt"></i>
+                                </div>
+                                <div class="feature-content">
+                                    <h4>Расширенная гарантия</h4>
+                                    <p>3 года гарантии на всю систему и пожизненная техподдержка с удаленной диагностикой</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-4">
+                            <div class="feature-item">
+                                <div class="feature-icon">
+                                    <i class="fas fa-check-circle"></i>
+                                </div>
+                                <div class="feature-content">
+                                    <h4>Тестирование</h4>
+                                    <p>48-часовое стресс-тестирование перед отправкой для обеспечения стабильности работы</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="about-image">
+                        <img src="images/products/pc-quantum.jpg" alt="Профессиональная сборка" class="img-fluid">
+                    </div>
+                    <div class="mt-4">
+                        <h4 class="mb-3 text-center">Наши достижения</h4>
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <div class="achievement-item">
+                                    <div class="achievement-icon">
+                                        <i class="fas fa-desktop"></i>
+                                    </div>
+                                    <div class="achievement-value">2000+</div>
+                                    <div class="achievement-text">собранных систем</div>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <div class="achievement-item">
+                                    <div class="achievement-icon">
+                                        <i class="fas fa-smile"></i>
+                                    </div>
+                                    <div class="achievement-value">99.8%</div>
+                                    <div class="achievement-text">довольных клиентов</div>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <div class="achievement-item">
+                                    <div class="achievement-icon">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                    </div>
+                                    <div class="achievement-value">15</div>
+                                    <div class="achievement-text">регионов России</div>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <div class="achievement-item">
+                                    <div class="achievement-icon">
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                    <div class="achievement-value">4.9/5</div>
+                                    <div class="achievement-text">средняя оценка</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Продукты -->
+    <section id="products" class="position-relative padding-medium" style="background: url('images/backgrounds/products-bg.jpg'); background-size: cover; background-repeat: no-repeat; background-position: center; background-attachment: fixed;">
+        <div class="container-fluid">
+            <div class="d-block d-md-flex justify-content-between align-items-center mb-4">
+                <h3 class="display-5 fw-medium text-white">ГОТОВЫЕ СБОРКИ</h3>
+                <div class="filters mt-3 mt-md-0">
+                    <div class="filters-container">
+                        <label class="checkbox-wrapper">
+                            <input type="radio" id="filter-all" name="filter" checked>
+                            <span class="checkmark">
+                                <svg viewBox="0 0 12 10" height="10px" width="12px">
+                                    <polyline points="1.5 6 4.5 9 10.5 1"></polyline>
+                                </svg>
+                            </span>
+                            <span class="label">Все сборки</span>
+                        </label>
+                        <label class="checkbox-wrapper">
+                            <input type="radio" id="filter-gaming" name="filter">
+                            <span class="checkmark">
+                                <svg viewBox="0 0 12 10" height="10px" width="12px">
+                                    <polyline points="1.5 6 4.5 9 10.5 1"></polyline>
+                                </svg>
+                            </span>
+                            <span class="label">Киберспорт</span>
+                        </label>
+                        <label class="checkbox-wrapper">
+                            <input type="radio" id="filter-streaming" name="filter">
+                            <span class="checkmark">
+                                <svg viewBox="0 0 12 10" height="10px" width="12px">
+                                    <polyline points="1.5 6 4.5 9 10.5 1"></polyline>
+                                </svg>
+                            </span>
+                            <span class="label">Стриминг</span>
+                        </label>
+                        <label class="checkbox-wrapper">
+                            <input type="radio" id="filter-pro" name="filter">
+                            <span class="checkmark">
+                                <svg viewBox="0 0 12 10" height="10px" width="12px">
+                                    <polyline points="1.5 6 4.5 9 10.5 1"></polyline>
+                                </svg>
+                            </span>
+                            <span class="label">Профессионалы</span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="card-modern">
+                        <div class="content">
+                            <span class="product-badge">Хит продаж</span>
+                            <div class="product-image-container">
+                                <img src="images/products/pc-gaming-pro.jpg" alt="Quantum Gamer Pro" class="product-image">
+                            </div>
+                            <h5 class="item-name">Quantum Gamer Pro</h5>
+                            <p class="item-specs">RTX 4070 Ti, Intel i7-13700K, 32GB DDR5 5600MHz, 2TB NVMe Gen4</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <h5 class="money fw-bold">145 000 ₽</h5>
+                                <button class="btn-glow">В корзину</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card-modern">
+                        <div class="content">
+                            <span class="product-badge">Для стримеров</span>
+                            <div class="product-image-container">
+                                <img src="images/products/pc-streaming.jpg" alt="Stream Master" class="product-image">
+                            </div>
+                            <h5 class="item-name">Stream Master</h5>
+                            <p class="item-specs">RTX 4080, Intel i9-13900K, 64GB DDR5 6000MHz, 2TB NVMe + 4TB HDD</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <h5 class="money fw-bold">195 000 ₽</h5>
+                                <button class="btn-glow">В корзину</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card-modern">
+                        <div class="content">
+                            <span class="product-badge">Экстрим</span>
+                            <div class="product-image-container">
+                                <img src="images/products/pc-quantum.jpg" alt="Quantum Force X" class="product-image">
+                            </div>
+                            <h5 class="item-name">Quantum Force X</h5>
+                            <p class="item-specs">RTX 4090, Intel i9-14900K, 128GB DDR5 6400MHz, 4TB NVMe RAID 0</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <h5 class="money fw-bold">285 000 ₽</h5>
+                                <button class="btn-glow">В корзину</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Разделительная полоска -->
+    <div class="section-divider"></div>
+
+    <!-- Конфигуратор -->
+    <section id="configurator" class="padding-medium" style="background: url('images/backgrounds/configurator-bg.jpg'); background-size: cover; background-repeat: no-repeat; background-position: center; background-attachment: fixed;">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">
+                <span class="title-decor">ОНЛАЙН</span>
+                <span class="neon-text">КОНФИГУРАТОР</span>
+            </h2>
+            <p class="section-subtitle text-center mb-5">Соберите компьютер своей мечты по индивидуальным параметрам</p>
+            
+            <div class="row">
+                <div class="col-md-8">
+                    <div class="configurator-steps mb-5">
+                        <div class="config-step active" data-step="1">
+                            <div class="step-number">1</div>
+                            <h4>Процессор</h4>
+                        </div>
+                        <div class="config-step" data-step="2">
+                            <div class="step-number">2</div>
+                            <h4>Видеокарта</h4>
+                        </div>
+                        <div class="config-step" data-step="3">
+                            <div class="step-number">3</div>
+                            <h4>Память</h4>
+                        </div>
+                        <div class="config-step" data-step="4">
+                            <div class="step-number">4</div>
+                            <h4>Накопители</h4>
+                        </div>
+                    </div>
+
+                    <!-- Шаг 1: Процессор -->
+                    <div class="config-step-content active" id="step-1">
+                        <div class="components-grid">
+                            <div class="component-category">
+                                <h4><i class="fas fa-microchip"></i> Процессоры</h4>
+                                <div class="component-options">
+                                    <div class="component-option selected" data-price="25000" data-spec="Intel Core i5-13600K">
+                                        <div class="component-info">
+                                            <span class="component-name">Intel Core i5-13600K</span>
+                                            <span class="component-price">25 000 ₽</span>
+                                        </div>
+                                    </div>
+                                    <div class="component-option" data-price="35000" data-spec="Intel Core i7-13700K">
+                                        <div class="component-info">
+                                            <span class="component-name">Intel Core i7-13700K</span>
+                                            <span class="component-price">35 000 ₽</span>
+                                        </div>
+                                    </div>
+                                    <div class="component-option" data-price="45000" data-spec="Intel Core i9-13900K">
+                                        <div class="component-info">
+                                            <span class="component-name">Intel Core i9-13900K</span>
+                                            <span class="component-price">45 000 ₽</span>
+                                        </div>
+                                    </div>
+                                    <div class="component-option" data-price="30000" data-spec="AMD Ryzen 7 7800X3D">
+                                        <div class="component-info">
+                                            <span class="component-name">AMD Ryzen 7 7800X3D</span>
+                                            <span class="component-price">30 000 ₽</span>
+                                        </div>
+                                    </div>
+                                    <div class="component-option" data-price="50000" data-spec="AMD Ryzen 9 7950X">
+                                        <div class="component-info">
+                                            <span class="component-name">AMD Ryzen 9 7950X</span>
+                                            <span class="component-price">50 000 ₽</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Шаг 2: Видеокарта -->
+                    <div class="config-step-content" id="step-2">
+                        <div class="components-grid">
+                            <div class="component-category">
+                                <h4><i class="fas fa-desktop"></i> Видеокарты</h4>
+                                <div class="component-options">
+                                    <div class="component-option" data-price="40000" data-spec="NVIDIA RTX 4060">
+                                        <div class="component-info">
+                                            <span class="component-name">NVIDIA RTX 4060</span>
+                                            <span class="component-price">40 000 ₽</span>
+                                        </div>
+                                    </div>
+                                    <div class="component-option selected" data-price="60000" data-spec="NVIDIA RTX 4070 Ti">
+                                        <div class="component-info">
+                                            <span class="component-name">NVIDIA RTX 4070 Ti</span>
+                                            <span class="component-price">60 000 ₽</span>
+                                        </div>
+                                    </div>
+                                    <div class="component-option" data-price="80000" data-spec="NVIDIA RTX 4080">
+                                        <div class="component-info">
+                                            <span class="component-name">NVIDIA RTX 4080</span>
+                                            <span class="component-price">80 000 ₽</span>
+                                        </div>
+                                    </div>
+                                    <div class="component-option" data-price="120000" data-spec="NVIDIA RTX 4090">
+                                        <div class="component-info">
+                                            <span class="component-name">NVIDIA RTX 4090</span>
+                                            <span class="component-price">120 000 ₽</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Шаг 3: Память -->
+                    <div class="config-step-content" id="step-3">
+                        <div class="components-grid">
+                            <div class="component-category">
+                                <h4><i class="fas fa-memory"></i> Оперативная память</h4>
+                                <div class="component-options">
+                                    <div class="component-option" data-price="8000" data-spec="16GB DDR5 5200MHz">
+                                        <div class="component-info">
+                                            <span class="component-name">16GB DDR5 5200MHz</span>
+                                            <span class="component-price">8 000 ₽</span>
+                                        </div>
+                                    </div>
+                                    <div class="component-option selected" data-price="15000" data-spec="32GB DDR5 5600MHz">
+                                        <div class="component-info">
+                                            <span class="component-name">32GB DDR5 5600MHz</span>
+                                            <span class="component-price">15 000 ₽</span>
+                                        </div>
+                                    </div>
+                                    <div class="component-option" data-price="25000" data-spec="64GB DDR5 6000MHz">
+                                        <div class="component-info">
+                                            <span class="component-name">64GB DDR5 6000MHz</span>
+                                            <span class="component-price">25 000 ₽</span>
+                                        </div>
+                                    </div>
+                                    <div class="component-option" data-price="45000" data-spec="128GB DDR5 6400MHz">
+                                        <div class="component-info">
+                                            <span class="component-name">128GB DDR5 6400MHz</span>
+                                            <span class="component-price">45 000 ₽</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Шаг 4: Накопители -->
+                    <div class="config-step-content" id="step-4">
+                        <div class="components-grid">
+                            <div class="component-category">
+                                <h4><i class="fas fa-hdd"></i> Накопители</h4>
+                                <div class="component-options">
+                                    <div class="component-option" data-price="7000" data-spec="1TB NVMe SSD">
+                                        <div class="component-info">
+                                            <span class="component-name">1TB NVMe SSD</span>
+                                            <span class="component-price">7 000 ₽</span>
+                                        </div>
+                                    </div>
+                                    <div class="component-option selected" data-price="12000" data-spec="2TB NVMe Gen4 SSD">
+                                        <div class="component-info">
+                                            <span class="component-name">2TB NVMe Gen4 SSD</span>
+                                            <span class="component-price">12 000 ₽</span>
+                                        </div>
+                                    </div>
+                                    <div class="component-option" data-price="20000" data-spec="4TB NVMe RAID 0">
+                                        <div class="component-info">
+                                            <span class="component-name">4TB NVMe RAID 0</span>
+                                            <span class="component-price">20 000 ₽</span>
+                                        </div>
+                                    </div>
+                                    <div class="component-option" data-price="15000" data-spec="2TB SSD + 4TB HDD">
+                                        <div class="component-info">
+                                            <span class="component-name">2TB SSD + 4TB HDD</span>
+                                            <span class="component-price">15 000 ₽</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="config-navigation mt-4">
+                        <button class="ui-btn me-3" id="prev-step" disabled>
+                            <span>Назад</span>
+                        </button>
+                        <button class="ui-btn" id="next-step">
+                            <span>Далее</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="preview">
+                        <h3>Ваша сборка</h3>
+                        <ul class="preview-specs">
+                            <li><i class="fas fa-microchip"></i> Процессор: <span id="preview-cpu">Intel Core i5-13600K</span></li>
+                            <li><i class="fas fa-desktop"></i> Видеокарта: <span id="preview-gpu">NVIDIA RTX 4070 Ti</span></li>
+                            <li><i class="fas fa-memory"></i> Память: <span id="preview-ram">32GB DDR5 5600MHz</span></li>
+                            <li><i class="fas fa-hdd"></i> Накопитель: <span id="preview-storage">2TB NVMe Gen4 SSD</span></li>
+                            <li><i class="fas fa-fan"></i> Охлаждение: Liquid Cooler</li>
+                            <li><i class="fas fa-plug"></i> Блок питания: 850W 80+ Gold</li>
+                            <li><i class="fas fa-box"></i> Корпус: Quantum Tower</li>
+                        </ul>
+                        <div class="preview-price" id="total-price">167 500 ₽</div>
+                        <button class="ui-btn w-100" id="add-to-cart-config">
+                            <span>Добавить в корзину</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Гарантия -->
+    <section id="guarantee" class="padding-medium" style="background: url('images/backgrounds/carbon-bg.jpg'); background-size: cover; background-repeat: no-repeat; background-position: center; background-attachment: fixed;">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">
+                <span class="title-decor">ГАРАНТИЯ</span>
+                <span class="neon-text">И СЕРВИС</span>
+            </h2>
+            
+            <div class="row">
+                <div class="col-md-3 mb-4">
+                    <div class="guarantee-card text-center">
+                        <div class="guarantee-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>3 года гарантии</h3>
+                        <p>Расширенная гарантия на всю систему и компоненты. Бесплатный ремонт и замена в течение всего срока.</p>
+                    </div>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <div class="guarantee-card text-center">
+                        <div class="guarantee-icon">
+                            <i class="fas fa-shipping-fast"></i>
+                        </div>
+                        <h3>Бесплатная доставка</h3>
+                        <p>По всей России при заказе от 100 000 ₽. Аккуратная упаковка и страхование груза.</p>
+                    </div>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <div class="guarantee-card text-center">
+                        <div class="guarantee-icon">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <h3>Техническая поддержка</h3>
+                        <p>Круглосуточная помощь и консультации. Удаленная диагностика и настройка системы.</p>
+                    </div>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <div class="guarantee-card text-center">
+                        <div class="guarantee-icon">
+                            <i class="fas fa-credit-card"></i>
+                        </div>
+                        <h3>Рассрочка 0%</h3>
+                        <p>Возможность оплаты в рассрочку до 12 месяцев без переплат и первоначального взноса.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Отзывы -->
+    <section id="review" class="padding-medium">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">
+                <span class="title-decor">ОТЗЫВЫ</span>
+                <span class="neon-text">КЛИЕНТОВ</span>
+            </h2>
+            
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="review-card">
+                        <p class="review-text">"Заказывал игровой ПК для стриминга. Собрали быстро, все компоненты качественные. Работает без нареканий уже полгода. Особенно впечатлила техподдержка - помогли настроить стрим под мои нужды!"</p>
+                        <div class="review-author">
+                            <strong>АНДРЕЙ К.</strong>
+                            <span>Геймер / Стример</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="review-card">
+                        <p class="review-text">"Отличный сервис! Помогли подобрать конфигурацию под мой бюджет. Доставили вовремя, сборка аккуратная. Компьютер работает тихо даже под нагрузкой. Буду обращаться еще за апгрейдом."</p>
+                        <div class="review-author">
+                            <strong>МАКСИМ П.</strong>
+                            <span>Фрилансер</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="review-card">
+                        <p class="review-text">"Покупал компьютер для работы с графикой и 3D моделирования. Все работает стабильно, никаких проблем. Производительность на высоте - рендеринг идет в 2 раза быстрее. Техподдержка всегда на связи."</p>
+                        <div class="review-author">
+                            <strong>СЕРГЕЙ Н.</strong>
+                            <span>3D Дизайнер</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section id="contacts" class="padding-medium position-relative">
+        <!-- Фоновые анимации -->
+        <div class="contacts-bg-animation">
+            <!-- Анимация грузовика -->
+            <div class="truck-animation">
+                <div class="loader">
+                    <div class="truckWrapper">
+                        <div class="truckBody">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 552.57 191.59">
+                                <g id="Layer_2" data-name="Layer 2">
+                                    <g id="Layer_1-2" data-name="Layer 1">
+                                        <path fill="#2c2c2c" d="M0,50.08V166.74a24.85,24.85,0,0,0,24.85,24.85H60.85a24.85,24.85,0,0,0,24.85-24.85V108.08h461.87V60.08H461.22a10,10,0,0,1-10-10l0,0a10,10,0,0,1,10-10h85.65a10,10,0,0,1,10,10v98.66a24.85,24.85,0,0,1-24.85,24.85h-436a24.85,24.85,0,0,1-24.85-24.85v-78.6Z"/>
+                                        <path fill="#3c3c3c" d="M461.22,40.08h85.65a10,10,0,0,1,10,10l0,0a10,10,0,0,1-10,10H461.22a10,10,0,0,1-10-10l0,0A10,10,0,0,1,461.22,40.08Z"/>
+                                    </g>
+                                </g>
+                            </svg>
+                        </div>
+                        <div class="truckTires">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 58.89 58.89">
+                                <g id="Layer_2" data-name="Layer 2">
+                                    <g id="Layer_1-2" data-name="Layer 1">
+                                        <path fill="#1a1a1a" d="M29.44,0A29.44,29.44,0,1,0,58.89,29.44,29.45,29.45,0,0,0,29.44,0Zm0,50.18A20.74,20.74,0,1,1,50.18,29.44,20.75,20.75,0,0,1,29.44,50.18Z"/>
+                                        <path fill="#2c2c2c" d="M29.44,12.15A17.29,17.29,0,1,0,46.74,29.44,17.3,17.3,0,0,0,29.44,12.15Zm0,26.74A9.44,9.44,0,1,1,38.89,29.44,9.44,9.44,0,0,1,29.44,38.89Z"/>
+                                    </g>
+                                </g>
+                            </svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 58.89 58.89">
+                                <g id="Layer_2" data-name="Layer 2">
+                                    <g id="Layer_1-2" data-name="Layer 1">
+                                        <path fill="#1a1a1a" d="M29.44,0A29.44,29.44,0,1,0,58.89,29.44,29.45,29.45,0,0,0,29.44,0Zm0,50.18A20.74,20.74,0,1,1,50.18,29.44,20.75,20.75,0,0,1,29.44,50.18Z"/>
+                                        <path fill="#2c2c2c" d="M29.44,12.15A17.29,17.29,0,1,0,46.74,29.44,17.3,17.3,0,0,0,29.44,12.15Zm0,26.74A9.44,9.44,0,1,1,38.89,29.44,9.44,9.44,0,0,1,29.44,38.89Z"/>
+                                    </g>
+                                </g>
+                            </svg>
+                        </div>
+                        <div class="road"></div>
+                        <svg class="lampPost" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34.39 85.48">
+                            <g id="Layer_2" data-name="Layer 2">
+                                <g id="Layer_1-2" data-name="Layer 1">
+                                    <path fill="#2c2c2c" d="M16.94,85.48h.51a1.26,1.26,0,0,0,1.26-1.26V71.41a1.26,1.26,0,0,0-1.26-1.26h-.51a1.26,1.26,0,0,0-1.26,1.26V84.22A1.26,1.26,0,0,0,16.94,85.48Z"/>
+                                    <path fill="#3c3c3c" d="M8.9,71.41H25.49V53.83a8.9,8.9,0,1,0-16.59,0Z"/>
+                                    <path fill="#2c2c2c" d="M13.41,46.76h7.57a3.79,3.79,0,0,1,3.79,3.79v3.3H9.62v-3.3A3.79,3.79,0,0,1,13.41,46.76Z"/>
+                                    <path fill="#3c3c3c" d="M17.2,0V46.76h-3.3V0Z"/>
+                                </g>
+                            </g>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Анимация квадратов -->
+            <div class="squares-animation">
+                <div class="loader">
+                    <div class="loader-square"></div>
+                    <div class="loader-square"></div>
+                    <div class="loader-square"></div>
+                    <div class="loader-square"></div>
+                    <div class="loader-square"></div>
+                    <div class="loader-square"></div>
+                    <div class="loader-square"></div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="container">
+            <h2 class="section-title text-center mb-5">
+                <span class="title-decor">КОНТАКТЫ</span>
+                <span class="neon-text">И ОФОРМЛЕНИЕ</span>
+            </h2>
+            
+            <div class="row">
+                <div class="col-md-6 mb-4 mb-md-0">
+                    <div class="contact-info">
+                        <h3 class="mb-4">QuantumPC</h3>
+                        <div class="contact-item">
+                            <span class="contact-icon"><i class="fas fa-map-marker-alt"></i></span>
+                            <span>Москва, ул. Техническая, 42<br><small>БЦ "Технопарк", 3 этаж</small></span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon"><i class="fas fa-phone"></i></span>
+                            <span>+7 (495) 123-45-67<br><small>Многоканальный</small></span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon"><i class="fas fa-envelope"></i></span>
+                            <span>info@quantumpc.ru<br><small>support@quantumpc.ru</small></span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon"><i class="fas fa-clock"></i></span>
+                            <span>Пн-Пт: 10:00 - 20:00<br>Сб-Вс: 11:00 - 18:00<br><small>Без перерыва</small></span>
+                        </div>
+                        
+                        <div class="mt-5">
+                            <h4 class="mb-3">Способы оплаты</h4>
+                            <div class="d-flex gap-3 fs-3 text-primary">
+                                <i class="fas fa-credit-card"></i>
+                                <i class="fab fa-cc-visa"></i>
+                                <i class="fab fa-cc-mastercard"></i>
+                                <i class="fab fa-cc-mir"></i>
+                                <i class="fab fa-cc-paypal"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="contact-form-wrapper">
+                        <form id="contact-form" class="form">
+                            <div id="heading">
+                                <h3>Остались вопросы?</h3>
+                            </div>
+                            <div class="field">
+                                <svg class="input-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                                    <path d="M8 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6m2-3a2 2 0 1 1-4 0 2 2 0 0 1 4 0m4 8c0 1-1 1-1 1H3s-1 0-1-1 1-4 6-4 6 3 6 4m-1-.004c-.001-.246-.154-.986-.832-1.664C11.516 10.68 10.289 10 8 10s-3.516.68-4.168 1.332c-.678.678-.83 1.418-.832 1.664z"/>
+                                </svg>
+                                <input placeholder="Ваше имя" class="input-field" type="text" required>
+                            </div>
+                            <div class="field">
+                                <svg class="input-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                                    <path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1zm13 2.383-4.708 2.825L15 11.105zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741M1 11.105l4.708-2.897L1 5.383z"/>
+                                </svg>
+                                <input placeholder="Email" class="input-field" type="email" required>
+                            </div>
+                            <div class="field">
+                                <svg class="input-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                                    <path d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.6 17.6 0 0 0 4.168 6.608 17.6 17.6 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.68.68 0 0 0-.58-.122l-2.19.547a1.75 1.75 0 0 1-1.657-.459L5.482 8.062a1.75 1.75 0 0 1-.46-1.657l.548-2.19a.68.68 0 0 0-.122-.58zM1.884.511a1.745 1.745 0 0 1 2.612.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.68.68 0 0 0 .178.643l2.457 2.457a.68.68 0 0 0 .644.178l2.189-.547a1.75 1.75 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877z"/>
+                                </svg>
+                                <input placeholder="Телефон" class="input-field" type="tel" required>
+                            </div>
+                            <div class="field">
+                                <svg class="input-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                                    <path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14m0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16"/>
+                                    <path d="M5.255 5.786a.237.237 0 0 0 .241.247h.825c.138 0 .248-.113.266-.25.09-.656.54-1.134 1.342-1.134.686 0 1.314.343 1.314 1.168 0 .635-.374.927-.965 1.371-.673.489-1.206 1.06-1.168 1.987l.003.217a.25.25 0 0 0 .25.246h.811a.25.25 0 0 0 .25-.25v-.105c0-.718.273-.927 1.01-1.486.609-.463 1.244-.977 1.244-2.056 0-1.511-1.276-2.241-2.673-2.241-1.267 0-2.655.59-2.75 2.286m1.557 5.763c0 .533.425.927 1.01.927.609 0 1.028-.394 1.028-.927 0-.552-.42-.94-1.029-.94-.584 0-1.009.388-1.009.94"/>
+                                </svg>
+                                <textarea placeholder="Ваш вопрос" class="input-field" rows="4"></textarea>
+                            </div>
+                            <div class="btn">
+                                <button type="submit" class="button1">Отправить</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer id="footer" class="bg-black text-white">
+        <div class="container py-4">
+            <div class="row">
+                <div class="col-md-6 col-lg-3 mb-3 mb-lg-0">
+                    <div class="logo mb-2"><img src="images/logo/logo-main.png" alt="logo" height="30"></div>
+                    <p class="small">Профессиональные игровые компьютеры премиум-класса с 2020 года.</p>
+                    <div class="mt-2">
+                        <small class="text-muted">ИНН: 1234567890<br>ОГРН: 1234567890123</small>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-2 mb-3 mb-lg-0">
+                    <h5 class="mb-2 small">Компания</h5>
+                    <nav>
+                        <ul class="list-unstyled small">
+                            <li class="nav-item mb-1">
+                                <a class="nav-link nav-link-ltr" href="#about">О компании</a>
+                            </li>
+                            <li class="nav-item mb-1">
+                                <a class="nav-link nav-link-ltr" href="#products">Сборки</a>
+                            </li>
+                            <li class="nav-item mb-1">
+                                <a class="nav-link nav-link-ltr" href="#guarantee">Гарантия</a>
+                            </li>
+                            <li class="nav-item mb-1">
+                                <a class="nav-link nav-link-ltr" href="#contacts">Контакты</a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="col-md-6 col-lg-2 mb-3 mb-lg-0">
+                    <h5 class="mb-2 small">Покупателям</h5>
+                    <nav>
+                        <ul class="list-unstyled small">
+                            <li class="nav-item mb-1"><a class="nav-link nav-link-ltr" href="#">Отслеживание заказа</a></li>
+                            <li class="nav-item mb-1"><a class="nav-link nav-link-ltr" href="#">Возврат и обмен</a></li>
+                            <li class="nav-item mb-1"><a class="nav-link nav-link-ltr" href="#">Доставка</a></li>
+                            <li class="nav-item mb-1"><a class="nav-link nav-link-ltr" href="#">Поддержка</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="col-md-6 col-lg-2 mb-3 mb-lg-0">
+                    <h5 class="mb-2 small">Мы в соцсетях</h5>
+                    <nav>
+                        <ul class="list-unstyled small">
+                            <li class="nav-item mb-1"><a class="nav-link nav-link-ltr" href="#"><i class="fab fa-vk me-2"></i>ВКонтакте</a></li>
+                            <li class="nav-item mb-1"><a class="nav-link nav-link-ltr" href="#"><i class="fab fa-telegram me-2"></i>Telegram</a></li>
+                            <li class="nav-item mb-1"><a class="nav-link nav-link-ltr" href="#"><i class="fab fa-youtube me-2"></i>YouTube</a></li>
+                            <li class="nav-item mb-1"><a class="nav-link nav-link-ltr" href="#"><i class="fab fa-instagram me-2"></i>Instagram</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="col-md-6 col-lg-3 mb-3 mb-lg-0">
+                    <h5 class="mb-2 small">Контакты</h5>
+                    <p class="small">Есть вопросы?<br>
+                    <a href="mailto:info@quantumpc.ru" class="text-decoration-underline text-white">info@quantumpc.ru</a></p>
+                    <p class="small">Техподдержка:<br>
+                    <a href="mailto:support@quantumpc.ru" class="text-decoration-underline text-white">support@quantumpc.ru</a></p>
+                    <p class="small">Телефон:<br>
+                    <strong>+7 (495) 123-45-67</strong></p>
+                    <p class="small">Адрес:<br>
+                    <small>Москва, ул. Техническая, 42</small></p>
+                </div>
+            </div>
+        </div>
+        <hr class="my-3">
+        <div class="copyright text-center">
+            <p class="m-0 pb-2 small">© 2024 Все права защищены <a href="#" class="text-decoration-underline text-white">QuantumPC</a></p>
+        </div>
+    </footer>
+
+    <!-- Корзина -->
+    <div class="offcanvas offcanvas-end" data-bs-scroll="true" tabindex="-1" id="offcanvasCart"
+        aria-labelledby="My Cart">
+        <div class="offcanvas-header justify-content-center">
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <div class="order-md-last">
+                <h4 class="d-flex justify-content-between align-items-center mb-4">
+                    <span class="text-primary">Ваша корзина</span>
+                    <span class="badge bg-primary rounded-circle pt-2">0</span>
+                </h4>
+
+                <ul class="list-group mb-4">
+                    <!-- Товары будут добавляться динамически -->
+                </ul>
+
+                <div class="cart-total mb-4">
+                    <span class="fw-bold">Итого:</span>
+                    <strong>0 ₽</strong>
+                </div>
+
+                <button class="w-100 ui-btn" type="submit">
+                    <span>Оформить заказ</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- SVG иконки -->
+    <svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+        <symbol id="arrow-left" viewBox="0 0 256 256">
+            <path fill="currentColor"
+                d="M220 128a4 4 0 0 1-4 4H49.66l65.17 65.17a4 4 0 0 1-5.66 5.66l-72-72a4 4 0 0 1 0-5.66l72-72a4 4 0 0 1 5.66 5.66L49.66 124H216a4 4 0 0 1 4 4" />
+        </symbol>
+        <symbol id="arrow-right" viewBox="0 0 256 256">
+            <path fill="currentColor"
+                d="m218.83 130.83l-72 72a4 4 0 0 1-5.66-5.66L206.34 132H40a4 4 0 0 1 0-8h166.34l-65.17-65.17a4 4 0 0 1 5.66-5.66l72 72a4 4 0 0 1 0 5.66" />
+        </symbol>
+        <symbol id="man" viewBox="0 0 512 512">
+            <path fill="currentColor"
+                d="M332.64 64.58C313.18 43.57 286 32 256 32c-30.16 0-57.43 11.5-76.8 32.38c-19.58 21.11-29.12 49.8-26.88 80.78C156.76 206.28 203.27 256 256 256s99.16-49.71 103.67-110.82c2.27-30.7-7.33-59.33-27.03-80.6M432 480H80a31 31 0 0 1-24.2-11.13c-6.5-7.77-9.12-18.38-7.18-29.11C57.06 392.94 83.4 353.61 124.8 326c36.78-24.51 83.37-38 131.2-38s94.42 13.5 131.2 38c41.4 27.6 67.74 66.93 76.18 113.75c1.94 10.73-.68 21.34-7.18 29.11A31 31 0 0 1 432 480" />
+        </symbol>
+        <symbol id="search" viewBox="0 0 512 512">
+            <path fill="currentColor"
+                d="M456.69 421.39L362.6 327.3a173.8 173.8 0 0 0 34.84-104.58C397.44 126.38 319.06 48 222.72 48S48 126.38 48 222.72s78.38 174.72 174.72 174.72A173.8 173.8 0 0 0 327.3 362.6l94.09 94.09a25 25 0 0 0 35.3-35.3M97.92 222.72a124.8 124.8 0 1 1 124.8 124.8a124.95 124.95 0 0 1-124.8-124.8" />
+        </symbol>
+        <symbol id="cart" viewBox="0 0 512 512">
+            <circle cx="176" cy="416" r="32" fill="currentColor" />
+            <circle cx="400" cy="416" r="32" fill="currentColor" />
+            <path fill="currentColor"
+                d="M456.8 120.78a23.92 23.92 0 0 0-18.56-8.78H133.89l-6.13-34.78A16 16 0 0 0 112 64H48a16 16 0 0 0 0 32h50.58l45.66 258.78A16 16 0 0 0 160 368h256a16 16 0 0 0 0-32H173.42l-5.64-32h241.66A24.07 24.07 0 0 0 433 284.71l28.8-144a24 24 0 0 0-5-19.93" />
+        </symbol>
+        <symbol id="navbar-icon" viewBox="0 0 24 24">
+            <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M3 17h18M3 12h18M3 7h18" />
+        </symbol>
+    </svg>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

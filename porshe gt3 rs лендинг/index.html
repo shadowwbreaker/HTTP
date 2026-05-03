@@ -1,0 +1,1498 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Porsche 911 GT3 RS - Абсолютная производительность</title>
+    <meta name="description" content="Porsche 911 GT3 RS - легенда гоночных трасс с технологиями из мира motorsport. Рекордная прижимная сила 860 кг и мощность 525 л.с.">
+    <meta name="theme-color" content="#d40000">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Preload критических ресурсов -->
+    <link rel="preload" href="styles/main.css" as="style">
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" as="style">
+    <link rel="preload" href="scripts/main.js" as="script">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/animations.css">
+    <link rel="stylesheet" href="styles/responsive.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/images/ui/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/images/ui/apple-touch-icon.png">
+    
+    <!-- Schema.org markup -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Car",
+        "name": "Porsche 911 GT3 RS",
+        "description": "Porsche 911 GT3 RS - легенда гоночных трасс с технологиями из мира motorsport",
+        "brand": {
+            "@type": "Brand",
+            "name": "Porsche"
+        },
+        "manufacturer": "Porsche AG",
+        "model": "911 GT3 RS",
+        "vehicleEngine": {
+            "@type": "EngineSpecification",
+            "engineDisplacement": "4.0L",
+            "enginePower": {
+                "@type": "QuantitativeValue",
+                "value": "525",
+                "unitCode": "HP"
+            }
+        },
+        "fuelType": "Petrol",
+        "numberOfForwardGears": "7",
+        "vehicleTransmission": "PDK",
+        "speed": {
+            "@type": "QuantitativeValue",
+            "value": "312",
+            "unitCode": "KMH"
+        }
+    }
+    </script>
+
+    <!-- Inline Critical CSS for image error handling -->
+    <style>
+        .image-fallback {
+            display: none;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(45deg, #1a1a1a, #2a2a2a);
+            border-radius: 12px;
+            padding: 40px 20px;
+            text-align: center;
+            min-height: 200px;
+            color: #e0e0e0;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .image-fallback i {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            color: #d40000;
+            opacity: 0.7;
+        }
+        
+        .image-fallback p {
+            margin: 0 0 8px 0;
+            font-size: 1.1rem;
+            color: #ffffff;
+        }
+        
+        .image-fallback small {
+            font-size: 0.8rem;
+            opacity: 0.7;
+        }
+        
+        img.load-error {
+            border: 2px dashed #d40000;
+            opacity: 0.3;
+        }
+        
+        img.loading {
+            opacity: 0.7;
+            background: linear-gradient(90deg, #2a2a2a 25%, #333 50%, #2a2a2a 75%);
+            background-size: 200% 100%;
+            animation: loading 1.5s infinite;
+        }
+        
+        @keyframes loading {
+            0% { background-position: 200% 0; }
+            100% { background-position: -200% 0; }
+        }
+        
+        .design-image .image-fallback {
+            height: 100%;
+            min-height: 300px;
+        }
+        
+        .gallery-item .image-fallback {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border-radius: 12px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Loading Spinner -->
+    <div id="loading-spinner" class="loading-spinner" aria-live="polite" aria-label="Загрузка контента">
+        <div class="spinner"></div>
+        <p>Загрузка Porsche 911 GT3 RS...</p>
+    </div>
+
+    <!-- Skip to main content -->
+    <a href="#main-content" class="skip-link visually-hidden">Перейти к основному контенту</a>
+
+    <!-- Animated Background -->
+    <div class="animated-bg" aria-hidden="true">
+        <div class="bg-shape shape-1"></div>
+        <div class="bg-shape shape-2"></div>
+        <div class="bg-shape shape-3"></div>
+        <div class="bg-shape shape-4"></div>
+    </div>
+
+    <!-- Particle Background -->
+    <div class="particles" id="particles" aria-hidden="true"></div>
+
+    <!-- Header -->
+    <header id="header" role="banner">
+        <div class="header-container">
+            <a href="#" class="logo" aria-label="Porsche GT3 RS - На главную">
+                <svg viewBox="0 0 100 30" fill="currentColor" aria-hidden="true">
+                    <path d="M40,10 L60,10 L60,20 L40,20 Z M30,15 L40,15 L40,25 L30,25 Z M60,15 L70,15 L70,25 L60,25 Z"/>
+                </svg>
+                <span>GT3 RS</span>
+            </a>
+            <button class="mobile-menu-btn" 
+                    aria-expanded="false" 
+                    aria-controls="nav-menu"
+                    aria-label="Открыть меню навигации">
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+            </button>
+            <nav aria-label="Основная навигация">
+                <ul class="nav-menu" id="nav-menu" role="menubar">
+                    <li class="nav-item" role="none"><a href="#specs" class="nav-link" role="menuitem">Характеристики</a></li>
+                    <li class="nav-item" role="none"><a href="#design" class="nav-link" role="menuitem">Дизайн</a></li>
+                    <li class="nav-item" role="none"><a href="#gallery" class="nav-link" role="menuitem">Галерея</a></li>
+                    <li class="nav-item" role="none"><a href="#tech" class="nav-link" role="menuitem">Технологии</a></li>
+                    <li class="nav-item" role="none"><a href="#performance" class="nav-link" role="menuitem">Производительность</a></li>
+                    <li class="nav-item" role="none"><a href="#driving" class="nav-link" role="menuitem">Впечатления</a></li>
+                    <li class="nav-item" role="none"><a href="#history" class="nav-link" role="menuitem">История</a></li>
+                    <li class="nav-item" role="none"><a href="#test-drive" class="nav-link" role="menuitem">Тест-драйв</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" role="main" id="main-content" aria-labelledby="hero-title">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="hero-overlay" aria-hidden="true"></div>
+        <div class="hero-content">
+            <!-- Animated Title -->
+            <div class="animated-title-container">
+                <h1 class="hero-title" id="hero-title">
+                    <span class="title-part-1">Porsche 911</span>
+                    <span class="title-gt3rs">
+                        <svg class="title-svg" viewBox="0 0 600 120" aria-hidden="true">
+                            <defs>
+                                <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                                    <stop offset="0%" stop-color="#d40000" />
+                                    <stop offset="25%" stop-color="#ff1a1a" />
+                                    <stop offset="50%" stop-color="#ff6666" />
+                                    <stop offset="75%" stop-color="#ff1a1a" />
+                                    <stop offset="100%" stop-color="#d40000" />
+                                </linearGradient>
+                            </defs>
+                            <path class="dash" d="M50,60 L550,60" stroke="url(#titleGradient)" stroke-width="8" stroke-linecap="round" fill="none" />
+                            <path class="spin" d="M300,60 L300,60" stroke="url(#titleGradient)" stroke-width="8" stroke-linecap="round" fill="none" />
+                            <text x="300" y="65" text-anchor="middle" font-family="Montserrat" font-weight="900" font-size="48" fill="url(#titleGradient)" class="title-text">GT3 RS</text>
+                        </svg>
+                    </span>
+                </h1>
+            </div>
+            
+            <p class="hero-subtitle">Абсолютная производительность для трека и дороги. Рекордная прижимная сила и технологии из мира гонок.</p>
+            
+            <div class="hero-stats" role="group" aria-label="Основные характеристики автомобиля">
+                <div class="stat" role="listitem">
+                    <div class="stat-value">525 <span>л.с.</span></div>
+                    <div class="stat-label">Мощность</div>
+                </div>
+                <div class="stat" role="listitem">
+                    <div class="stat-value">3.2 <span>сек</span></div>
+                    <div class="stat-label">0-100 км/ч</div>
+                </div>
+                <div class="stat" role="listitem">
+                    <div class="stat-value">312 <span>км/ч</span></div>
+                    <div class="stat-label">Макс. скорость</div>
+                </div>
+                <div class="stat" role="listitem">
+                    <div class="stat-value">860 <span>кг</span></div>
+                    <div class="stat-label">Прижимная сила</div>
+                </div>
+            </div>
+            
+            <div class="hero-btns">
+                <a href="#test-drive" class="btn-main">
+                    <i class="fas fa-car" aria-hidden="true"></i>
+                    <span>Заказать тест-драйв</span>
+                </a>
+                <a href="#specs" class="btn-secondary">
+                    <i class="fas fa-list-alt" aria-hidden="true"></i>
+                    <span>Технические характеристики</span>
+                </a>
+                <a href="#gallery" class="btn-secondary">
+                    <i class="fas fa-images" aria-hidden="true"></i>
+                    <span>Галерея</span>
+                </a>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator" aria-hidden="true">
+            <span>Исследуйте возможности</span>
+            <div class="arrow"></div>
+        </div>
+    </section>
+
+    <!-- Quick Stats -->
+    <section class="quick-stats" aria-labelledby="quick-stats-title">
+        <div class="container">
+            <h2 id="quick-stats-title" class="visually-hidden">Быстрая статистика</h2>
+            <div class="stats-grid" role="list">
+                <div class="quick-stat" role="listitem">
+                    <div class="quick-stat-icon"><i class="fas fa-tachometer-alt" aria-hidden="true"></i></div>
+                    <div class="quick-stat-value">4.0L</div>
+                    <div class="quick-stat-label">Объем двигателя</div>
+                </div>
+                <div class="quick-stat" role="listitem">
+                    <div class="quick-stat-icon"><i class="fas fa-cogs" aria-hidden="true"></i></div>
+                    <div class="quick-stat-value">7 PDK</div>
+                    <div class="quick-stat-label">Коробка передач</div>
+                </div>
+                <div class="quick-stat" role="listitem">
+                    <div class="quick-stat-icon"><i class="fas fa-weight-hanging" aria-hidden="true"></i></div>
+                    <div class="quick-stat-value">1450 кг</div>
+                    <div class="quick-stat-label">Сухой вес</div>
+                </div>
+                <div class="quick-stat" role="listitem">
+                    <div class="quick-stat-icon"><i class="fas fa-wind" aria-hidden="true"></i></div>
+                    <div class="quick-stat-value">860 кг</div>
+                    <div class="quick-stat-label">Прижимная сила</div>
+                </div>
+                <div class="quick-stat" role="listitem">
+                    <div class="quick-stat-icon"><i class="fas fa-gas-pump" aria-hidden="true"></i></div>
+                    <div class="quick-stat-value">12.8 л</div>
+                    <div class="quick-stat-label">Расход топлива</div>
+                </div>
+                <div class="quick-stat" role="listitem">
+                    <div class="quick-stat-icon"><i class="fas fa-stopwatch" aria-hidden="true"></i></div>
+                    <div class="quick-stat-value">6:49.3</div>
+                    <div class="quick-stat-label">Нюрбургринг</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specifications -->
+    <section id="specs" class="specs" aria-labelledby="specs-title">
+        <div class="specs-bg" aria-hidden="true"></div>
+        <div class="container">
+            <h2 id="specs-title" class="section-title">Технические характеристики</h2>
+            <p class="section-subtitle">Инженерное совершенство в каждой детали</p>
+            
+            <div class="specs-grid">
+                <div class="glass-card" role="article" aria-labelledby="engine-title">
+                    <div class="glass-card-content">
+                        <div class="card-icon"><i class="fas fa-engine" aria-hidden="true"></i></div>
+                        <h3 id="engine-title" class="card-title">Двигатель</h3>
+                        <div class="card-value" data-target="4.0" aria-live="polite">0</div>
+                        <div class="card-unit">литра</div>
+                        <div class="card-desc">6-цилиндровый оппозитный двигатель с системой изменения фаз газораспределения</div>
+                        <ul class="card-features">
+                            <li>Мощность: 525 л.с. при 8250 об/мин</li>
+                            <li>Крутящий момент: 465 Нм при 6000 об/мин</li>
+                            <li>Красная зона: 9000 об/мин</li>
+                        </ul>
+                        <button class="btn-tertiary" aria-expanded="false" aria-controls="engine-details">
+                            <i class="fas fa-info-circle" aria-hidden="true"></i>
+                            <span>Подробнее</span>
+                        </button>
+                    </div>
+                    <div class="card-year">2023</div>
+                </div>
+                
+                <div class="glass-card" role="article" aria-labelledby="transmission-title">
+                    <div class="glass-card-content">
+                        <div class="card-icon"><i class="fas fa-cog" aria-hidden="true"></i></div>
+                        <h3 id="transmission-title" class="card-title">Трансмиссия</h3>
+                        <div class="card-value" data-target="7" aria-live="polite">0</div>
+                        <div class="card-unit">ступеней</div>
+                        <div class="card-desc">Роботизированная коробка передач PDK с системой двойного сцепления</div>
+                        <ul class="card-features">
+                            <li>Система запуска Launch Control</li>
+                            <li>Электронный дифференциал повышенного трения</li>
+                            <li>Молниеносные переключения</li>
+                        </ul>
+                        <button class="btn-tertiary" aria-expanded="false" aria-controls="transmission-details">
+                            <i class="fas fa-info-circle" aria-hidden="true"></i>
+                            <span>Подробнее</span>
+                        </button>
+                    </div>
+                    <div class="card-year">2023</div>
+                </div>
+                
+                <div class="glass-card" role="article" aria-labelledby="aerodynamics-title">
+                    <div class="glass-card-content">
+                        <div class="card-icon"><i class="fas fa-wind" aria-hidden="true"></i></div>
+                        <h3 id="aerodynamics-title" class="card-title">Аэродинамика</h3>
+                        <div class="card-value" data-target="860" aria-live="polite">0</div>
+                        <div class="card-unit">кг</div>
+                        <div class="card-desc">Рекордная прижимная сила при 200 км/ч</div>
+                        <ul class="card-features">
+                            <li>Активная система DRS</li>
+                            <li>Регулируемое заднее антикрыло</li>
+                            <li>Передний диффузор</li>
+                        </ul>
+                        <button class="btn-tertiary" aria-expanded="false" aria-controls="aerodynamics-details">
+                            <i class="fas fa-info-circle" aria-hidden="true"></i>
+                            <span>Подробнее</span>
+                        </button>
+                    </div>
+                    <div class="card-year">2023</div>
+                </div>
+            </div>
+
+            <div class="specs-details">
+                <div class="detail-card" id="engine-details">
+                    <h3><i class="fas fa-cogs" aria-hidden="true"></i> Двигатель и трансмиссия</h3>
+                    <div class="detail-content">
+                        <div class="detail-item">
+                            <span class="detail-label">Тип двигателя</span>
+                            <span class="detail-value">6-цилиндровый оппозитный</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Рабочий объем</span>
+                            <span class="detail-value">3996 см³</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Мощность</span>
+                            <span class="detail-value">525 л.с. при 8250 об/мин</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Крутящий момент</span>
+                            <span class="detail-value">465 Нм при 6000 об/мин</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Коробка передач</span>
+                            <span class="detail-value">7-ступенчатая PDK</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Привод</span>
+                            <span class="detail-value">Задний</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="detail-card" id="transmission-details">
+                    <h3><i class="fas fa-tachometer-alt" aria-hidden="true"></i> Ходовые характеристики</h3>
+                    <div class="detail-content">
+                        <div class="detail-item">
+                            <span class="detail-label">Разгон 0-100 км/ч</span>
+                            <span class="detail-value">3.2 секунды</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Максимальная скорость</span>
+                            <span class="detail-value">312 км/ч</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Тормозной путь 100-0 км/ч</span>
+                            <span class="detail-value">31.5 метра</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Расход топлива</span>
+                            <span class="detail-value">12.8 л/100 км</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Выбросы CO2</span>
+                            <span class="detail-value">292 г/км</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Вес</span>
+                            <span class="detail-value">1450 кг (сухой)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Design Section -->
+    <section id="design" class="design" aria-labelledby="design-title">
+        <div class="design-bg" aria-hidden="true"></div>
+        <div class="container">
+            <h2 id="design-title" class="section-title">Экстерьер и Интерьер</h2>
+            <p class="section-subtitle">Совершенство в каждой линии</p>
+            
+            <div class="design-grid">
+                <div class="glass-card horizontal" role="article">
+                    <div class="glass-card-content horizontal-content">
+                        <div class="design-image">
+                            <img 
+                                src="assets/images/design/aerodynamics.jpg" 
+                                alt="Аэродинамический профиль Porsche 911 GT3 RS с активным антикрылом и воздухозаборниками"
+                                class="lazy-image"
+                                loading="lazy"
+                                width="800"
+                                height="600"
+                                data-image-type="design"
+                                data-image-category="aerodynamics"
+                                onerror="window.porscheApp?.modules?.get('lazyLoader')?.handleImageError(this, 'HTML onerror')"
+                            >
+                            <div class="image-fallback" style="display: none;">
+                                <i class="fas fa-car-side fa-3x"></i>
+                                <p>Аэродинамический профиль Porsche 911 GT3 RS</p>
+                                <small>Изображение не загружено</small>
+                            </div>
+                        </div>
+                        <div class="design-text">
+                            <h3>Аэродинамический шедевр</h3>
+                            <p>Каждая линия кузова Porsche 911 GT3 RS создана для максимальной эффективности. Активное переднее антикрыло, регулируемый задний спойлер и оптимизированные воздуховоды работают вместе, создавая прижимную силу до 860 кг.</p>
+                            <ul class="design-features">
+                                <li><i class="fas fa-check" aria-hidden="true"></i> Активная аэродинамика с DRS</li>
+                                <li><i class="fas fa-check" aria-hidden="true"></i> Карбоновые компоненты кузова</li>
+                                <li><i class="fas fa-check" aria-hidden="true"></i> Оптимизированные воздуховоды охлаждения</li>
+                            </ul>
+                            <button class="btn-secondary">
+                                <i class="fas fa-expand" aria-hidden="true"></i>
+                                <span>Узнать больше</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="glass-card horizontal reverse" role="article">
+                    <div class="glass-card-content horizontal-content">
+                        <div class="design-text">
+                            <h3>Интерьер гонщика</h3>
+                            <p>Салон Porsche 911 GT3 RS сочетает в себе гоночную функциональность и премиальный комфорт. Карбоновые сидения с ковшами, алькантара и современная цифровая приборная панель создают атмосферу настоящего гоночного автомобиля.</p>
+                            <ul class="design-features">
+                                <li><i class="fas fa-check" aria-hidden="true"></i> Карбоновые спортивные сидения</li>
+                                <li><i class="fas fa-check" aria-hidden="true"></i> Ручка переключения передач из магния</li>
+                                <li><i class="fas fa-check" aria-hidden="true"></i> Цифровая приборная панель</li>
+                            </ul>
+                            <button class="btn-secondary">
+                                <i class="fas fa-expand" aria-hidden="true"></i>
+                                <span>Узнать больше</span>
+                            </button>
+                        </div>
+                        <div class="design-image">
+                            <img 
+                                src="assets/images/design/interior.jpg" 
+                                alt="Эргономичный интерьер Porsche 911 GT3 RS с карбоновыми сиденьями и спортивным рулём"
+                                class="lazy-image"
+                                loading="lazy"
+                                width="800"
+                                height="600"
+                                data-image-type="design"
+                                data-image-category="interior"
+                                onerror="window.porscheApp?.modules?.get('lazyLoader')?.handleImageError(this, 'HTML onerror')"
+                            >
+                            <div class="image-fallback" style="display: none;">
+                                <i class="fas fa-chair fa-3x"></i>
+                                <p>Эргономичный интерьер Porsche 911 GT3 RS</p>
+                                <small>Изображение не загружено</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="gallery" aria-labelledby="gallery-title">
+        <div class="gallery-bg" aria-hidden="true"></div>
+        <div class="container">
+            <h2 id="gallery-title" class="section-title">Галерея</h2>
+            <p class="section-subtitle">Визуальное наслаждение в каждой детали</p>
+            
+            <div class="gallery-tabs" role="tablist" aria-label="Категории галереи">
+                <button class="gallery-tab active" 
+                        data-category="exterior" 
+                        role="tab" 
+                        aria-selected="true" 
+                        aria-controls="exterior-gallery"
+                        id="tab-exterior">
+                    Экстерьер
+                </button>
+                <button class="gallery-tab" 
+                        data-category="interior" 
+                        role="tab" 
+                        aria-selected="false" 
+                        aria-controls="interior-gallery"
+                        id="tab-interior">
+                    Интерьер
+                </button>
+                <button class="gallery-tab" 
+                        data-category="details" 
+                        role="tab" 
+                        aria-selected="false" 
+                        aria-controls="details-gallery"
+                        id="tab-details">
+                    Детали
+                </button>
+                <button class="gallery-tab" 
+                        data-category="performance" 
+                        role="tab" 
+                        aria-selected="false" 
+                        aria-controls="performance-gallery"
+                        id="tab-performance">
+                    Производительность
+                </button>
+            </div>
+            
+            <div class="gallery-container">
+                <div class="gallery-grid" id="exterior-gallery" role="tabpanel" aria-labelledby="tab-exterior">
+                    <!-- Экстерьер -->
+                    <div class="gallery-item exterior">
+                        <img 
+                            src="assets/images/gallery/exterior/front.jpg" 
+                            alt="Агрессивный передок Porsche 911 GT3 RS с улучшенной аэродинамикой и большими воздухозаборниками"
+                            class="lazy-image"
+                            loading="lazy"
+                            width="400"
+                            height="300"
+                            data-image-type="gallery"
+                            data-image-category="exterior"
+                            onerror="window.porscheApp?.modules?.get('lazyLoader')?.handleImageError(this, 'HTML onerror')"
+                        >
+                        <div class="image-fallback" style="display: none;">
+                            <i class="fas fa-car fa-3x"></i>
+                            <p>Агрессивный передок Porsche 911 GT3 RS</p>
+                            <small>Изображение не загружено</small>
+                        </div>
+                        <div class="gallery-overlay">
+                            <h4>Агрессивный передок</h4>
+                            <p>Улучшенная аэродинамика и система охлаждения</p>
+                            <button class="btn-tertiary" aria-label="Увеличить изображение агрессивного передка">
+                                <i class="fas fa-search" aria-hidden="true"></i>
+                                <span>Увеличить</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="gallery-item exterior">
+                        <img 
+                            src="assets/images/gallery/exterior/side.jpg" 
+                            alt="Спортивный профиль Porsche 911 GT3 RS с агрессивными линиями и большими колёсными арками"
+                            class="lazy-image"
+                            loading="lazy"
+                            width="400"
+                            height="300"
+                            data-image-type="gallery"
+                            data-image-category="exterior"
+                            onerror="window.porscheApp?.modules?.get('lazyLoader')?.handleImageError(this, 'HTML onerror')"
+                        >
+                        <div class="image-fallback" style="display: none;">
+                            <i class="fas fa-car-side fa-3x"></i>
+                            <p>Спортивный профиль Porsche 911 GT3 RS</p>
+                            <small>Изображение не загружено</small>
+                        </div>
+                        <div class="gallery-overlay">
+                            <h4>Спортивный профиль</h4>
+                            <p>Агрессивные линии и воздухозаборники</p>
+                            <button class="btn-tertiary" aria-label="Увеличить изображение спортивного профиля">
+                                <i class="fas fa-search" aria-hidden="true"></i>
+                                <span>Увеличить</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="gallery-item exterior">
+                        <img 
+                            src="assets/images/gallery/exterior/rear.jpg" 
+                            alt="Задняя часть Porsche 911 GT3 RS с большим антикрылом и двойными выхлопными трубами"
+                            class="lazy-image"
+                            loading="lazy"
+                            width="400"
+                            height="300"
+                            data-image-type="gallery"
+                            data-image-category="exterior"
+                            onerror="window.porscheApp?.modules?.get('lazyLoader')?.handleImageError(this, 'HTML onerror')"
+                        >
+                        <div class="image-fallback" style="display: none;">
+                            <i class="fas fa-car-rear fa-3x"></i>
+                            <p>Задняя часть Porsche 911 GT3 RS</p>
+                            <small>Изображение не загружено</small>
+                        </div>
+                        <div class="gallery-overlay">
+                            <h4>Задняя часть</h4>
+                            <p>Большое антикрыло и спортивная выхлопная система</p>
+                            <button class="btn-tertiary" aria-label="Увеличить изображение задней части">
+                                <i class="fas fa-search" aria-hidden="true"></i>
+                                <span>Увеличить</span>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Интерьер -->
+                    <div class="gallery-item interior">
+                        <img 
+                            src="assets/images/gallery/interior/interior.jpg" 
+                            alt="Эргономичный салон Porsche 911 GT3 RS с карбоновыми элементами и спортивными сиденьями"
+                            class="lazy-image"
+                            loading="lazy"
+                            width="400"
+                            height="300"
+                            data-image-type="gallery"
+                            data-image-category="interior"
+                            onerror="window.porscheApp?.modules?.get('lazyLoader')?.handleImageError(this, 'HTML onerror')"
+                        >
+                        <div class="image-fallback" style="display: none;">
+                            <i class="fas fa-chair fa-3x"></i>
+                            <p>Эргономичный салон Porsche 911 GT3 RS</p>
+                            <small>Изображение не загружено</small>
+                        </div>
+                        <div class="gallery-overlay">
+                            <h4>Эргономичный салон</h4>
+                            <p>Карбоновые элементы и спортивные сидения</p>
+                            <button class="btn-tertiary" aria-label="Увеличить изображение эргономичного салона">
+                                <i class="fas fa-search" aria-hidden="true"></i>
+                                <span>Увеличить</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="gallery-item interior">
+                        <img 
+                            src="assets/images/gallery/interior/dashboard.jpg" 
+                            alt="Цифровая приборная панель Porsche 911 GT3 RS с гоночными режимами"
+                            class="lazy-image"
+                            loading="lazy"
+                            width="400"
+                            height="300"
+                            data-image-type="gallery"
+                            data-image-category="interior"
+                            onerror="window.porscheApp?.modules?.get('lazyLoader')?.handleImageError(this, 'HTML onerror')"
+                        >
+                        <div class="image-fallback" style="display: none;">
+                            <i class="fas fa-tachometer-alt fa-3x"></i>
+                            <p>Цифровая приборная панель Porsche 911 GT3 RS</p>
+                            <small>Изображение не загружено</small>
+                        </div>
+                        <div class="gallery-overlay">
+                            <h4>Цифровая приборная панель</h4>
+                            <p>Современные технологии и эргономика</p>
+                            <button class="btn-tertiary" aria-label="Увеличить изображение приборной панели">
+                                <i class="fas fa-search" aria-hidden="true"></i>
+                                <span>Увеличить</span>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Детали -->
+                    <div class="gallery-item details">
+                        <img 
+                            src="assets/images/gallery/details/engine.jpg" 
+                            alt="4.0-литровый оппозитный двигатель Porsche 911 GT3 RS мощностью 525 л.с."
+                            class="lazy-image"
+                            loading="lazy"
+                            width="400"
+                            height="300"
+                            data-image-type="gallery"
+                            data-image-category="details"
+                            onerror="window.porscheApp?.modules?.get('lazyLoader')?.handleImageError(this, 'HTML onerror')"
+                        >
+                        <div class="image-fallback" style="display: none;">
+                            <i class="fas fa-cogs fa-3x"></i>
+                            <p>4.0-литровый двигатель Porsche 911 GT3 RS</p>
+                            <small>Изображение не загружено</small>
+                        </div>
+                        <div class="gallery-overlay">
+                            <h4>4.0-литровый двигатель</h4>
+                            <p>Оппозитный двигатель мощностью 525 л.с.</p>
+                            <button class="btn-tertiary" aria-label="Увеличить изображение двигателя">
+                                <i class="fas fa-search" aria-hidden="true"></i>
+                                <span>Увеличить</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="gallery-item details">
+                        <img 
+                            src="assets/images/gallery/details/brakes.jpg" 
+                            alt="Карбон-керамические тормоза Porsche 911 GT3 RS с красными суппортами"
+                            class="lazy-image"
+                            loading="lazy"
+                            width="400"
+                            height="300"
+                            data-image-type="gallery"
+                            data-image-category="details"
+                            onerror="window.porscheApp?.modules?.get('lazyLoader')?.handleImageError(this, 'HTML onerror')"
+                        >
+                        <div class="image-fallback" style="display: none;">
+                            <i class="fas fa-braille fa-3x"></i>
+                            <p>Карбон-керамические тормоза Porsche 911 GT3 RS</p>
+                            <small>Изображение не загружено</small>
+                        </div>
+                        <div class="gallery-overlay">
+                            <h4>Карбон-керамические тормоза</h4>
+                            <p>Максимальная эффективность торможения</p>
+                            <button class="btn-tertiary" aria-label="Увеличить изображение тормозов">
+                                <i class="fas fa-search" aria-hidden="true"></i>
+                                <span>Увеличить</span>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Производительность -->
+                    <div class="gallery-item performance">
+                        <img 
+                            src="assets/images/gallery/performance/track.jpg" 
+                            alt="Porsche 911 GT3 RS на гоночной трассе Нюрбургринг"
+                            class="lazy-image"
+                            loading="lazy"
+                            width="400"
+                            height="300"
+                            data-image-type="gallery"
+                            data-image-category="performance"
+                            onerror="window.porscheApp?.modules?.get('lazyLoader')?.handleImageError(this, 'HTML onerror')"
+                        >
+                        <div class="image-fallback" style="display: none;">
+                            <i class="fas fa-flag-checkered fa-3x"></i>
+                            <p>Porsche 911 GT3 RS на гоночной трассе</p>
+                            <small>Изображение не загружено</small>
+                        </div>
+                        <div class="gallery-overlay">
+                            <h4>На гоночной трассе</h4>
+                            <p>Максимальная производительность</p>
+                            <button class="btn-tertiary" aria-label="Увеличить изображение на трассе">
+                                <i class="fas fa-search" aria-hidden="true"></i>
+                                <span>Увеличить</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="gallery-item performance">
+                        <img 
+                            src="assets/images/gallery/performance/dynamic.jpg" 
+                            alt="Porsche 911 GT3 RS в динамике на извилистой дороге"
+                            class="lazy-image"
+                            loading="lazy"
+                            width="400"
+                            height="300"
+                            data-image-type="gallery"
+                            data-image-category="performance"
+                            onerror="window.porscheApp?.modules?.get('lazyLoader')?.handleImageError(this, 'HTML onerror')"
+                        >
+                        <div class="image-fallback" style="display: none;">
+                            <i class="fas fa-running fa-3x"></i>
+                            <p>Porsche 911 GT3 RS в динамике</p>
+                            <small>Изображение не загружено</small>
+                        </div>
+                        <div class="gallery-overlay">
+                            <h4>Динамика движения</h4>
+                            <p>Идеальная управляемость</p>
+                            <button class="btn-tertiary" aria-label="Увеличить изображение в динамике">
+                                <i class="fas fa-search" aria-hidden="true"></i>
+                                <span>Увеличить</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technologies -->
+    <section id="tech" class="tech" aria-labelledby="tech-title">
+        <div class="tech-bg" aria-hidden="true"></div>
+        <div class="container">
+            <h2 id="tech-title" class="section-title">Передовые технологии</h2>
+            <p class="section-subtitle">Инновации из мира motorsport для дорог общего пользования</p>
+            
+            <div class="tech-grid">
+                <div class="glass-card" role="article">
+                    <div class="glass-card-content">
+                        <div class="tech-icon"><i class="fas fa-wind" aria-hidden="true"></i></div>
+                        <h3 class="tech-title">Активная аэродинамика</h3>
+                        <p class="tech-desc">Инновационная система аэродинамических элементов создает прижимную силу до 860 кг для максимального сцепления на высоких скоростях.</p>
+                        <ul class="tech-features">
+                            <li>Активная система DRS (Drag Reduction System)</li>
+                            <li>Регулируемое заднее антикрыло с 3 положениями</li>
+                            <li>Передний диффузор с увеличенным охлаждением тормозов</li>
+                            <li>Оптимизированные воздуховоды</li>
+                        </ul>
+                        <button class="btn-secondary">
+                            <i class="fas fa-rocket" aria-hidden="true"></i>
+                            <span>Изучить технологии</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="glass-card" role="article">
+                    <div class="glass-card-content">
+                        <div class="tech-icon"><i class="fas fa-cogs" aria-hidden="true"></i></div>
+                        <h3 class="tech-title">Шасси и подвеска</h3>
+                        <p class="tech-desc">Адаптивная подвеска с системой активного стабилизатора поперечной устойчивости обеспечивает исключительную управляемость.</p>
+                        <ul class="tech-features">
+                            <li>Porsche Active Suspension Management (PASM)</li>
+                            <li>Карбон-керамические тормоза (PCCB)</li>
+                            <li>Регулируемая система стабилизаторов</li>
+                            <li>Спортивная подвеска с магнитным управлением</li>
+                        </ul>
+                        <button class="btn-secondary">
+                            <i class="fas fa-rocket" aria-hidden="true"></i>
+                            <span>Изучить технологии</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="glass-card" role="article">
+                    <div class="glass-card-content">
+                        <div class="tech-icon"><i class="fas fa-cog" aria-hidden="true"></i></div>
+                        <h3 class="tech-title">Трансмиссия</h3>
+                        <p class="tech-desc">7-ступенчатая роботизированная коробка передач PDK с системой двойного сцепления для молниеносных переключений.</p>
+                        <ul class="tech-features">
+                            <li>7-ступенчатая коробка PDK с двойным сцеплением</li>
+                            <li>Электронный дифференциал повышенного трения</li>
+                            <li>Система запуска Launch Control</li>
+                            <li>Режимы вождения: Normal, Sport, Track</li>
+                        </ul>
+                        <button class="btn-secondary">
+                            <i class="fas fa-rocket" aria-hidden="true"></i>
+                            <span>Изучить технологии</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="tech-features-grid">
+                <div class="feature-item" role="listitem">
+                    <div class="feature-icon"><i class="fas fa-microchip" aria-hidden="true"></i></div>
+                    <h4>Умная электроника</h4>
+                    <p>Передовые системы контроля тяги и стабилизации</p>
+                </div>
+                <div class="feature-item" role="listitem">
+                    <div class="feature-icon"><i class="fas fa-tachometer-alt" aria-hidden="true"></i></div>
+                    <h4>Гоночные режимы</h4>
+                    <p>Специальные настройки для трековой езды</p>
+                </div>
+                <div class="feature-item" role="listitem">
+                    <div class="feature-icon"><i class="fas fa-bolt" aria-hidden="true"></i></div>
+                    <h4>Мгновенный отклик</h4>
+                    <p>Оптимизированные системы управления</p>
+                </div>
+                <div class="feature-item" role="listitem">
+                    <div class="feature-icon"><i class="fas fa-shield-alt" aria-hidden="true"></i></div>
+                    <h4>Безопасность</h4>
+                    <p>Современные системы активной безопасности</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Performance -->
+    <section id="performance" class="performance" aria-labelledby="performance-title">
+        <div class="performance-bg" aria-hidden="true"></div>
+        <div class="container">
+            <h2 id="performance-title" class="section-title">Производительность</h2>
+            <p class="section-subtitle">Рекорды и достижения на гоночных трассах</p>
+            
+            <div class="performance-content">
+                <div class="performance-text">
+                    <h3>Легенда треков</h3>
+                    <p>Porsche 911 GT3 RS устанавливает новые стандарты производительности на гоночных трассах по всему миру. Благодаря улучшенной аэродинамике и мощному двигателю, автомобиль демонстрирует исключительные результаты.</p>
+                    
+                    <div class="performance-stats">
+                        <div class="perf-stat" role="listitem">
+                            <div class="perf-value">6:49<span>.328</span></div>
+                            <div class="perf-label">Нюрбургринг Нордшляйфе</div>
+                            <div class="perf-desc">Рекордный круг для автомобилей своего класса</div>
+                        </div>
+                        <div class="perf-stat" role="listitem">
+                            <div class="perf-value">1:26<span>.45</span></div>
+                            <div class="perf-label">Хоккенхаймринг GP</div>
+                            <div class="perf-desc">Выдающееся время на технической трассе</div>
+                        </div>
+                    </div>
+                    
+                    <div class="performance-features">
+                        <div class="perf-feature">
+                            <i class="fas fa-rocket" aria-hidden="true"></i>
+                            <span>Мгновенный отклик на газ</span>
+                        </div>
+                        <div class="perf-feature">
+                            <i class="fas fa-braille" aria-hidden="true"></i>
+                            <span>Идеальная балансировка</span>
+                        </div>
+                        <div class="perf-feature">
+                            <i class="fas fa-wind" aria-hidden="true"></i>
+                            <span>Стабильность на высоких скоростях</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="performance-visual">
+                    <div class="speedometer" aria-label="Спидометр: максимальная скорость 312 км/ч">
+                        <div class="speed-value">312</div>
+                        <div class="speed-unit">км/ч</div>
+                        <div class="speed-label">Максимальная скорость</div>
+                        <div class="speed-details">
+                            <div class="speed-detail">
+                                <span>0-100 км/ч</span>
+                                <strong>3.2с</strong>
+                            </div>
+                            <div class="speed-detail">
+                                <span>0-200 км/ч</span>
+                                <strong>10.6с</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Driving Experience -->
+    <section id="driving" class="driving-experience" aria-labelledby="driving-title">
+        <div class="driving-bg" aria-hidden="true"></div>
+        <div class="container">
+            <h2 id="driving-title" class="section-title">Впечатления от вождения</h2>
+            <p class="section-subtitle">То, что нельзя описать словами</p>
+            
+            <div class="experience-grid">
+                <div class="glass-card" role="article">
+                    <div class="glass-card-content">
+                        <div class="experience-icon"><i class="fas fa-road" aria-hidden="true"></i></div>
+                        <h3>На дороге</h3>
+                        <p>Идеальный баланс между комфортом и спортивностью. Porsche 911 GT3 RS ведет себя предсказуемо и уверенно на любом покрытии.</p>
+                        <ul class="experience-features">
+                            <li>Адаптивная подвеска для комфортной езды</li>
+                            <li>Точное рулевое управление</li>
+                            <li>Отличная обзорность</li>
+                        </ul>
+                        <button class="btn-tertiary">
+                            <i class="fas fa-play" aria-hidden="true"></i>
+                            <span>Смотреть видео</span>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="glass-card" role="article">
+                    <div class="glass-card-content">
+                        <div class="experience-icon"><i class="fas fa-flag-checkered" aria-hidden="true"></i></div>
+                        <h3>На треке</h3>
+                        <p>Абсолютная производительность, которая раскрывается на гоночной трассе. Каждая система работает на пределе возможностей.</p>
+                        <ul class="experience-features">
+                            <li>Максимальная прижимная сила</li>
+                            <li>Мгновенные переключения передач</li>
+                            <li>Превосходное торможение</li>
+                        </ul>
+                        <button class="btn-tertiary">
+                            <i class="fas fa-play" aria-hidden="true"></i>
+                            <span>Смотреть видео</span>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="glass-card" role="article">
+                    <div class="glass-card-content">
+                        <div class="experience-icon"><i class="fas fa-mountain" aria-hidden="true"></i></div>
+                        <h3>В горах</h3>
+                        <p>Идеальный автомобиль для извилистых горных дорог. Точность управления и мощный двигатель делают каждую поездку незабываемой.</p>
+                        <ul class="experience-features">
+                            <li>Идеальная развесовка</li>
+                            <li>Мгновенный отклик на команды</li>
+                            <li>Невероятное сцепление</li>
+                        </ul>
+                        <button class="btn-tertiary">
+                            <i class="fas fa-play" aria-hidden="true"></i>
+                            <span>Смотреть видео</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Color Configurator -->
+    <section class="color-config" aria-labelledby="color-config-title">
+        <div class="color-bg" aria-hidden="true"></div>
+        <div class="container">
+            <h2 id="color-config-title" class="section-title">Палитра цветов</h2>
+            <p class="section-subtitle">Выберите цвет, который отражает ваш стиль</p>
+            
+            <div class="color-categories">
+                <div class="color-category">
+                    <h3>Стандартные цвета</h3>
+                    <div class="color-options">
+                        <div class="color-option active" data-color="black" data-name="Черный" data-price="0">
+                            <div class="color-sample" style="background-color: #1a1a1a;"></div>
+                            <div class="color-info">
+                                <div class="color-name">Черный</div>
+                                <div class="color-price">Включено в цену</div>
+                            </div>
+                        </div>
+                        <div class="color-option" data-color="white" data-name="Белый" data-price="0">
+                            <div class="color-sample" style="background-color: #ffffff; border: 1px solid #333;"></div>
+                            <div class="color-info">
+                                <div class="color-name">Белый</div>
+                                <div class="color-price">Включено в цену</div>
+                            </div>
+                        </div>
+                        <div class="color-option" data-color="silver" data-name="Серебристый" data-price="0">
+                            <div class="color-sample" style="background-color: #c0c0c0;"></div>
+                            <div class="color-info">
+                                <div class="color-name">Серебристый</div>
+                                <div class="color-price">Включено в цену</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="color-category">
+                    <h3>Металлические цвета</h3>
+                    <div class="color-options">
+                        <div class="color-option" data-color="gt-silver" data-name="GT Серебро" data-price="1800">
+                            <div class="color-sample" style="background: linear-gradient(45deg, #a0a0a0, #e0e0e0);"></div>
+                            <div class="color-info">
+                                <div class="color-name">GT Серебро</div>
+                                <div class="color-price">+ $1,800</div>
+                            </div>
+                        </div>
+                        <div class="color-option" data-color="met-black" data-name="Металлик Черный" data-price="2200">
+                            <div class="color-sample" style="background: linear-gradient(45deg, #2a2a2a, #4a4a4a);"></div>
+                            <div class="color-info">
+                                <div class="color-name">Металлик Черный</div>
+                                <div class="color-price">+ $2,200</div>
+                            </div>
+                        </div>
+                        <div class="color-option" data-color="night-blue" data-name="Ночной Синий" data-price="2500">
+                            <div class="color-sample" style="background: linear-gradient(45deg, #1a237e, #283593);"></div>
+                            <div class="color-info">
+                                <div class="color-name">Ночной Синий</div>
+                                <div class="color-price">+ $2,500</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="color-category">
+                    <h3>Специальные цвета</h3>
+                    <div class="color-options">
+                        <div class="color-option" data-color="racing-yellow" data-name="Рейсинг Желтый" data-price="3100">
+                            <div class="color-sample" style="background-color: #ffcc00;"></div>
+                            <div class="color-info">
+                                <div class="color-name">Рейсинг Желтый</div>
+                                <div class="color-price">+ $3,100</div>
+                            </div>
+                        </div>
+                        <div class="color-option" data-color="guards-red" data-name="Гвардейский Красный" data-price="2500">
+                            <div class="color-sample" style="background-color: #c00a0a;"></div>
+                            <div class="color-info">
+                                <div class="color-name">Гвардейский Красный</div>
+                                <div class="color-price">+ $2,500</div>
+                            </div>
+                        </div>
+                        <div class="color-option" data-color="miami-blue" data-name="Майами Синий" data-price="3200">
+                            <div class="color-sample" style="background-color: #00a6d6;"></div>
+                            <div class="color-info">
+                                <div class="color-name">Майами Синий</div>
+                                <div class="color-price">+ $3,200</div>
+                            </div>
+                        </div>
+                        <div class="color-option" data-color="lava-orange" data-name="Лава Оранж" data-price="2900">
+                            <div class="color-sample" style="background-color: #ff7700;"></div>
+                            <div class="color-info">
+                                <div class="color-name">Лава Оранж</div>
+                                <div class="color-price">+ $2,900</div>
+                            </div>
+                        </div>
+                        <div class="color-option" data-color="python-green" data-name="Питон Зеленый" data-price="3500">
+                            <div class="color-sample" style="background-color: #2e8b57;"></div>
+                            <div class="color-info">
+                                <div class="color-name">Питон Зеленый</div>
+                                <div class="color-price">+ $3,500</div>
+                            </div>
+                        </div>
+                        <div class="color-option" data-color="ultraviolet" data-name="Ультрафиолет" data-price="3800">
+                            <div class="color-sample" style="background-color: #6a0dad;"></div>
+                            <div class="color-info">
+                                <div class="color-name">Ультрафиолет</div>
+                                <div class="color-price">+ $3,800</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="color-preview-container">
+                <div class="color-preview">
+                    <div class="preview-image">
+                        <div class="image-placeholder color-preview-img">
+                            <i class="fas fa-car fa-4x" aria-hidden="true"></i>
+                            <p>3D Предпросмотр Porsche 911 GT3 RS</p>
+                            <small>Выберите цвет для просмотра</small>
+                        </div>
+                    </div>
+                    <div class="preview-controls">
+                        <button class="btn-tertiary active" data-view="front">Спереди</button>
+                        <button class="btn-tertiary" data-view="side">Сбоку</button>
+                        <button class="btn-tertiary" data-view="rear">Сзади</button>
+                    </div>
+                </div>
+                <div class="color-info-panel">
+                    <h3 class="color-current-name">Черный</h3>
+                    <div class="color-price-tag">Включено в базовую цену</div>
+                    <p class="color-description">Классический черный цвет подчеркивает агрессивные линии Porsche 911 GT3 RS и создает впечатляющий визуальный эффект. Идеально сочетается с любым интерьером.</p>
+                    
+                    <div class="color-details">
+                        <div class="detail">
+                            <span>Тип покрытия:</span>
+                            <strong>Матовая поверхность</strong>
+                        </div>
+                        <div class="detail">
+                            <span>Уход:</span>
+                            <strong>Специальные средства</strong>
+                        </div>
+                        <div class="detail">
+                            <span>Доступность:</span>
+                            <strong>В наличии</strong>
+                        </div>
+                    </div>
+                    
+                    <button class="btn-secondary">
+                        <i class="fas fa-palette" aria-hidden="true"></i>
+                        <span>Выбрать этот цвет</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline -->
+    <section id="history" class="history" aria-labelledby="history-title">
+        <div class="history-bg" aria-hidden="true"></div>
+        <div class="container">
+            <h2 id="history-title" class="section-title">История легенды</h2>
+            <p class="section-subtitle">Эволюция гоночного наследия с 1999 года</p>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-year">1999</div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">Первое поколение</h3>
+                        <p class="timeline-desc">Первый Porsche 911 GT3 представлен на автосалоне в Женеве. Оснащен 3.6-литровым двигателем мощностью 360 л.с. с системой изменения фаз газораспределения VarioCam.</p>
+                        <div class="timeline-features">
+                            <span>360 л.с.</span>
+                            <span>3.6L</span>
+                            <span>296 км/ч</span>
+                        </div>
+                        <button class="btn-tertiary">
+                            <i class="fas fa-history" aria-hidden="true"></i>
+                            <span>Подробнее</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">2003</div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">GT3 RS</h3>
+                        <p class="timeline-desc">Дебют первой версии GT3 RS с уменьшенным весом и улучшенной аэродинамикой для участия в гонках. Использование карбона и пластика позволило снизить массу на 50 кг.</p>
+                        <div class="timeline-features">
+                            <span>381 л.с.</span>
+                            <span>3.6L</span>
+                            <span>306 км/ч</span>
+                        </div>
+                        <button class="btn-tertiary">
+                            <i class="fas fa-history" aria-hidden="true"></i>
+                            <span>Подробнее</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">2010</div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">Новая платформа</h3>
+                        <p class="timeline-desc">Представлена модель на базе 997-го поколения с 3.8-литровым двигателем мощностью 450 л.с. Впервые применена система динамического управления двигателем.</p>
+                        <div class="timeline-features">
+                            <span>450 л.с.</span>
+                            <span>3.8L</span>
+                            <span>310 км/ч</span>
+                        </div>
+                        <button class="btn-tertiary">
+                            <i class="fas fa-history" aria-hidden="true"></i>
+                            <span>Подробнее</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">2018</div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">991.2 GT3 RS</h3>
+                        <p class="timeline-desc">Мощность увеличена до 520 л.с., появилась система активной аэродинамики с регулируемым задним антикрылом. Технология Porsche Dynamic Chassis Control стала стандартом.</p>
+                        <div class="timeline-features">
+                            <span>520 л.с.</span>
+                            <span>4.0L</span>
+                            <span>312 км/ч</span>
+                        </div>
+                        <button class="btn-tertiary">
+                            <i class="fas fa-history" aria-hidden="true"></i>
+                            <span>Подробнее</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">2022</div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">992 GT3 RS</h3>
+                        <p class="timeline-desc">Новейшее поколение с рекордной прижимной силой и системой DRS для максимальной производительности на трассе. Интеграция систем управления из motorsport.</p>
+                        <div class="timeline-features">
+                            <span>525 л.с.</span>
+                            <span>4.0L</span>
+                            <span>312 км/ч</span>
+                            <span>860 кг</span>
+                        </div>
+                        <button class="btn-tertiary">
+                            <i class="fas fa-history" aria-hidden="true"></i>
+                            <span>Подробнее</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Test Drive -->
+    <section id="test-drive" class="test-drive" aria-labelledby="test-drive-title">
+        <div class="test-drive-bg" aria-hidden="true"></div>
+        <div class="container">
+            <h2 id="test-drive-title" class="section-title">Заказать тест-драйв</h2>
+            <p class="section-subtitle">Почувствуйте мощь Porsche 911 GT3 RS за рулем</p>
+            
+            <div class="test-drive-content">
+                <div class="test-drive-info">
+                    <h3>Почему стоит выбрать тест-драйв?</h3>
+                    <ul class="test-drive-features">
+                        <li>
+                            <i class="fas fa-check-circle" aria-hidden="true"></i>
+                            <div>
+                                <strong>Профессиональный инструктор</strong>
+                                <span>Опытный пилот расскажет о всех возможностях автомобиля</span>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle" aria-hidden="true"></i>
+                            <div>
+                                <strong>Индивидуальный маршрут</strong>
+                                <span>Подберем дороги, которые раскроют потенциал GT3 RS</span>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle" aria-hidden="true"></i>
+                            <div>
+                                <strong>Безопасность</strong>
+                                <span>Все мероприятия проходят под контролем специалистов</span>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle" aria-hidden="true"></i>
+                            <div>
+                                <strong>Гибкий график</strong>
+                                <span>Выберите удобное время для тест-драйва</span>
+                            </div>
+                        </li>
+                    </ul>
+                    
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-phone" aria-hidden="true"></i>
+                            <div>
+                                <span>Телефон для записи</span>
+                                <strong>+7 (495) 123-45-67</strong>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-clock" aria-hidden="true"></i>
+                            <div>
+                                <span>Время работы</span>
+                                <strong>Ежедневно 9:00 - 21:00</strong>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                            <div>
+                                <span>Главный дилерский центр</span>
+                                <strong>Москва, Ленинградский проспект, 36</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="form-container">
+                    <form id="test-drive-form" novalidate>
+                        <div class="form-header">
+                            <h3>Запись на тест-драйв</h3>
+                            <p>Заполните форму и наш менеджер свяжется с вами в течение 15 минут</p>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name" class="form-label">Ваше имя *</label>
+                                <input type="text" id="name" name="name" class="form-input" placeholder="Иван Иванов" required
+                                       aria-describedby="name-error">
+                                <div id="name-error" class="field-error" aria-live="polite"></div>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone" class="form-label">Телефон *</label>
+                                <input type="tel" id="phone" name="phone" class="form-input" placeholder="+7 (999) 999-99-99" required
+                                       aria-describedby="phone-error">
+                                <div id="phone-error" class="field-error" aria-live="polite"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email" class="form-label">Email *</label>
+                                <input type="email" id="email" name="email" class="form-input" placeholder="ivan@example.com" required
+                                       aria-describedby="email-error">
+                                <div id="email-error" class="field-error" aria-live="polite"></div>
+                            </div>
+                            <div class="form-group">
+                                <label for="date" class="form-label">Предпочтительная дата</label>
+                                <input type="date" id="date" name="date" class="form-input"
+                                       aria-describedby="date-help">
+                                <div id="date-help" class="field-help">Выберите удобную дату для тест-драйва</div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="dealer" class="form-label">Выберите дилерский центр</label>
+                            <select id="dealer" name="dealer" class="form-input" required
+                                    aria-describedby="dealer-error">
+                                <option value="">-- Выберите дилера --</option>
+                                <option value="moscow">Москва, Ленинградский проспект, 36</option>
+                                <option value="spb">Санкт-Петербург, Каменноостровский проспект, 42</option>
+                                <option value="kazan">Казань, улица Парижской Коммуны, 8</option>
+                                <option value="ekb">Екатеринбург, улица Малышева, 51</option>
+                            </select>
+                            <div id="dealer-error" class="field-error" aria-live="polite"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message" class="form-label">Дополнительные пожелания</label>
+                            <textarea id="message" name="message" class="form-input" rows="4" placeholder="Расскажите о ваших предпочтениях..."
+                                      aria-describedby="message-help"></textarea>
+                            <div id="message-help" class="field-help">Необязательное поле</div>
+                        </div>
+                        
+                        <div class="form-submit">
+                            <button type="submit" class="btn-main">
+                                <i class="fas fa-paper-plane" aria-hidden="true"></i>
+                                <span>Отправить заявку</span>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer role="contentinfo">
+        <div class="footer-bg" aria-hidden="true"></div>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <a href="#" class="logo" aria-label="Porsche GT3 RS - На главную">
+                        <svg viewBox="0 0 100 30" fill="currentColor" aria-hidden="true">
+                            <path d="M40,10 L60,10 L60,20 L40,20 Z M30,15 L40,15 L40,25 L30,25 Z M60,15 L70,15 L70,25 L60,25 Z"/>
+                        </svg>
+                        <span>GT3 RS</span>
+                    </a>
+                    <p class="footer-desc">Porsche 911 GT3 RS - легенда гоночных трасс, созданная для тех, кто ценит совершенство и производительность. Технологии из мира motorsport для дорог общего пользования.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                        <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                        <a href="#" class="social-link" aria-label="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+                        <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+                        <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Модели Porsche</h3>
+                    <ul class="footer-links">
+                        <li><a href="#" class="footer-link">911 Carrera</a></li>
+                        <li><a href="#" class="footer-link">911 Turbo</a></li>
+                        <li><a href="#" class="footer-link">911 GT3</a></li>
+                        <li><a href="#" class="footer-link">Taycan</a></li>
+                        <li><a href="#" class="footer-link">Panamera</a></li>
+                        <li><a href="#" class="footer-link">Macan</a></li>
+                        <li><a href="#" class="footer-link">Cayenne</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>О Porsche</h3>
+                    <ul class="footer-links">
+                        <li><a href="#" class="footer-link">История компании</a></li>
+                        <li><a href="#" class="footer-link">Технологии и инновации</a></li>
+                        <li><a href="#" class="footer-link">Porsche Motorsport</a></li>
+                        <li><a href="#" class="footer-link">Мероприятия и драйвы</a></li>
+                        <li><a href="#" class="footer-link">Карьера в Porsche</a></li>
+                        <li><a href="#" class="footer-link">Контакты и дилеры</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Контакты</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-phone" aria-hidden="true"></i>
+                            <div>
+                                <span>Телефон</span>
+                                <strong>+7 (495) 123-45-67</strong>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope" aria-hidden="true"></i>
+                            <div>
+                                <span>Email</span>
+                                <strong>info@porsche.ru</strong>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                            <div>
+                                <span>Адрес</span>
+                                <strong>Москва, Ленинградский проспект, 36</strong>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-clock" aria-hidden="true"></i>
+                            <div>
+                                <span>Время работы</span>
+                                <strong>Пн-Вс: 9:00 - 21:00</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="copyright">
+                    <p>&copy; 2023 Porsche. Все права защищены.</p>
+                    <div class="footer-links">
+                        <a href="#" class="footer-link">Конфиденциальность</a>
+                        <a href="#" class="footer-link">Правовая информация</a>
+                        <a href="#" class="footer-link">Cookies</a>
+                        <a href="#" class="footer-link">Условия использования</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="scripts/main.js" type="module"></script>
+    
+    <!-- Analytics -->
+    <script>
+        // Google Analytics (пример)
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'GA_MEASUREMENT_ID');
+    </script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+import React from 'react';
+import HeroSection from '@/components/portfolio/HeroSection';
+import ProjectsSection from '@/components/portfolio/ProjectsSection';
+import SkillsSection from '@/components/portfolio/SkillsSection';
+import ExperienceSection from '@/components/portfolio/ExperienceSection';
+import ContactSection from '@/components/portfolio/ContactSection';
+import { Toaster } from "@/components/ui/toaster";
+
+export default function Home() {
+    return (
+        <div className="w-full pt-20 pb-24 space-y-32 md:space-y-48">
+            <HeroSection />
+            <ProjectsSection />
+            <SkillsSection />
+            <ExperienceSection />
+            <ContactSection />
+            <Toaster />
+        </div>
+    );
+}

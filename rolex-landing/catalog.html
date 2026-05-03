@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог часов Rolex | Официальный дилер</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/catalog.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Шапка -->
+    <header id="header">
+        <div class="container header-container">
+            <div class="header-left">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-crown logo-icon"></i>
+                    ROLEX<span>.</span>
+                </a>
+            </div>
+            
+            <div class="header-center">
+                <div class="input-container">
+                    <input type="text" id="search-input" required="">
+                    <div class="underline"></div>
+                    <label class="label">Поиск моделей</label>
+                </div>
+            </div>
+            
+            <div class="header-right">
+                <nav class="header-nav" id="mainNav">
+                    <ul>
+                        <li><a href="index.html" class="nav-link">Главная</a></li>
+                        <li><a href="index.html#about" class="nav-link">О бренде</a></li>
+                        <li><a href="index.html#collections" class="nav-link">Коллекции</a></li>
+                        <li><a href="index.html#features" class="nav-link">Преимущества</a></li>
+                        <li><a href="catalog.html" class="nav-link">Каталог</a></li>
+                        <li><a href="index.html#contact" class="nav-link">Контакты</a></li>
+                    </ul>
+                </nav>
+                
+                <div class="header-social">
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Каталог -->
+    <main class="catalog-page">
+        <div class="container">
+            <div class="catalog-header">
+                <h1>Каталог часов Rolex</h1>
+                <p>Выберите свою идеальную модель из нашего эксклюзивного ассортимента</p>
+            </div>
+            
+            <div class="catalog-content">
+                <!-- Фильтры -->
+                <aside class="filters-sidebar card">
+                    <h3>Фильтры</h3>
+                    
+                    <div class="filter-group">
+                        <h4>Коллекция</h4>
+                        <div class="radio-container">
+                            <div class="radio-wrapper">
+                                <label class="radio-button">
+                                    <input type="radio" name="collection" value="all" checked>
+                                    <span class="radio-checkmark"></span>
+                                    <span class="radio-label">Все модели</span>
+                                </label>
+                            </div>
+                            <div class="radio-wrapper">
+                                <label class="radio-button">
+                                    <input type="radio" name="collection" value="gmt">
+                                    <span class="radio-checkmark"></span>
+                                    <span class="radio-label">GMT-Master II</span>
+                                </label>
+                            </div>
+                            <div class="radio-wrapper">
+                                <label class="radio-button">
+                                    <input type="radio" name="collection" value="datejust">
+                                    <span class="radio-checkmark"></span>
+                                    <span class="radio-label">Datejust</span>
+                                </label>
+                            </div>
+                            <div class="radio-wrapper">
+                                <label class="radio-button">
+                                    <input type="radio" name="collection" value="daydate">
+                                    <span class="radio-checkmark"></span>
+                                    <span class="radio-label">Day-Date</span>
+                                </label>
+                            </div>
+                            <div class="radio-wrapper">
+                                <label class="radio-button">
+                                    <input type="radio" name="collection" value="submariner">
+                                    <span class="radio-checkmark"></span>
+                                    <span class="radio-label">Submariner</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <h4>Материал корпуса</h4>
+                        <div class="center">
+                            <label>
+                                <input type="checkbox" name="material" value="steel">
+                                <span>Нержавеющая сталь</span>
+                            </label>
+                        </div>
+                        <div class="center">
+                            <label>
+                                <input type="checkbox" name="material" value="gold">
+                                <span>Золото</span>
+                            </label>
+                        </div>
+                        <div class="center">
+                            <label>
+                                <input type="checkbox" name="material" value="two-tone">
+                                <span>Двухцветные</span>
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <h4>Ценовой диапазон</h4>
+                        <div class="price-range">
+                            <input type="range" min="500000" max="2000000" value="1500000" class="slider" id="priceRange">
+                            <div class="price-values">
+                                <span>500 000 руб.</span>
+                                <span id="priceValue">1 500 000 руб.</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button class="Btn filter-reset">
+                        Сбросить фильтры
+                        <svg class="svgIcon" viewBox="0 0 512 512" height="1em" xmlns="http://www.w3.org/2000/svg"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zm50.7-186.9L162.4 380.6c-19.4 7.5-38.5-11.6-31-31l55.5-144.3c3.3-8.5 9.9-15.1 18.4-18.4l144.3-55.5c19.4-7.5 38.5 11.6 31 31L325.1 306.7c-3.2 8.5-9.9 15.1-18.4 18.4zM288 256a32 32 0 1 0 -64 0 32 32 0 1 0 64 0z"></path></svg>
+                    </button>
+                </aside>
+                
+                <!-- Товары -->
+                <section class="products-grid">
+                    <div class="products-header">
+                        <div class="products-count">
+                            <span>Найдено: <strong>12</strong> моделей</span>
+                        </div>
+                        <div class="sort-options">
+                            <select id="sortSelect">
+                                <option value="popular">По популярности</option>
+                                <option value="price-low">Сначала дешевые</option>
+                                <option value="price-high">Сначала дорогие</option>
+                                <option value="new">Сначала новые</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="products-list">
+                        <!-- Товар 1 -->
+                        <div class="product-card card" data-collection="gmt" data-material="steel" data-price="650000">
+                            <div class="product-badge">Хит продаж</div>
+                            <div class="product-image">
+                                <img src="images/models/gmt-master-1.jpg" alt="Rolex GMT-Master II">
+                            </div>
+                            <div class="product-info">
+                                <h3>GMT-Master II 126710 Batman</h3>
+                                <p>Легендарные часы с функцией двух часовых поясов</p>
+                                <div class="product-meta">
+                                    <div class="product-price">650 000 руб.</div>
+                                    <div class="product-tags">
+                                        <span class="tag">GMT</span>
+                                        <span class="tag">Сталь</span>
+                                    </div>
+                                </div>
+                                <div class="product-actions">
+                                    <button class="Btn add-to-cart">
+                                        В корзину
+                                        <svg class="svgIcon" viewBox="0 0 512 512" height="1em" xmlns="http://www.w3.org/2000/svg"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zm50.7-186.9L162.4 380.6c-19.4 7.5-38.5-11.6-31-31l55.5-144.3c3.3-8.5 9.9-15.1 18.4-18.4l144.3-55.5c19.4-7.5 38.5 11.6 31 31L325.1 306.7c-3.2 8.5-9.9 15.1-18.4 18.4zM288 256a32 32 0 1 0 -64 0 32 32 0 1 0 64 0z"></path></svg>
+                                    </button>
+                                    <a href="#" class="cta view-details">
+                                        <span class="hover-underline-animation"> Подробнее </span>
+                                        <svg viewBox="0 0 46 16" height="10" width="30" xmlns="http://www.w3.org/2000/svg" id="arrow-horizontal">
+                                            <path transform="translate(30)" d="M8,0,6.545,1.455l5.506,5.506H-30V9.039H12.052L6.545,14.545,8,16l8-8Z" data-name="Path 10" id="Path_10"></path>
+                                        </svg>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Товар 2 -->
+                        <div class="product-card card" data-collection="datejust" data-material="gold" data-price="720000">
+                            <div class="product-badge">Новинка</div>
+                            <div class="product-image">
+                                <img src="images/models/datejust-1.jpg" alt="Rolex Datejust">
+                            </div>
+                            <div class="product-info">
+                                <h3>Datejust 36 mm 126281RBR</h3>
+                                <p>Классические часы с бриллиантами на циферблате</p>
+                                <div class="product-meta">
+                                    <div class="product-price">720 000 руб.</div>
+                                    <div class="product-tags">
+                                        <span class="tag">Золото</span>
+                                        <span class="tag">Бриллианты</span>
+                                    </div>
+                                </div>
+                                <div class="product-actions">
+                                    <button class="Btn add-to-cart">
+                                        В корзину
+                                        <svg class="svgIcon" viewBox="0 0 512 512" height="1em" xmlns="http://www.w3.org/2000/svg"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zm50.7-186.9L162.4 380.6c-19.4 7.5-38.5-11.6-31-31l55.5-144.3c3.3-8.5 9.9-15.1 18.4-18.4l144.3-55.5c19.4-7.5 38.5 11.6 31 31L325.1 306.7c-3.2 8.5-9.9 15.1-18.4 18.4zM288 256a32 32 0 1 0 -64 0 32 32 0 1 0 64 0z"></path></svg>
+                                    </button>
+                                    <a href="#" class="cta view-details">
+                                        <span class="hover-underline-animation"> Подробнее </span>
+                                        <svg viewBox="0 0 46 16" height="10" width="30" xmlns="http://www.w3.org/2000/svg" id="arrow-horizontal">
+                                            <path transform="translate(30)" d="M8,0,6.545,1.455l5.506,5.506H-30V9.039H12.052L6.545,14.545,8,16l8-8Z" data-name="Path 10" id="Path_10"></path>
+                                        </svg>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Товар 3 -->
+                        <div class="product-card card" data-collection="daydate" data-material="gold" data-price="980000">
+                            <div class="product-image">
+                                <img src="images/models/day-date-1.jpg" alt="Rolex Day-Date">
+                            </div>
+                            <div class="product-info">
+                                <h3>Day-Date 40 mm 228235</h3>
+                                <p>Престижная модель из розового золота</p>
+                                <div class="product-meta">
+                                    <div class="product-price">980 000 руб.</div>
+                                    <div class="product-tags">
+                                        <span class="tag">Розовое золото</span>
+                                        <span class="tag">President</span>
+                                    </div>
+                                </div>
+                                <div class="product-actions">
+                                    <button class="Btn add-to-cart">
+                                        В корзину
+                                        <svg class="svgIcon" viewBox="0 0 512 512" height="1em" xmlns="http://www.w3.org/2000/svg"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zm50.7-186.9L162.4 380.6c-19.4 7.5-38.5-11.6-31-31l55.5-144.3c3.3-8.5 9.9-15.1 18.4-18.4l144.3-55.5c19.4-7.5 38.5 11.6 31 31L325.1 306.7c-3.2 8.5-9.9 15.1-18.4 18.4zM288 256a32 32 0 1 0 -64 0 32 32 0 1 0 64 0z"></path></svg>
+                                    </button>
+                                    <a href="#" class="cta view-details">
+                                        <span class="hover-underline-animation"> Подробнее </span>
+                                        <svg viewBox="0 0 46 16" height="10" width="30" xmlns="http://www.w3.org/2000/svg" id="arrow-horizontal">
+                                            <path transform="translate(30)" d="M8,0,6.545,1.455l5.506,5.506H-30V9.039H12.052L6.545,14.545,8,16l8-8Z" data-name="Path 10" id="Path_10"></path>
+                                        </svg>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Добавьте больше товаров по аналогии -->
+                    </div>
+                    
+                    <div class="pagination">
+                        <button class="Btn pagination-prev">
+                            <svg class="svgIcon" viewBox="0 0 512 512" height="1em" xmlns="http://www.w3.org/2000/svg"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zm50.7-186.9L162.4 380.6c-19.4 7.5-38.5-11.6-31-31l55.5-144.3c3.3-8.5 9.9-15.1 18.4-18.4l144.3-55.5c19.4-7.5 38.5 11.6 31 31L325.1 306.7c-3.2 8.5-9.9 15.1-18.4 18.4zM288 256a32 32 0 1 0 -64 0 32 32 0 1 0 64 0z"></path></svg>
+                            Назад
+                        </button>
+                        <div class="pagination-numbers">
+                            <span class="pagination-current">1</span>
+                            <span>2</span>
+                            <span>3</span>
+                        </div>
+                        <button class="Btn pagination-next">
+                            Вперед
+                            <svg class="svgIcon" viewBox="0 0 512 512" height="1em" xmlns="http://www.w3.org/2000/svg"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zm50.7-186.9L162.4 380.6c-19.4 7.5-38.5-11.6-31-31l55.5-144.3c3.3-8.5 9.9-15.1 18.4-18.4l144.3-55.5c19.4-7.5 38.5 11.6 31 31L325.1 306.7c-3.2 8.5-9.9 15.1-18.4 18.4zM288 256a32 32 0 1 0 -64 0 32 32 0 1 0 64 0z"></path></svg>
+                        </button>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <!-- Подвал -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Rolex</h3>
+                    <p>Официальный дилер швейцарских часов премиум-класса с полной гарантией и сертификатами подлинности.</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Коллекции</h3>
+                    <ul>
+                        <li><a href="catalog.html">GMT-Master II</a></li>
+                        <li><a href="catalog.html">Datejust</a></li>
+                        <li><a href="catalog.html">Day-Date</a></li>
+                        <li><a href="catalog.html">Submariner</a></li>
+                        <li><a href="catalog.html">Daytona</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Информация</h3>
+                    <ul>
+                        <li><a href="index.html#about">О компании</a></li>
+                        <li><a href="#">Доставка и оплата</a></li>
+                        <li><a href="#">Гарантия</a></li>
+                        <li><a href="#">Сервисное обслуживание</a></li>
+                        <li><a href="index.html#contact">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Контакты</h3>
+                    <ul>
+                        <li>Москва, ул. Тверская, 15</li>
+                        <li>+7 (495) 123-45-67</li>
+                        <li>info@rolex-dealer.ru</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 Rolex. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/catalog.js"></script>
+</body>
+</html>

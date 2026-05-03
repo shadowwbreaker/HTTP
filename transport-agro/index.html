@@ -1,0 +1,1239 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>АгроТранс | Перевозка сельхозтехники по России и СНГ</title>
+<meta name="title" content="АгроТранс | Перевозка сельхозтехники по России и СНГ">
+<meta name="description" content="Профессиональная перевозка сельскохозяйственной техники: комбайны, тракторы, сеялки, опрыскиватели. Свой автопарк, страхование, GPS-мониторинг.">
+<meta name="keywords" content="перевозка сельхозтехники, доставка комбайнов, транспортировка тракторов, перевозка негабаритных грузов">
+<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, shrink-to-fit=no">
+<meta name="robots" content="all">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://agrotrans.ru/">
+<meta property="og:site_name" content="АгроТранс">
+<meta property="og:title" content="АгроТранс | Перевозка сельхозтехники по России и СНГ">
+
+<link rel="icon" href="images/logos/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/logos/logo.svg">
+<link rel="stylesheet" href="https://from.biz/from/cdn/default/css/from-css.min.css?d=11-12-2025-rnd1765461025">
+<link rel="stylesheet" id="js-theme" href="https://minerals-01.tpl.from.biz/theme.css?ant=rnd1765461025">
+<link rel="manifest" href="https://minerals-01.tpl.from.biz/manifest.json?ant=rnd1765461025">
+<link rel="canonical" href="https://agrotrans.ru/">
+
+<style>
+/* Кастомные стили для сайта перевозок */
+:root {
+    --primary-agro: #8a6a7b;
+    --primary-dark-agro: #6d4f5e;
+}
+
+.bg-primary { background-color: var(--primary-agro) !important; }
+.text-primary { color: var(--primary-agro) !important; }
+.btn-outline { border-color: var(--primary-agro); color: var(--primary-agro); }
+.btn-outline:hover { background-color: var(--primary-agro); color: white; }
+
+.agro-stats { gap: 2rem; }
+.agro-stat { text-align: center; }
+.agro-stat-number { 
+    font-size: 2.5rem; 
+    font-weight: 700; 
+    color: var(--primary-agro); 
+    line-height: 1; 
+    margin-bottom: 0.5rem;
+}
+
+.transport-row {
+    position: relative;
+    min-height: 500px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+}
+
+.transport-content {
+    background: rgba(0, 0, 0, 0.7);
+    padding: 3rem;
+    border-radius: 8px;
+    max-width: 600px;
+    color: white;
+}
+
+.transport-content h3 {
+    color: white;
+    margin-bottom: 1rem;
+}
+
+.transport-features {
+    list-style: none;
+    padding: 0;
+    margin: 1rem 0;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.transport-features li {
+    position: relative;
+    padding-left: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.transport-features li:before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: var(--primary-agro);
+    font-weight: bold;
+}
+
+.fleet-item {
+    margin-bottom: 3rem;
+}
+
+.fleet-specs {
+    display: grid;
+    gap: 0.5rem;
+    margin-top: 1rem;
+}
+
+.fleet-spec {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 0.5rem;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.fleet-spec strong {
+    color: white;
+}
+
+.truck-section {
+    min-height: 400px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.truck-section:before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0,0,0,0.6);
+}
+
+.truck-content {
+    position: relative;
+    z-index: 2;
+    color: white;
+    max-width: 600px;
+    margin: 0 auto !important;
+}
+
+.truck-content.right {
+    margin-left: auto !important;
+    margin-right: 0 !important;
+}
+
+.truck-specs {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.case-card {
+    background: transparent;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    height: 100%;
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.case-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 40px rgba(0,0,0,0.5);
+}
+
+.case-image {
+    height: 350px;
+    overflow: hidden;
+    position: relative;
+}
+
+.case-image:before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(to bottom, transparent 30%, rgba(0, 0, 0, 0.95) 100%);
+    z-index: 1;
+}
+
+.case-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.case-card:hover .case-image img {
+    transform: scale(1.08);
+}
+
+.case-content {
+    padding: 1.8rem;
+    background: rgba(0, 0, 0, 0.85);
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 2;
+    color: white;
+    min-height: 180px;
+}
+
+.case-content h4 {
+    color: white;
+    margin-bottom: 1.2rem;
+    font-size: 1.1rem;
+    line-height: 1.4;
+    font-weight: 600;
+}
+
+.case-details {
+    display: grid;
+    gap: 0.6rem;
+    margin-top: 1rem;
+}
+
+.detail {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    padding-bottom: 0.5rem;
+}
+
+.detail span {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 0.85rem;
+}
+
+.detail strong {
+    color: white;
+    font-size: 0.85rem;
+    text-align: right;
+    max-width: 60%;
+    font-weight: 500;
+}
+
+.contact-item {
+    margin-bottom: 2rem;
+}
+
+.social-buttons {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.social-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1.5rem;
+    border-radius: 4px;
+    color: white;
+    text-decoration: none;
+    transition: opacity 0.3s ease;
+}
+
+.social-btn:hover {
+    opacity: 0.9;
+    color: white;
+}
+
+.social-btn.whatsapp { background: #25D366; }
+.social-btn.telegram { background: #0088cc; }
+
+/* Мобильная адаптация */
+@media (max-width: 1200px) {
+    .case-image {
+        height: 320px;
+    }
+    
+    .case-content {
+        padding: 1.5rem;
+        min-height: 170px;
+    }
+}
+
+@media (max-width: 992px) {
+    .transport-row {
+        min-height: 400px;
+    }
+    
+    .transport-content {
+        padding: 2rem;
+        max-width: 100%;
+        margin: 20px;
+    }
+    
+    .truck-specs {
+        grid-template-columns: 1fr;
+    }
+    
+    .case-image {
+        height: 280px;
+    }
+    
+    .case-content {
+        padding: 1.25rem;
+        min-height: 160px;
+    }
+    
+    .case-content h4 {
+        font-size: 1rem;
+        margin-bottom: 1rem;
+    }
+    
+    .detail span,
+    .detail strong {
+        font-size: 0.8rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .transport-row {
+        min-height: 350px;
+    }
+    
+    .agro-stat-number {
+        font-size: 2rem;
+    }
+    
+    .case-image {
+        height: 250px;
+    }
+    
+    .case-content {
+        padding: 1rem;
+        min-height: 150px;
+    }
+    
+    .detail {
+        flex-direction: column;
+        gap: 0.25rem;
+    }
+    
+    .detail strong {
+        max-width: 100%;
+        text-align: left;
+    }
+}
+
+@media (max-width: 576px) {
+    .case-image {
+        height: 220px;
+    }
+    
+    .case-content {
+        padding: 0.9rem;
+        min-height: 140px;
+    }
+    
+    .case-content h4 {
+        font-size: 0.95rem;
+        margin-bottom: 0.8rem;
+    }
+    
+    .case-details {
+        gap: 0.5rem;
+        margin-top: 0.8rem;
+    }
+    
+    .detail span,
+    .detail strong {
+        font-size: 0.75rem;
+    }
+}
+
+/* Стиль для кнопок "Заказать перевозку" - WhiteNervosa */
+.order-btn-underline {
+    font-size: 18px;
+    color: #e1e1e1;
+    font-family: inherit;
+    font-weight: 800;
+    cursor: pointer;
+    position: relative;
+    border: none;
+    background: none;
+    text-transform: uppercase;
+    transition-timing-function: cubic-bezier(0.25, 0.8, 0.25, 1);
+    transition-duration: 400ms;
+    transition-property: color;
+    padding: 1rem 2rem;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.order-btn-underline:focus,
+.order-btn-underline:hover {
+    color: #fff;
+}
+
+.order-btn-underline:focus:after,
+.order-btn-underline:hover:after {
+    width: 100%;
+    left: 0%;
+}
+
+.order-btn-underline:after {
+    content: "";
+    pointer-events: none;
+    bottom: -2px;
+    left: 50%;
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background-color: #fff;
+    transition-timing-function: cubic-bezier(0.25, 0.8, 0.25, 1);
+    transition-duration: 400ms;
+    transition-property: width, left;
+}
+
+/* Стиль для кнопки "Рассчитать стоимость" в герое */
+.hero-calc-btn {
+    font-size: 18px;
+    color: #e1e1e1;
+    font-family: inherit;
+    font-weight: 800;
+    cursor: pointer;
+    position: relative;
+    border: none;
+    background: none;
+    text-transform: uppercase;
+    transition-timing-function: cubic-bezier(0.25, 0.8, 0.25, 1);
+    transition-duration: 400ms;
+    transition-property: color;
+    padding: 1rem 2rem;
+}
+
+.hero-calc-btn:focus,
+.hero-calc-btn:hover {
+    color: #fff;
+}
+
+.hero-calc-btn:focus:after,
+.hero-calc-btn:hover:after {
+    width: 100%;
+    left: 0%;
+}
+
+.hero-calc-btn:after {
+    content: "";
+    pointer-events: none;
+    bottom: -2px;
+    left: 50%;
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background-color: var(--primary-agro);
+    transition-timing-function: cubic-bezier(0.25, 0.8, 0.25, 1);
+    transition-duration: 400ms;
+    transition-property: width, left;
+}
+
+/* Стили для формы в контактах */
+.contact-form-custom {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-left: 2em;
+    padding-right: 2em;
+    padding-bottom: 0.4em;
+    background-color: #171717;
+    border-radius: 25px;
+    transition: .4s ease-in-out;
+    max-width: 100%;
+}
+
+.contact-form-custom:hover {
+    transform: scale(1.02);
+    border: 1px solid rgba(138, 106, 123, 0.5);
+}
+
+.form-heading {
+    text-align: center;
+    margin: 2em 0 1em 0;
+    color: rgb(255, 255, 255);
+    font-size: 1.2em;
+}
+
+.form-field {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5em;
+    border-radius: 25px;
+    padding: 0.6em;
+    border: none;
+    outline: none;
+    color: white;
+    background-color: #171717;
+    box-shadow: inset 2px 5px 10px rgb(5, 5, 5);
+}
+
+.form-input-icon {
+    height: 1.3em;
+    width: 1.3em;
+    fill: white;
+}
+
+.form-input-field {
+    background: none;
+    border: none;
+    outline: none;
+    width: 100%;
+    color: #d3d3d3;
+    font-family: inherit;
+}
+
+.form-input-field::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.form-select {
+    background: none;
+    border: none;
+    outline: none;
+    width: 100%;
+    color: #d3d3d3;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.form-textarea {
+    background: none;
+    border: none;
+    outline: none;
+    width: 100%;
+    color: #d3d3d3;
+    font-family: inherit;
+    resize: vertical;
+    min-height: 100px;
+}
+
+.form-btn-container {
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    margin-top: 2.5em;
+}
+
+.form-btn {
+    padding: 0.5em;
+    padding-left: 2.3em;
+    padding-right: 2.3em;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    transition: .4s ease-in-out;
+    background-color: var(--primary-agro);
+    color: white;
+    font-family: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    width: 100%;
+}
+
+.form-btn:hover {
+    background-color: var(--primary-dark-agro);
+    color: white;
+}
+
+.form-note-custom {
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 0.85rem;
+    text-align: center;
+    margin-top: 16px;
+    margin-bottom: 0;
+    padding: 0 1em;
+}
+
+/* Убираем иконки из дополнительных услуг */
+.service-card-no-icon .list-box-icon {
+    display: none;
+}
+
+.service-card-no-icon .list-box-info {
+    text-align: center;
+}
+
+/* Стиль для кнопки в навигации */
+.nav-order-btn {
+    font-size: 16px;
+    color: #e1e1e1;
+    font-family: inherit;
+    font-weight: 800;
+    cursor: pointer;
+    position: relative;
+    border: none;
+    background: none;
+    text-transform: uppercase;
+    transition-timing-function: cubic-bezier(0.25, 0.8, 0.25, 1);
+    transition-duration: 400ms;
+    transition-property: color;
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+}
+
+.nav-order-btn:focus,
+.nav-order-btn:hover {
+    color: #fff;
+}
+
+.nav-order-btn:focus:after,
+.nav-order-btn:hover:after {
+    width: 100%;
+    left: 0%;
+}
+
+.nav-order-btn:after {
+    content: "";
+    pointer-events: none;
+    bottom: -2px;
+    left: 50%;
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background-color: #fff;
+    transition-timing-function: cubic-bezier(0.25, 0.8, 0.25, 1);
+    transition-duration: 400ms;
+    transition-property: width, left;
+}
+</style>
+</head>
+<body class=" menu-type-classic menu-type-classic-navbar-sticky-resize" data-bs-target=".spy-scroll" data-bs-spy="scroll" data-bs-offset="100">
+<div class="loading-overlay d-flex"><div class="m-auto"><div class="spinner-border" role="status" style="color:#ccc;"></div></div></div>
+
+<div class="js-data body bg-body">
+    <div class="js-header"><header id="header">
+    <div class="">
+        <nav id="navbar" class="navbar navbar-expand-lg bg-dark navbar-dark navbar-sticky-resize navbar-links navbar-hover navbar-uppercase navbar-home spy-scroll">
+            <div class="container container-custom-xxl">
+                <div class="my-auto header-logo flex-grow-0 "><a href=""><div class="h5 m-0 p-0">АгроТранс</div></a></div><div class="navbar-slogan d-none"></div>
+                <div class="d-flex flex-grow-1 d-lg-none justify-content-end navbar-mobile">
+                    <button class="btn btn-outline my-auto" type="button" data-bs-toggle="collapse"><i class="bi bi-list"></i></button>
+                </div>
+		        <div class="navbar-dropdown d-none d-lg-flex flex-grow-1 justify-content-center order-last order-lg-0" id="navbarNavDropdown">
+		            <ul itemscope itemtype="http://schema.org/SiteNavigationElement" class="navbar-nav">
+		                <li class="nav-item me-1 mb-1 my-md-auto"><a itemprop="url" class="nav-link" href="#about">О компании</a></li>
+                        <li class="nav-item me-1 mb-1 my-md-auto"><a itemprop="url" class="nav-link" href="#services">Услуги</a></li>
+                        <li class="nav-item me-1 mb-1 my-md-auto"><a itemprop="url" class="nav-link" href="#transport">Мы перевозим</a></li>
+                        <li class="nav-item me-1 mb-1 my-md-auto"><a itemprop="url" class="nav-link" href="#fleet">Автопарк</a></li>
+                        <li class="nav-item me-1 mb-1 my-md-auto"><a itemprop="url" class="nav-link" href="#cases">Кейсы</a></li>
+                        <li class="nav-item me-1 mb-1 my-md-auto"><a itemprop="url" class="nav-link" href="#contact">Контакты</a></li>
+                    </ul>
+		            <div id="menu-more-box" class="d-none navbar-nav">
+		                <button type="button" class="btn btn-outline" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><i class="bi bi-three-dots"></i></button>
+                        <ul class="dropdown-menu bg-primary" id="menu-more"></ul>
+                    </div>
+                    <div class="d-block p-3 d-xl-none d-not-empty"></div>
+                    <div class="d-block d-xl-none d-not-empty"></div>
+                    <div class="d-block p-3 d-xl-none d-not-empty buttons-mobile">
+                        <button class="nav-order-btn" onclick="document.querySelector('#contact').scrollIntoView({ behavior: 'smooth' })">
+                            Заказать перевозку
+                        </button>
+                    </div>
+		        </div>
+		        
+		        <div class="my-auto navbar-text navbar-phone d-none d-xl-flex px-4 d-not-empty  flex-grow-0"><div><a class="text-decoration-none" href="tel:+78001234567">+7 800 123-45-67</a></div></div>
+                <div class="my-auto header-buttons d-none d-xl-flex d-not-empty ms-2">
+                    <button class="nav-order-btn" onclick="document.querySelector('#contact').scrollIntoView({ behavior: 'smooth' })">
+                        Заказать перевозку
+                    </button>
+                </div>
+
+            </div>
+        </nav>
+    </div>
+</header></div>
+    <div class="js-content">
+        <div class="js-body h-100vh" id="main_body">
+            <!-- Герой секция -->
+            <div id="box1" data-id="1" class="section bg-primary section-fluid section-type-text bg-cover bg-default bg-static bg-opacity bg-opacity-50 section-first section-static" style="background-image: url('images/hero/hero-bg.jpg');">
+                <div>
+                    <div class="container container-custom-lg h-100vh auto d-flex">
+                        <div class="section-p col-data col-text col-sticky my-auto">
+                            <div class="opacity-7 mb-3 small">
+                                <span class="from-animate-fit">
+                                    <span class="from-animate fadeIn" data-wow-duration="0.4s" data-wow-delay="0s">Профессиональные перевозки сельхозтехники</span>
+                                </span>
+                            </div>
+                            <h1>
+                                <span class="from-animate-fit">
+                                    <span class="from-animate fadeIn" data-wow-duration="0.4s" data-wow-delay="0s">АгроТранс</span>
+                                </span>
+                            </h1>
+                            <p class="opacity-7 mb-3">
+                                <span class="from-animate-fit">
+                                    <span class="from-animate fadeIn" data-wow-duration="0.4s" data-wow-delay="0.1s">Аккуратная и надёжная доставка сельхозтехники — от компактных тракторов до крупногабаритных комбайнов.</span>
+                                </span>
+                                <span class="from-animate-fit">
+                                    <span class="from-animate fadeIn" data-wow-duration="0.4s" data-wow-delay="0.2s">Работаем по России и СНГ с использованием собственного автопарка.</span>
+                                </span>
+                            </p>
+                            <div class="mt-4">
+                                <button class="order-btn-underline from-animate fadeIn" data-wow-duration="0.4s" data-wow-delay="0.3s" onclick="document.querySelector('#contact').scrollIntoView({ behavior: 'smooth' })">
+                                    Заказать перевозку
+                                </button>
+                                <button class="hero-calc-btn from-animate fadeIn" data-wow-duration="0.4s" data-wow-delay="0.4s" onclick="document.querySelector('#contact').scrollIntoView({ behavior: 'smooth' })">
+                                    Рассчитать стоимость
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- О компании -->
+            <div id="about" class="section bg-dark section-fluid section-type-text separator-border-fluid section-image-left">
+                <div>
+                    <div class="container container-custom-lg">
+                        <div class="row g-0 h-auto">
+                            <div class="my-auto col-sticky col-image col-lg-3 section-p pe-lg-4">
+                                <img alt="О компании АгроТранс" class="img-fluid" src="images/about/about-image.jpg">
+                            </div>
+                            <div class="my-auto col-sticky col-text col-lg-9 auto my-auto ps-lg-4 section-p">
+                                <h2>О компании</h2>
+                                <p class="opacity-7 mb-3">
+                                    <strong>АгроТранс</strong> — современная транспортная компания, специализирующаяся на перевозке сельскохозяйственной техники. Мы работаем на рынке более 10 лет, выполнив сотни успешных проектов по доставке негабаритных грузов по всей России и странам СНГ.
+                                </p>
+                                <p class="opacity-7 mb-3">
+                                    Наша задача — обеспечить спокойную и своевременную доставку вашей техники, взяв на себя всю организационную часть: от разработки маршрута до оформления разрешительных документов.
+                                </p>
+                                
+                                <div class="row agro-stats mt-4">
+                                    <div class="col-md-3 agro-stat from-animate fadeIn" data-wow-duration="0.4s" data-wow-delay="0.1s">
+                                        <div class="agro-stat-number" data-count="10">10</div>
+                                        <div class="opacity-7">лет опыта</div>
+                                    </div>
+                                    <div class="col-md-3 agro-stat from-animate fadeIn" data-wow-duration="0.4s" data-wow-delay="0.2s">
+                                        <div class="agro-stat-number" data-count="500">500+</div>
+                                        <div class="opacity-7">успешных перевозок</div>
+                                    </div>
+                                    <div class="col-md-3 agro-stat from-animate fadeIn" data-wow-duration="0.4s" data-wow-delay="0.3s">
+                                        <div class="agro-stat-number" data-count="89">89</div>
+                                        <div class="opacity-7">регионов РФ</div>
+                                    </div>
+                                    <div class="col-md-3 agro-stat from-animate fadeIn" data-wow-duration="0.4s" data-wow-delay="0.4s">
+                                        <div class="agro-stat-number" data-count="25">25+</div>
+                                        <div class="opacity-7">единиц техники</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Дополнительные услуги -->
+            <div id="services" class="section bg-dark section-fluid section-type-list separator-border-fluid-after separator-border-fluid">
+                <div>
+                    <div class="container container-custom-lg h-auto auto d-flex">
+                        <div class="section-p col-data col-text col-sticky my-auto">
+                            <h2>Дополнительные услуги</h2>
+                            <p class="opacity-7 mb-4">Мы берём на себя все организационные задачи для вашего удобства</p>
+                            
+                            <div class="row row-cols-1 row-cols-lg-3 list-icons">
+                                <div class="col-lg-4">
+                                    <div class="list-box service-card-no-icon list-box-icon-top list-box-icon-md from-animate fadeIn" data-wow-duration="0.4s" data-wow-delay="0.1s">
+                                        <div class="list-box-info">
+                                            <div>
+                                                <p class="h5">Расчёт маршрута</p>
+                                                <p class="opacity-7">Оптимизация логистики с учётом габаритов груза, дорожных условий и разрешительных требований</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-4">
+                                    <div class="list-box service-card-no-icon list-box-icon-top list-box-icon-md from-animate fadeIn" data-wow-duration="0.4s" data-wow-delay="0.2s">
+                                        <div class="list-box-info">
+                                            <div>
+                                                <p class="h5">Оформление разрешений</p>
+                                                <p class="opacity-7">Полный пакет документов для перевозки негабаритных и тяжеловесных грузов по территории РФ и СНГ</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-4">
+                                    <div class="list-box service-card-no-icon list-box-icon-top list-box-icon-md from-animate fadeIn" data-wow-duration="0.4s" data-wow-delay="0.3s">
+                                        <div class="list-box-info">
+                                            <div>
+                                                <p class="h5">Сопровождение ГИБДД</p>
+                                                <p class="opacity-7">Организация сопровождения автомобилями прикрытия и согласование с контролирующими органами</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Почему выбирают нас -->
+            <div class="section bg-dark section-fluid section-type-text bg-cover-50-100 bg-right bg-static separator-border-fluid-after separator-border-fluid section-image-right" style="background-image: url('images/why-us/why-us-bg.jpg');">
+                <div>
+                    <div class="container container-custom-lg">
+                        <div class="row g-0 h-auto">
+                            <div class="my-auto col-sticky col-text col-lg-6 auto my-auto pe-lg-4 section-p">
+                                <h2>Почему выбирают нас</h2>
+                                <div class="opacity-7 mt-4">
+                                    <div class="mb-3">
+                                        <h5 class="text-primary">Собственный автопарк</h5>
+                                        <p>Тралы грузоподъёмностью до 60 тонн, специально оборудованные для перевозки сельхозтехники</p>
+                                    </div>
+                                    <div class="mb-3">
+                                        <h5 class="text-primary">Страхование грузов</h5>
+                                        <p>Финансовая защита вашей техники на всех этапах перевозки. Страховой полис на сумму до 50 миллионов рублей</p>
+                                    </div>
+                                    <div>
+                                        <h5 class="text-primary">GPS-контроль 24/7</h5>
+                                        <p>Круглосуточный мониторинг движения транспорта. Отслеживайте местоположение вашего груза в реальном времени</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="my-auto col-sticky col-image col-lg-6 text-end ps-lg-4"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Мы перевозим -->
+            <div id="transport" class="section bg-dark section-fluid section-type-text separator-border-fluid-after">
+                <div>
+                    <div class="container container-custom-lg">
+                        <div class="section-p">
+                            <h2 class="text-center mb-5">Мы перевозим</h2>
+                            
+                            <!-- Комбайны -->
+                            <div class="transport-row mb-5" style="background-image: url('images/transport-types/combine-bg.jpg');">
+                                <div class="transport-content from-animate fadeIn" data-wow-duration="0.4s" data-wow-delay="0.1s">
+                                    <h3>Комбайны</h3>
+                                    <p>Организуем перевозку зерноуборочных, кормоуборочных и специализированных комбайнов. Гарантируем безопасную погрузку, грамотную фиксацию и контроль на протяжении всего пути.</p>
+                                    <ul class="transport-features">
+                                        <li>Зерноуборочные, кормоуборочные, свеклоуборочные</li>
+                                        <li>Вес: до 25 тонн</li>
+                                        <li>Габариты: до 4.5 × 3.8 × 4.1 м</li>
+                                        <li>Специальные крепления для защиты</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            
+                            <!-- Тракторы -->
+                            <div class="transport-row mb-5" style="background-image: url('images/transport-types/tractor-bg.jpg');">
+                                <div class="transport-content ms-auto from-animate fadeIn" data-wow-duration="0.4s" data-wow-delay="0.2s">
+                                    <h3>Тракторы</h3>
+                                    <p>Доставляем колёсные и гусеничные тракторы разных размеров. Подбираем оптимальный трал под вес и габариты техники, обеспечивая максимальную безопасность при транспортировке.</p>
+                                    <ul class="transport-features">
+                                        <li>Колёсные и гусеничные модели</li>
+                                        <li>Вес: до 40 тонн</li>
+                                        <li>Тяжёлые промышленные тракторы</li>
+                                        <li>Низкорамные тралы для удобной погрузки</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            
+                            <!-- Сеялки и опрыскиватели -->
+                            <div class="transport-row" style="background-image: url('images/transport-types/seeder-bg.jpg');">
+                                <div class="transport-content from-animate fadeIn" data-wow-duration="0.4s" data-wow-delay="0.3s">
+                                    <h3>Сеялки и опрыскиватели</h3>
+                                    <p>Транспортируем прицепные и самоходные сеялки, опрыскиватели, учитывая особенности их массы и ширины. Обеспечиваем защиту хрупких элементов конструкции.</p>
+                                    <ul class="transport-features">
+                                        <li>Прицепные и самоходные системы</li>
+                                        <li>Ширина захвата: до 36 метров</li>
+                                        <li>Защита распылителей и насосов</li>
+                                        <li>Специальные упаковочные материалы</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Автопарк -->
+            <div id="fleet" class="section bg-dark section-fluid section-type-text separator-border-fluid-after">
+                <div>
+                    <div class="container container-custom-lg">
+                        <div class="section-p">
+                            <h2 class="text-center mb-5">Автопарк</h2>
+                            <p class="opacity-7 text-center mb-5">Современные низкорамные платформы и тягачи грузоподъёмностью до 60 тонн</p>
+                            
+                            <div class="fleet-item">
+                                <div class="row align-items-center">
+                                    <div class="col-lg-6">
+                                        <div class="from-animate fadeIn" data-wow-duration="0.4s" data-wow-delay="0.1s">
+                                            <h3>Низкорамные тралы</h3>
+                                            <p class="opacity-7">Для перевозки крупной сельхозтехники с заниженной высотой погрузки. Идеален для комбайнов и тракторов с высоким клиренсом.</p>
+                                            <div class="fleet-specs">
+                                                <div class="fleet-spec">
+                                                    <span>Грузоподъёмность:</span>
+                                                    <strong>40-60 тонн</strong>
+                                                </div>
+                                                <div class="fleet-spec">
+                                                    <span>Размер платформы:</span>
+                                                    <strong>12-18 × 3.2 м</strong>
+                                                </div>
+                                                <div class="fleet-spec">
+                                                    <span>Высота погрузки:</span>
+                                                    <strong>0.9-1.1 м</strong>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-6">
+                                        <img src="images/fleet/lowboy-trailer.jpg" alt="Низкорамный трал" class="img-fluid rounded from-animate fadeIn" data-wow-duration="0.4s" data-wow-delay="0.2s">
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="fleet-item">
+                                <div class="row align-items-center">
+                                    <div class="col-lg-6 order-lg-2">
+                                        <div class="from-animate fadeIn" data-wow-duration="0.4s" data-wow-delay="0.3s">
+                                            <h3>Раздвижные платформы</h3>
+                                            <p class="opacity-7">Телескопическая конструкция для перевозки длинномерной техники. Регулируемая длина от 6 до 15 метров.</p>
+                                            <div class="fleet-specs">
+                                                <div class="fleet-spec">
+                                                    <span>Грузоподъёмность:</span>
+                                                    <strong>25-40 тонн</strong>
+                                                </div>
+                                                <div class="fleet-spec">
+                                                    <span>Длина платформы:</span>
+                                                    <strong>6-15 м (регулируемая)</strong>
+                                                </div>
+                                                <div class="fleet-spec">
+                                                    <span>Регулировка:</span>
+                                                    <strong>Гидравлическая</strong>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-6 order-lg-1">
+                                        <img src="images/fleet/extendable-trailer.jpg" alt="Раздвижная платформа" class="img-fluid rounded from-animate fadeIn" data-wow-duration="0.4s" data-wow-delay="0.4s">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Тягачи -->
+            <div class="section bg-dark section-fluid separator-border-fluid-after">
+                <div>
+                    <div class="container container-custom-lg">
+                        <div class="section-p">
+                            <h2 class="text-center mb-5">Тягачи</h2>
+                            
+                            <!-- MAN -->
+                            <div class="truck-section mb-4" style="background-image: url('images/trucks/man-truck-bg.jpg');">
+                                <div class="truck-content from-animate fadeIn" data-wow-duration="0.4s" data-wow-delay="0.1s">
+                                    <h3>MAN TGX</h3>
+                                    <p>Мощный немецкий тягач с двигателем 520 л.с. и системой активной безопасности. Идеален для дальних перевозок по сложным маршрутам.</p>
+                                    <div class="truck-specs">
+                                        <div><i class="bi bi-speedometer2 me-2"></i> Мощность: 520 л.с.</div>
+                                        <div><i class="bi bi-fuel-pump me-2"></i> Экокласс: Euro 6</div>
+                                        <div><i class="bi bi-gear me-2"></i> Колёсная формула: 6×4</div>
+                                        <div><i class="bi bi-graph-up me-2"></i> Расход: 28-32 л/100км</div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Volvo -->
+                            <div class="truck-section mb-4" style="background-image: url('images/trucks/volvo-truck-bg.jpg');">
+                                <div class="truck-content right from-animate fadeIn" data-wow-duration="0.4s" data-wow-delay="0.2s">
+                                    <h3>Volvo FH</h3>
+                                    <p>Шведский тягач премиум-класса с двигателем 540 л.с. Комфортная кабина для дальнобойщиков и передовые системы безопасности.</p>
+                                    <div class="truck-specs">
+                                        <div><i class="bi bi-speedometer2 me-2"></i> Мощность: 540 л.с.</div>
+                                        <div><i class="bi bi-fuel-pump me-2"></i> Экокласс: Euro 6</div>
+                                        <div><i class="bi bi-gear me-2"></i> Колёсная формула: 6×4</div>
+                                        <div><i class="bi bi-lightning me-2"></i> Крутящий момент: 2600 Нм</div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Scania -->
+                            <div class="truck-section" style="background-image: url('images/trucks/scania-truck-bg.jpg');">
+                                <div class="truck-content from-animate fadeIn" data-wow-duration="0.4s" data-wow-delay="0.3s">
+                                    <h3>Scania R-series</h3>
+                                    <p>Экономичный и надёжный шведский тягач с оптимальным расходом топлива. Отличный выбор для регулярных перевозок на средние расстояния.</p>
+                                    <div class="truck-specs">
+                                        <div><i class="bi bi-speedometer2 me-2"></i> Мощность: 500 л.с.</div>
+                                        <div><i class="bi bi-fuel-pump me-2"></i> Экокласс: Euro 6</div>
+                                        <div><i class="bi bi-gear me-2"></i> Колёсная формула: 6×4</div>
+                                        <div><i class="bi bi-graph-up me-2"></i> Расход: 26-30 л/100км</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Кейсы -->
+            <div id="cases" class="section bg-dark section-fluid section-type-pages separator-border-fluid-after">
+                <div>
+                    <div class="container container-custom-lg h-auto auto d-flex">
+                        <div class="section-p col-data col-text col-sticky my-auto">
+                            <h2>Кейсы</h2>
+                            <p class="opacity-7 mb-4">Примеры выполненных перевозок сельхозтехники</p>
+                            
+                            <div class="row row-cols-1 row-cols-lg-2 g-4">
+                                <div class="col">
+                                    <div class="case-card from-animate fadeIn" data-wow-duration="0.4s" data-wow-delay="0.1s">
+                                        <div class="case-image">
+                                            <img src="images/cases/case-1.jpg" alt="Перевозка комбайна John Deere S690">
+                                        </div>
+                                        <div class="case-content">
+                                            <h4>Перевозка зерноуборочного комбайна John Deere S690</h4>
+                                            <div class="case-details">
+                                                <div class="detail">
+                                                    <span>Маршрут</span>
+                                                    <strong>Воронеж → Краснодар</strong>
+                                                </div>
+                                                <div class="detail">
+                                                    <span>Техника</span>
+                                                    <strong>Комбайн John Deere S690</strong>
+                                                </div>
+                                                <div class="detail">
+                                                    <span>Вес и габариты</span>
+                                                    <strong>18 т, 4.2 × 3.8 × 4.1 м</strong>
+                                                </div>
+                                                <div class="detail">
+                                                    <span>Срок</span>
+                                                    <strong>3 дня</strong>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col">
+                                    <div class="case-card from-animate fadeIn" data-wow-duration="0.4s" data-wow-delay="0.2s">
+                                        <div class="case-image">
+                                            <img src="images/cases/case-2.jpg" alt="Перевозка гусеничных тракторов Challenger MT775">
+                                        </div>
+                                        <div class="case-content">
+                                            <h4>Перевозка гусеничных тракторов Challenger MT775</h4>
+                                            <div class="case-details">
+                                                <div class="detail">
+                                                    <span>Маршрут</span>
+                                                    <strong>Екатеринбург → Омск</strong>
+                                                </div>
+                                                <div class="detail">
+                                                    <span>Техника</span>
+                                                    <strong>2 трактора Challenger MT775</strong>
+                                                </div>
+                                                <div class="detail">
+                                                    <span>Вес и габариты</span>
+                                                    <strong>22 т каждый, 7.2 × 3.5 × 3.9 м</strong>
+                                                </div>
+                                                <div class="detail">
+                                                    <span>Срок</span>
+                                                    <strong>4 дня</strong>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Контакты -->
+            <div id="contact" class="section bg-dark section-fluid section-type-text separator-border-fluid-after">
+                <div>
+                    <div class="container container-custom-lg">
+                        <div class="section-p">
+                            <h2 class="text-center mb-5">Контакты</h2>
+                            <p class="opacity-7 text-center mb-5">Готовы выполнить перевозку вашей техники. Оставьте заявку — мы рассчитаем стоимость в течение 10–15 минут.</p>
+                            
+                            <div class="row">
+                                <div class="col-lg-6">
+                                    <div class="contact-item from-animate fadeIn" data-wow-duration="0.4s" data-wow-delay="0.1s">
+                                        <div class="d-flex align-items-start mb-4">
+                                            <div class="me-3">
+                                                <i class="bi bi-telephone fs-4 text-primary"></i>
+                                            </div>
+                                            <div>
+                                                <h5>Телефон</h5>
+                                                <a href="tel:+78001234567" class="fs-5 text-decoration-none">+7 800 123-45-67</a>
+                                                <p class="opacity-7 mb-0">Бесплатный звонок по России, круглосуточно</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="contact-item from-animate fadeIn" data-wow-duration="0.4s" data-wow-delay="0.2s">
+                                        <div class="d-flex align-items-start mb-4">
+                                            <div class="me-3">
+                                                <i class="bi bi-envelope fs-4 text-primary"></i>
+                                            </div>
+                                            <div>
+                                                <h5>Email</h5>
+                                                <a href="mailto:info@agrotrans.ru" class="fs-5 text-decoration-none">info@agrotrans.ru</a>
+                                                <p class="opacity-7 mb-0">Для коммерческих предложений и вопросов</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="contact-item from-animate fadeIn" data-wow-duration="0.4s" data-wow-delay="0.3s">
+                                        <div class="d-flex align-items-start">
+                                            <div class="me-3">
+                                                <i class="bi bi-geo-alt fs-4 text-primary"></i>
+                                            </div>
+                                            <div>
+                                                <h5>Адрес</h5>
+                                                <p class="mb-1">г. Москва, ул. Транспортная, д. 15, офис 304</p>
+                                                <p class="opacity-7 mb-0">Пн-Пт: 9:00-18:00, Сб-Вс: по записи</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="mt-4 from-animate fadeIn" data-wow-duration="0.4s" data-wow-delay="0.4s">
+                                        <h5 class="mb-3">Напишите нам</h5>
+                                        <div class="social-buttons">
+                                            <a href="https://wa.me/78001234567" class="social-btn whatsapp" target="_blank">
+                                                <i class="bi bi-whatsapp"></i> WhatsApp
+                                            </a>
+                                            <a href="https://t.me/agrotrans" class="social-btn telegram" target="_blank">
+                                                <i class="bi bi-telegram"></i> Telegram
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-lg-6">
+                                    <div class="from-animate fadeIn" data-wow-duration="0.4s" data-wow-delay="0.5s">
+                                        <div class="contact-form-custom" id="contactFormCustom">
+                                            <div class="form-heading">Оставить заявку</div>
+                                            <p style="color: rgba(255, 255, 255, 0.7); text-align: center; margin-bottom: 1.5em; padding: 0 1em;">
+                                                Заполните форму, и наш менеджер свяжется с вами для уточнения деталей
+                                            </p>
+                                            
+                                            <div class="form-field">
+                                                <svg class="form-input-icon" viewBox="0 0 16 16" fill="currentColor" height="16" width="16" xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M8 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm2-3a2 2 0 1 1-4 0 2 2 0 0 1 4 0Zm4 8c0 1-1 1-1 1H3s-1 0-1-1 1-4 6-4 6 3 6 4Zm-1-.004c-.001-.246-.154-.986-.832-1.664C11.516 10.68 10.289 10 8 10c-2.29 0-3.516.68-4.168 1.332-.678.678-.83 1.418-.832 1.664h10Z"></path>
+                                                </svg>
+                                                <input type="text" class="form-input-field" placeholder="Ваше имя *" required>
+                                            </div>
+                                            
+                                            <div class="form-field">
+                                                <svg class="form-input-icon" viewBox="0 0 16 16" fill="currentColor" height="16" width="16" xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.568 17.568 0 0 0 4.168 6.608 17.569 17.569 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.678.678 0 0 0-.58-.122l-2.19.547a1.745 1.745 0 0 1-1.657-.459L5.482 8.062a1.745 1.745 0 0 1-.46-1.657l.548-2.19a.678.678 0 0 0-.122-.58L3.654 1.328zM1.884.511a1.745 1.745 0 0 1 2.612.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.678.678 0 0 0 .178.643l2.457 2.457a.678.678 0 0 0 .644.178l2.189-.547a1.745 1.745 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.634 18.634 0 0 1-7.01-4.42 18.634 18.634 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877L1.885.511z"></path>
+                                                </svg>
+                                                <input type="tel" class="form-input-field" placeholder="Ваш телефон *" required>
+                                            </div>
+                                            
+                                            <div class="form-field">
+                                                <svg class="form-input-icon" viewBox="0 0 16 16" fill="currentColor" height="16" width="16" xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V4Zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1H2Zm13 2.383-4.708 2.825L15 11.105V5.383Zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741ZM1 11.105l4.708-2.897L1 5.383v5.722Z"></path>
+                                                </svg>
+                                                <input type="email" class="form-input-field" placeholder="Email">
+                                            </div>
+                                            
+                                            <div class="form-field">
+                                                <svg class="form-input-icon" viewBox="0 0 16 16" fill="currentColor" height="16" width="16" xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M1.5 1a.5.5 0 0 0-.5.5v3a.5.5 0 0 1-1 0v-3A1.5 1.5 0 0 1 1.5 0h3a.5.5 0 0 1 0 1h-3zM11 .5a.5.5 0 0 1 .5-.5h3A1.5 1.5 0 0 1 16 1.5v3a.5.5 0 0 1-1 0v-3a.5.5 0 0 0-.5-.5h-3a.5.5 0 0 1-.5-.5zM.5 11a.5.5 0 0 1 .5.5v3a.5.5 0 0 0 .5.5h3a.5.5 0 0 1 0 1h-3A1.5 1.5 0 0 1 0 14.5v-3a.5.5 0 0 1 .5-.5zm15 0a.5.5 0 0 1 .5.5v3a1.5 1.5 0 0 1-1.5 1.5h-3a.5.5 0 0 1 0-1h3a.5.5 0 0 0 .5-.5v-3a.5.5 0 0 1 .5-.5z"></path>
+                                                </svg>
+                                                <select class="form-select">
+                                                    <option value="" disabled selected>Тип техники</option>
+                                                    <option value="combine">Комбайн</option>
+                                                    <option value="tractor">Трактор</option>
+                                                    <option value="sprayer">Опрыскиватель</option>
+                                                    <option value="seeder">Сеялка</option>
+                                                    <option value="loader">Погрузчик</option>
+                                                    <option value="other">Другое</option>
+                                                </select>
+                                            </div>
+                                            
+                                            <div class="form-field">
+                                                <svg class="form-input-icon" viewBox="0 0 16 16" fill="currentColor" height="16" width="16" xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14zm0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16z"></path>
+                                                    <path d="M4.285 9.567a.5.5 0 0 1 .683.183A3.498 3.498 0 0 0 8 11.5a3.498 3.498 0 0 0 3.032-1.75.5.5 0 1 1 .866.5A4.498 4.498 0 0 1 8 12.5a4.498 4.498 0 0 1-3.898-2.25.5.5 0 0 1 .183-.683zM7 6.5C7 7.328 6.552 8 6 8s-1-.672-1-1.5S5.448 5 6 5s1 .672 1 1.5zm4 0c0 .828-.448 1.5-1 1.5s-1-.672-1-1.5S9.448 5 10 5s1 .672 1 1.5z"></path>
+                                                </svg>
+                                                <textarea class="form-textarea" placeholder="Описание техники и маршрута (откуда - куда)" rows="3"></textarea>
+                                            </div>
+                                            
+                                            <div class="form-btn-container">
+                                                <button type="submit" class="form-btn">
+                                                    <i class="bi bi-paper-plane me-2"></i> Отправить заявку
+                                                </button>
+                                            </div>
+                                            
+                                            <p class="form-note-custom">Нажимая кнопку, вы соглашаетесь с политикой обработки персональных данных</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="js-footer">
+            <footer id="footer" class="bg-dark text-color-light">
+                <div>
+                    <div class="container container-custom-lg section-p">
+                        <div class="d-block d-sm-flex justify-content-between">
+                            <div class="">
+                                <div class="mb-4">
+                                    <div class="h4 mb-2">АгроТранс</div>
+                                    <div class="opacity-5">Профессиональная перевозка сельскохозяйственной техники по России и СНГ. Собственный автопарк, страховка, полный пакет документов.</div>
+                                </div>
+                                <div class="opacity-5">
+                                    <div>ОГРН 1234567890123</div>
+                                    <div>ИНН 1234567890</div>
+                                </div>
+                            </div>
+                            <div class="my-4 my-sm-0 text-sm-end opacity-5 text-nowrap">&copy; ООО «АгроТранс»</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="border-top">
+                    <div class="container container-custom-lg">
+                        <div class="py-3">
+                            <div class="text-center opacity-5">
+                                <p class="mb-0">Перевозка сельскохозяйственной техники по России и странам СНГ</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+</div>
+
+<script src="https://from.biz/from/cdn/default/js/from-js-footer.min.js?d=11-12-2025-rnd1765461025"></script>
+
+<script src="js/custom.js"></script>
+
+</body>
+</html>

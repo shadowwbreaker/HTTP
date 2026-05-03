@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ФинПравоГарант - Законное снижение кредитной нагрузки</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚖️</text></svg>">
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container">
+            <div class="header__content">
+                <a href="#" class="header__logo">
+                    <div class="logo-icon">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M16 2L2 10V22L16 30L30 22V10L16 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M16 16L22 20V12L16 8L10 12V20L16 16Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <span class="logo-text">ФинПравоГарант</span>
+                </a>
+                
+                <nav class="header__nav">
+                    <ul class="nav__list">
+                        <li class="nav__item"><a href="#services" class="nav__link">Услуги</a></li>
+                        <li class="nav__item"><a href="#solutions" class="nav__link">Решения</a></li>
+                        <li class="nav__item"><a href="#cases" class="nav__link">Кейсы</a></li>
+                        <li class="nav__item"><a href="#faq" class="nav__link">Вопросы</a></li>
+                        <li class="nav__item"><a href="#contacts" class="nav__link">Контакты</a></li>
+                    </ul>
+                </nav>
+                
+                <div class="header__contact">
+                    <a href="tel:+78001234567" class="contact__phone">8 800 123-45-67</a>
+                    <button class="contact__btn" data-modal="consult">Бесплатная консультация</button>
+                </div>
+                
+                <button class="mobile-menu-btn" aria-label="Открыть меню">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero__overlay"></div>
+        <div class="container">
+            <div class="hero__content">
+                <h1 class="hero__title">Законное снижение кредитной нагрузки для физических лиц</h1>
+                <p class="hero__subtitle">Профессиональное урегулирование долговых обязательств с гарантией результата и полным юридическим сопровождением</p>
+                <div class="hero__actions">
+                    <button class="btn btn-primary" data-modal="consult">Получить консультацию</button>
+                    <a href="#solutions" class="btn btn-secondary">Наши решения</a>
+                </div>
+                <div class="hero__features">
+                    <div class="feature">
+                        <span class="feature__number">10+</span>
+                        <span class="feature__text">лет юридической практики</span>
+                    </div>
+                    <div class="feature">
+                        <span class="feature__number">2500+</span>
+                        <span class="feature__text">успешных дел</span>
+                    </div>
+                    <div class="feature">
+                        <span class="feature__number">98%</span>
+                        <span class="feature__text">положительных решений</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Скроллящийся текст -->
+    <div class="scroll-velocity-container">
+        <div class="scroll-velocity">
+            <div class="scroll-velocity__track">
+                <span class="scroll-velocity__text">Бесплатная консультация · Гарантия результата · Юридическое сопровождение · Профессионализм · Конфиденциальность ·</span>
+                <span class="scroll-velocity__text">Бесплатная консультация · Гарантия результата · Юридическое сопровождение · Профессионализм · Конфиденциальность ·</span>
+                <span class="scroll-velocity__text">Бесплатная консультация · Гарантия результата · Юридическое сопровождение · Профессионализм · Конфиденциальность ·</span>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <!-- "ВЫ НЕ ОДНИ" -->
+        <section class="section not-alone" id="not-alone">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">Вы не одни в своей ситуации</h2>
+                    <p class="section__subtitle">Каждый третий заёмщик в России сталкивается с трудностями при обслуживании кредитов. Мы помогаем найти законный выход.</p>
+                </div>
+                
+                <div class="not-alone__content">
+                    <div class="not-alone__text">
+                        <p>Финансовая нагрузка может казаться непосильной, но существуют законные механизмы снижения долгового бремени. Наша команда юристов специализируется на работе с физическими лицами, помогая восстановить финансовую стабильность.</p>
+                        
+                        <div class="not-alone__stats">
+                            <div class="stat">
+                                <h3 class="stat__value">43%</h3>
+                                <p class="stat__text">заёмщиков имеют просрочки по кредитам</p>
+                            </div>
+                            <div class="stat">
+                                <h3 class="stat__value">67%</h3>
+                                <p class="stat__text">долговых споров решаются в досудебном порядке</p>
+                            </div>
+                        </div>
+                        
+                        <p>Мы анализируем вашу ситуацию, находим оптимальный путь решения и сопровождаем весь процесс — от переговоров с банком до получения результата.</p>
+                    </div>
+                    
+                    <div class="not-alone__image">
+                        <img src="assets/images/not-alone.jpg" alt="Консультация с юристом в современном офисе" width="480" height="600" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- "Кому мы можем помочь" -->
+        <section class="section target-audience" id="target-audience">
+            <div class="section-bg-image" style="background-image: url('assets/images/target-audience-bg.jpg');"></div>
+            <div class="section-overlay"></div>
+            
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">Мы работаем с разными кредитными ситуациями</h2>
+                    <p class="section__subtitle">Если вы узнали себя хотя бы в одном пункте — мы можем помочь разобраться в ситуации.</p>
+                </div>
+                
+                <div class="target-audience__grid">
+                    <div class="target-card">
+                        <div class="target-card__image">
+                            <img src="assets/images/target/multiple-loans.png" alt="Люди с несколькими кредитами" width="80" height="80" loading="lazy">
+                        </div>
+                        <h3 class="target-card__title">Люди с несколькими кредитами</h3>
+                        <p class="target-card__text">Когда платежи по разным кредитам съедают большую часть дохода.</p>
+                    </div>
+                    
+                    <div class="target-card">
+                        <div class="target-card__image">
+                            <img src="assets/images/target/overdue.png" alt="Заёмщики с просрочками" width="80" height="80" loading="lazy">
+                        </div>
+                        <h3 class="target-card__title">Заёмщики с просрочками</h3>
+                        <p class="target-card__text">Когда уже есть просроченные платежи и начисляются пени.</p>
+                    </div>
+                    
+                    <div class="target-card">
+                        <div class="target-card__image">
+                            <img src="assets/images/target/mfo-clients.png" alt="Клиенты МФО" width="80" height="80" loading="lazy">
+                        </div>
+                        <h3 class="target-card__title">Клиенты МФО</h3>
+                        <p class="target-card__text">Когда высокие проценты по микрозаймам становятся непосильными.</p>
+                    </div>
+                    
+                    <div class="target-card">
+                        <div class="target-card__image">
+                            <img src="assets/images/target/court-threat.png" alt="На грани суда" width="80" height="80" loading="lazy">
+                        </div>
+                        <h3 class="target-card__title">На грани суда</h3>
+                        <p class="target-card__text">Когда банк угрожает судебным разбирательством.</p>
+                    </div>
+                    
+                    <div class="target-card">
+                        <div class="target-card__image">
+                            <img src="assets/images/target/reduce-payment.png" alt="Снижение платежа" width="80" height="80" loading="lazy">
+                        </div>
+                        <h3 class="target-card__title">Те, кто хочет снизить платёж</h3>
+                        <p class="target-card__text">Когда текущий платёж по кредиту превышает финансовые возможности.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- "ЧТО МЫ ДЕЛАЕМ" -->
+        <section class="section services" id="services">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">Что мы делаем</h2>
+                    <p class="section__subtitle">Комплексный подход к решению долговых проблем</p>
+                </div>
+                
+                <div class="services__grid">
+                    <div class="service-card">
+                        <div class="service-card__icon">
+                            <img src="assets/icons/document.png" alt="Иконка документа" width="36" height="36" loading="lazy">
+                        </div>
+                        <h3 class="service-card__title">Реструктуризация долга</h3>
+                        <p class="service-card__text">Пересмотр условий кредитного договора: уменьшение платежа, увеличение срока, кредитные каникулы.</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-card__icon">
+                            <img src="assets/icons/lawyer.png" alt="Иконка юриста" width="36" height="36" loading="lazy">
+                        </div>
+                        <h3 class="service-card__title">Судебное сопровождение</h3>
+                        <p class="service-card__text">Полное юридическое сопровождение в суде для снижения суммы долга или отмены штрафных санкций.</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-card__icon">
+                            <img src="assets/icons/money.png" alt="Иконка денег" width="36" height="36" loading="lazy">
+                        </div>
+                        <h3 class="service-card__title">Списание долгов</h3>
+                        <p class="service-card__text">Законное списание части задолженности через процедуру банкротства физического лица.</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-card__icon">
+                            <img src="assets/icons/shield.png" alt="Иконка защиты" width="36" height="36" loading="lazy">
+                        </div>
+                        <h3 class="service-card__title">Защита от коллекторов</h3>
+                        <p class="service-card__text">Прекращение незаконных действий коллекторских агентств и защита ваших прав.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- "Частые ошибки заёмщиков" -->
+        <section class="section common-mistakes" id="common-mistakes">
+            <div class="section-bg-image" style="background-image: url('assets/images/common-mistakes-bg.jpg');"></div>
+            <div class="section-overlay"></div>
+            
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">Ошибки, которые часто усугубляют ситуацию</h2>
+                    <p class="section__subtitle">Мы видим их регулярно — и помогаем клиентам избежать лишних проблем.</p>
+                </div>
+                
+                <div class="common-mistakes__grid">
+                    <div class="mistake-card">
+                        <div class="mistake-card__icon">
+                            <img src="assets/icons/ignore-bank.png" alt="Игнорирование банков" width="32" height="32" loading="lazy">
+                        </div>
+                        <h3 class="mistake-card__title">Игнорирование банков</h3>
+                        <p class="mistake-card__text">Не отвечать на звонки и письма банка — значит только увеличить сумму долга за счёт пеней.</p>
+                    </div>
+                    
+                    <div class="mistake-card">
+                        <div class="mistake-card__icon">
+                            <img src="assets/icons/new-loan.png" alt="Новые кредиты для погашения старых" width="32" height="32" loading="lazy">
+                        </div>
+                        <h3 class="mistake-card__title">Новые кредиты для погашения старых</h3>
+                        <p class="mistake-card__text">Взятие новых займов только увеличивает общую долговую нагрузку.</p>
+                    </div>
+                    
+                    <div class="mistake-card">
+                        <div class="mistake-card__icon">
+                            <img src="assets/icons/doubtful-company.png" alt="Обращение к сомнительным компаниям" width="32" height="32" loading="lazy">
+                        </div>
+                        <h3 class="mistake-card__title">Обращение к сомнительным компаниям</h3>
+                        <p class="mistake-card__text">Компании, обещающие "списать все долги за 3 дня", обычно только ухудшают ситуацию.</p>
+                    </div>
+                    
+                    <div class="mistake-card">
+                        <div class="mistake-card__icon">
+                            <img src="assets/icons/sign-without-consult.png" alt="Подписание документов без консультации" width="32" height="32" loading="lazy">
+                        </div>
+                        <h3 class="mistake-card__title">Подписание документов без консультации</h3>
+                        <p class="mistake-card__text">Без юридической помощи можно подписать невыгодные или незаконные соглашения.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- "ВОЗМОЖНЫЕ РЕШЕНИЯ" -->
+        <section class="section solutions" id="solutions">
+            <div class="solutions__bg"></div>
+            <div class="solutions__overlay"></div>
+            
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">Возможные решения</h2>
+                    <p class="section__subtitle">Индивидуальный подход к каждой финансовой ситуации</p>
+                </div>
+                
+                <div class="solutions__grid">
+                    <div class="solution-card">
+                        <div class="solution-card__header">
+                            <h3 class="solution-card__title">Реструктуризация</h3>
+                            <div class="solution-card__icon">
+                                <img src="assets/icons/document.png" alt="Иконка" width="24" height="24" loading="lazy">
+                            </div>
+                        </div>
+                        <p class="solution-card__text">Изменение условий кредитного договора для снижения ежемесячного платежа без ущерба для кредитной истории.</p>
+                        <ul class="solution-card__list">
+                            <li>Снижение ежемесячного платежа до 50%</li>
+                            <li>Увеличение срока кредита</li>
+                            <li>Кредитные каникулы до 12 месяцев</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="solution-card">
+                        <div class="solution-card__header">
+                            <h3 class="solution-card__title">Мировое соглашение</h3>
+                            <div class="solution-card__icon">
+                                <img src="assets/icons/lawyer.png" alt="Иконка" width="24" height="24" loading="lazy">
+                            </div>
+                        </div>
+                        <p class="solution-card__text">Досудебное урегулирование с банком о частичном списании долга и составлении нового графика платежей.</p>
+                        <ul class="solution-card__list">
+                            <li>Списание штрафов и пеней</li>
+                            <li>Фиксированная сумма погашения</li>
+                            <li>Юридические гарантии</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="solution-card">
+                        <div class="solution-card__header">
+                            <h3 class="solution-card__title">Банкротство физлица</h3>
+                            <div class="solution-card__icon">
+                                <img src="assets/icons/bank.png" alt="Иконка" width="24" height="24" loading="lazy">
+                            </div>
+                        </div>
+                        <p class="solution-card__text">Законная процедура списания долгов при невозможности их погашения с защитой от кредиторов.</p>
+                        <ul class="solution-card__list">
+                            <li>Полное списание задолженности</li>
+                            <li>Защита имущества</li>
+                            <li>Официальное окончание претензий</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- БЛОК ДОВЕРИЯ -->
+        <section class="section trust" id="trust">
+            <div class="section-bg-image" style="background-image: url('assets/images/trust-bg.jpg');"></div>
+            <div class="section-overlay"></div>
+            
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">Нам доверяют</h2>
+                    <p class="section__subtitle">Мы работаем со всеми крупнейшими банками России</p>
+                </div>
+                
+                <div class="trust__logos">
+                    <div class="logo-carousel">
+                        <div class="logo-item">
+                            <img src="assets/logos/sberbank.png" alt="Сбербанк" class="trust-logo" loading="lazy">
+                        </div>
+                        <div class="logo-item">
+                            <img src="assets/logos/vtb.png" alt="ВТБ" class="trust-logo" loading="lazy">
+                        </div>
+                        <div class="logo-item">
+                            <img src="assets/logos/alfa.png" alt="Альфа-Банк" class="trust-logo" loading="lazy">
+                        </div>
+                        <div class="logo-item">
+                            <img src="assets/logos/tinkoff.png" alt="Тинькофф" class="trust-logo" loading="lazy">
+                        </div>
+                        <div class="logo-item">
+                            <img src="assets/logos/gazprom.png" alt="Газпромбанк" class="trust-logo" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- "С чем мы НЕ работаем" -->
+        <section class="section not-working" id="not-working">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">Мы сразу обозначаем границы нашей работы</h2>
+                    <p class="section__subtitle">Честность и прозрачность — основа нашего подхода к каждому клиенту</p>
+                </div>
+                
+                <div class="not-working__content">
+                    <div class="not-working__list">
+                        <div class="not-working__item">
+                            <div class="not-working__marker"></div>
+                            <div class="not-working__text">
+                                <h3>Не используем незаконные схемы</h3>
+                                <p>Мы работаем только в рамках действующего законодательства, не предлагаем сомнительных схем «обмана банков».</p>
+                            </div>
+                        </div>
+                        
+                        <div class="not-working__item">
+                            <div class="not-working__marker"></div>
+                            <div class="not-working__text">
+                                <h3>Не обещаем 100% списание</h3>
+                                <p>Мы не даём гарантий полного списания долгов — только реалистичную оценку и профессиональную помощь.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="not-working__item">
+                            <div class="not-working__marker"></div>
+                            <div class="not-working__text">
+                                <h3>Не работаем без договора</h3>
+                                <p>Все наши услуги оказываются на основании официального договора с подробным описанием условий и стоимости.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="not-working__item">
+                            <div class="not-working__marker"></div>
+                            <div class="not-working__text">
+                                <h3>Не вводим клиентов в заблуждение</h3>
+                                <p>Мы чётко объясняем все возможные риски, сроки и перспективы вашей ситуации.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="not-working__item">
+                            <div class="not-working__marker"></div>
+                            <div class="not-working__text">
+                                <h3>Не берёмся за проигрышные ситуации</h3>
+                                <p>Если шансов на успех практически нет, мы честно скажем об этом и не будем брать деньги за заведомо бесперспективное дело.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- КЕЙСЫ -->
+        <section class="section cases" id="cases">
+            <div class="section-bg-image" style="background-image: url('assets/images/cases-bg.jpg');"></div>
+            <div class="section-overlay"></div>
+            
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">Реальные кейсы</h2>
+                    <p class="section__subtitle">Примеры успешного решения долговых ситуаций</p>
+                </div>
+                
+                <div class="cases__grid">
+                    <div class="case-card">
+                        <div class="case-card__header">
+                            <div class="case-card__icon">
+                                <img src="assets/icons/money.png" alt="Иконка" width="24" height="24" loading="lazy">
+                            </div>
+                            <h3 class="case-card__title">Реструктуризация ипотеки</h3>
+                        </div>
+                        <div class="case-card__content">
+                            <p class="case-card__client">Клиент: Михаил, 42 года</p>
+                            <p class="case-card__problem">Проблема: ежемесячный платёж 45 000 руб. при доходе 60 000 руб.</p>
+                            <div class="case-card__solution">
+                                <h4>Решение:</h4>
+                                <p>Провели переговоры с банком, добились увеличения срока кредита с 10 до 20 лет и снижения платежа до 25 000 руб.</p>
+                            </div>
+                            <div class="case-card__result">
+                                <span class="result-label">Результат:</span>
+                                <span class="result-value">Снижение платежа на 44%</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="case-card">
+                        <div class="case-card__header">
+                            <div class="case-card__icon">
+                                <img src="assets/icons/shield.png" alt="Иконка" width="24" height="24" loading="lazy">
+                            </div>
+                            <h3 class="case-card__title">Списание долга по кредитным картам</h3>
+                        </div>
+                        <div class="case-card__content">
+                            <p class="case-card__client">Клиент: Анна, 38 лет</p>
+                            <p class="case-card__problem">Проблема: общая задолженность 1 200 000 руб. по 5 кредитным картам.</p>
+                            <div class="case-card__solution">
+                                <h4>Решение:</h4>
+                                <p>Инициировали процедуру банкротства физического лица, в результате 850 000 руб. было списано решением суда.</p>
+                            </div>
+                            <div class="case-card__result">
+                                <span class="result-label">Результат:</span>
+                                <span class="result-value">Списание 71% задолженности</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="case-card">
+                        <div class="case-card__header">
+                            <div class="case-card__icon">
+                                <img src="assets/icons/lawyer.png" alt="Иконка" width="24" height="24" loading="lazy">
+                            </div>
+                            <h3 class="case-card__title">Защита от коллекторов</h3>
+                        </div>
+                        <div class="case-card__content">
+                            <p class="case-card__client">Клиент: Сергей, 45 лет</p>
+                            <p class="case-card__problem">Проблема: постоянные звонки коллекторов, угрозы, давление на родственников.</p>
+                            <div class="case-card__solution">
+                                <h4>Решение:</h4>
+                                <p>Подготовили претензию в ЦБ РФ и прокуратуру, подали иск о защите персональных данных и прекращении незаконных действий.</p>
+                            </div>
+                            <div class="case-card__result">
+                                <span class="result-label">Результат:</span>
+                                <span class="result-value">Полное прекращение звонков</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- "Риски и ограничения" -->
+        <section class="section risks" id="risks">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">Важно понимать реальные ограничения</h2>
+                    <p class="section__subtitle">Мы честно рассказываем о возможных сложностях и ограничениях</p>
+                </div>
+                
+                <div class="risks__content">
+                    <div class="risks__list">
+                        <div class="risk-item">
+                            <div class="risk-item__number">01</div>
+                            <div class="risk-item__content">
+                                <h3 class="risk-item__title">Каждая ситуация индивидуальна</h3>
+                                <p class="risk-item__text">Нет универсального решения для всех. Результат зависит от множества факторов: суммы долга, количества кредиторов, наличия имущества.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="risk-item">
+                            <div class="risk-item__number">02</div>
+                            <div class="risk-item__content">
+                                <h3 class="risk-item__title">Итог зависит от доходов и обязательств</h3>
+                                <p class="risk-item__text">Финансовый управляющий и суд учитывают ваш реальный доход, наличие иждивенцев, необходимые расходы.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="risk-item">
+                            <div class="risk-item__number">03</div>
+                            <div class="risk-item__content">
+                                <h3 class="risk-item__title">Сроки решения различаются</h3>
+                                <p class="risk-item__text">Реструктуризация может занять 1-2 месяца, банкротство — от 6 месяцев до года. Досудебное урегулирование — от 2 недель до 2 месяцев.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="risk-item">
+                            <div class="risk-item__number">04</div>
+                            <div class="risk-item__content">
+                                <h3 class="risk-item__title">Некоторые процессы требуют времени</h3>
+                                <p class="risk-item__text">Судебные процессы, сбор документов, согласование с кредиторами — всё это требует времени и терпения.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="section faq" id="faq">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">Частые вопросы</h2>
+                    <p class="section__subtitle">Ответы на наиболее распространённые вопросы</p>
+                </div>
+                
+                <div class="faq__list">
+                    <div class="faq-item">
+                        <div class="faq-item__question">
+                            <h3>Как происходит процесс снижения кредитной нагрузки?</h3>
+                            <button class="faq-toggle" aria-label="Раскрыть ответ"></button>
+                        </div>
+                        <div class="faq-item__answer">
+                            <p>Процесс начинается с консультации и анализа вашей ситуации. Затем мы разрабатываем стратегию, готовим необходимые документы и ведём переговоры с банком. При необходимости сопровождаем судебный процесс. Весь путь занимает от 1 до 6 месяцев в зависимости от сложности случая.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <div class="faq-item__question">
+                            <h3>Портится ли кредитная история при обращении к вам?</h3>
+                            <button class="faq-toggle" aria-label="Раскрыть ответ"></button>
+                        </div>
+                        <div class="faq-item__answer">
+                            <p>Нет, наоборот — мы помогаем восстановить кредитную историю. При реструктуризации кредитная история не портится, а при банкротстве после завершения процедуры у вас появляется возможность начать формировать новую положительную кредитную историю.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <div class="faq-item__question">
+                            <h3>Какие гарантии вы предоставляете?</h3>
+                            <button class="faq-toggle" aria-label="Раскрыть ответ"></button>
+                        </div>
+                        <div class="faq-item__answer">
+                            <p>Мы работаем по официальному договору, где прописываем все условия сотрудничества. Гарантируем полную юридическую поддержку на всех этапах и прозрачность в работе. В случае неудачи — возвращаем часть оплаченных средств согласно условиям договора.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <div class="faq-item__question">
+                            <h3>Могут ли банки подать в суд после реструктуризации?</h3>
+                            <button class="faq-toggle" aria-label="Раскрыть ответ"></button>
+                        </div>
+                        <div class="faq-item__answer">
+                            <p>После официальной реструктуризации, закреплённой дополнительным соглашением к кредитному договору, банк не имеет права подавать в суд по тем же требованиям. Мы обеспечиваем юридическую чистоту всех процедур и документов.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ФИНАЛЬНЫЙ CTA -->
+        <section class="section cta" id="contacts">
+            <div class="cta__bg"></div>
+            <div class="cta__overlay"></div>
+            
+            <div class="container">
+                <div class="cta__content">
+                    <h2 class="cta__title">Верните финансовую стабильность</h2>
+                    <p class="cta__text">Запишитесь на бесплатную консультацию с нашим юристом. Мы проанализируем вашу ситуацию и предложим оптимальное решение.</p>
+                    
+                    <form class="cta-form" id="consultation-form">
+                        <div class="form-group">
+                            <input type="text" name="name" placeholder="Ваше имя" required class="form-input">
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" name="phone" placeholder="Ваш телефон" required class="form-input">
+                        </div>
+                        <div class="form-group">
+                            <textarea name="message" placeholder="Кратко опишите вашу ситуацию" rows="3" class="form-textarea"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Получить консультацию</button>
+                        <p class="form-notice">Нажимая кнопку, вы соглашаетесь с <a href="#" class="link">политикой конфиденциальности</a></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__info">
+                    <div class="footer__logo">
+                        <div class="logo-icon">
+                            <svg width="24" height="24" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M16 2L2 10V22L16 30L30 22V10L16 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M16 16L22 20V12L16 8L10 12V20L16 16Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <span class="logo-text">ФинПравоГарант</span>
+                    </div>
+                    <p class="footer__description">Юридическая компания, специализирующаяся на снижении кредитной нагрузки и урегулировании долгов для физических лиц.</p>
+                </div>
+                
+                <div class="footer__contacts">
+                    <h3 class="footer__title">Контакты</h3>
+                    <div class="contact-item">
+                        <span class="contact-label">Телефон:</span>
+                        <a href="tel:+78001234567" class="contact-value">8 800 123-45-67</a>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label">Email:</span>
+                        <a href="mailto:info@finpravogarant.ru" class="contact-value">info@finpravogarant.ru</a>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label">Адрес:</span>
+                        <span class="contact-value">Москва, ул. Тверская, д. 15, офис 305</span>
+                    </div>
+                </div>
+                
+                <div class="footer__legal">
+                    <h3 class="footer__title">Юридическая информация</h3>
+                    <p>ООО "ФинПравоГарант"</p>
+                    <p>ИНН 7701234567</p>
+                    <p>ОГРН 1187746123456</p>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <p class="copyright">© 2023 ФинПравоГарант. Все права защищены.</p>
+                <div class="footer__links">
+                    <a href="#" class="footer__link">Политика конфиденциальности</a>
+                    <a href="#" class="footer__link">Договор оферты</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальное окно (обновленный стиль формы) -->
+    <div class="modal" id="consult-modal">
+        <div class="modal__overlay"></div>
+        <div class="modal__content">
+            <button class="modal__close" aria-label="Закрыть окно">×</button>
+            <h2 class="modal__title">Бесплатная консультация</h2>
+            <p class="modal__text">Заполните форму и наш юрист свяжется с вами в течение 30 минут</p>
+            
+            <form class="form" id="modal-consult-form">
+                <div class="flex-column">
+                    <label>Ваше имя</label>
+                </div>
+                <div class="inputForm">
+                    <input type="text" name="name" placeholder="Введите ваше имя" required class="input">
+                </div>
+
+                <div class="flex-column">
+                    <label>Ваш телефон</label>
+                </div>
+                <div class="inputForm">
+                    <input type="tel" name="phone" placeholder="Введите ваш телефон" required class="input">
+                </div>
+
+                <div class="flex-column">
+                    <label>Краткое описание ситуации</label>
+                </div>
+                <div class="inputForm" style="height: auto; min-height: 50px; align-items: flex-start; padding-top: 15px;">
+                    <textarea name="message" placeholder="Опишите вашу ситуацию" rows="3" class="input" style="height: auto; min-height: 40px;"></textarea>
+                </div>
+
+                <button type="submit" class="button-submit">Заказать консультацию</button>
+                <p class="p">Нажимая кнопку, вы соглашаетесь с <a href="#" class="span">политикой конфиденциальности</a></p>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

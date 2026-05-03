@@ -1,0 +1,108 @@
+/* Particles Container */
+#particles-js {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+/* Particle Styles */
+.particles-js-canvas-el {
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+/* Custom Particle Effects */
+.particle-network {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+/* Racing Line Animation */
+.racing-line-animation {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+.racing-line-animation::before {
+    content: '';
+    position: absolute;
+    top: 20%;
+    left: -100px;
+    width: 100px;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--accent-red), transparent);
+    animation: racingLineMove 3s linear infinite;
+}
+
+.racing-line-animation::after {
+    content: '';
+    position: absolute;
+    top: 60%;
+    left: -100px;
+    width: 100px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--accent-yellow), transparent);
+    animation: racingLineMove 4s linear infinite 1s;
+}
+
+@keyframes racingLineMove {
+    0% { left: -100px; }
+    100% { left: 100%; }
+}
+
+/* Grid Background */
+.grid-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: 
+        linear-gradient(rgba(225, 6, 0, 0.1) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(225, 6, 0, 0.1) 1px, transparent 1px);
+    background-size: 50px 50px;
+    z-index: -2;
+    pointer-events: none;
+}
+
+/* Animated Background Elements */
+.animated-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -2;
+    pointer-events: none;
+}
+
+.animated-bg::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: 
+        radial-gradient(circle at 20% 80%, rgba(225, 6, 0, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(255, 222, 0, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 40% 40%, rgba(225, 6, 0, 0.05) 0%, transparent 50%);
+    animation: bgPulse 10s ease-in-out infinite;
+}
+
+@keyframes bgPulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.8; }
+}

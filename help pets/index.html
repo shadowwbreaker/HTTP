@@ -1,0 +1,1182 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="generator" content="ru.from.biz">
+    <title>Защита животных - помощь бездомным животным</title>
+    <meta name="title" content="Защита животных - помощь бездомным животным">
+    <meta name="description" content="Мы оказываем срочную и плановую помощь бездомным и пострадавшим животным: спасение, лечение, уход и поиск нового дома.">
+    <meta name="keywords" content="помощь животным, помощь бездомным животным, спасение животных, лечение животных, приют для животных">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, shrink-to-fit=no">
+    <meta name="robots" content="all">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://вашсайт.рф/">
+    <meta property="og:site_name" content="ЗАЩИТА ЖИВОТНЫХ">
+    <meta property="og:title" content="Защита животных - помощь бездомным животным">
+
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🐾</text></svg>">
+    <link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🐾</text></svg>">
+    <link rel="stylesheet" href="https://from.biz/from/cdn/default/css/from-css.min.css?d=15-12-2025-rnd1765797820">
+    <link rel="stylesheet" href="css/theme.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="canonical" href="https://вашсайт.рф/">
+    <base href="./">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <!-- Font Awesome для дополнительных иконок -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* Стили для уменьшения шрифта у партнеров */
+        .logo-text {
+            font-size: 14px;
+            line-height: 1.2;
+            font-weight: 500;
+            color: #333;
+        }
+        
+        /* Стили для карусели историй */
+        .stories-carousel {
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .carousel-track {
+            display: flex;
+            transition: transform 0.3s ease-in-out;
+            gap: 20px;
+        }
+        
+        .carousel-item {
+            min-width: 300px;
+            flex-shrink: 0;
+        }
+        
+        .story-item {
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+            background: white;
+        }
+        
+        .story-item:hover {
+            transform: translateY(-5px);
+        }
+        
+        .story-image {
+            position: relative;
+            height: 200px;
+            overflow: hidden;
+        }
+        
+        .story-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .story-badge {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background: #4CAF50;
+            color: white;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        
+        .story-content {
+            padding: 20px;
+        }
+        
+        .story-title {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: #333;
+        }
+        
+        .story-description {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 15px;
+            line-height: 1.4;
+        }
+        
+        .story-stats {
+            display: flex;
+            gap: 20px;
+            border-top: 1px solid #eee;
+            padding-top: 15px;
+        }
+        
+        .stat-item {
+            text-align: center;
+        }
+        
+        .stat-value {
+            display: block;
+            font-size: 20px;
+            font-weight: 700;
+            color: #4CAF50;
+        }
+        
+        .stat-label {
+            display: block;
+            font-size: 12px;
+            color: #888;
+            margin-top: 2px;
+        }
+        
+        .carousel-nav {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 20px;
+        }
+        
+        .carousel-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            border: none;
+            background: #ddd;
+            cursor: pointer;
+            padding: 0;
+        }
+        
+        .carousel-dot.active {
+            background: #4CAF50;
+        }
+        
+        /* Стили для карточек помощи */
+        .help-card {
+            height: 100%;
+            padding: 20px;
+            border-radius: 8px;
+            background: white;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+        }
+        
+        .help-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        }
+        
+        .help-card .list-box-icon {
+            width: 150px;
+            height: 150px;
+            margin: 0 auto 20px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 5px solid #f0f0f0;
+            background-color: #f8f9fa;
+        }
+        
+        .help-card .help-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+        
+        .help-card:hover .help-image {
+            transform: scale(1.05);
+        }
+        
+        /* Стили для элементов доверия */
+        .trust-item {
+            padding: 20px;
+            border-radius: 8px;
+            background: white;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            margin-bottom: 20px;
+            transition: all 0.3s ease;
+        }
+        
+        .trust-item:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+        }
+        
+        .trust-item .list-box-icon {
+            width: 60px;
+            height: 60px;
+            flex-shrink: 0;
+        }
+        
+        /* Стили для контактной информации */
+        .contact-info {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 25px;
+        }
+        
+        .contact-icon {
+            width: 40px;
+            height: 40px;
+            background: #4CAF50;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+            flex-shrink: 0;
+        }
+        
+        .contact-details h5 {
+            margin-bottom: 5px;
+            color: #333;
+        }
+        
+        .contact-details p {
+            margin: 0;
+            color: #666;
+        }
+        
+        /* Адаптивность */
+        @media (max-width: 768px) {
+            .carousel-item {
+                min-width: calc(100% - 20px);
+            }
+            
+            .help-card {
+                margin-bottom: 20px;
+            }
+            
+            .help-card .list-box-icon {
+                width: 120px;
+                height: 120px;
+            }
+            
+            .contact-info {
+                padding: 20px;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .help-card .list-box-icon {
+                width: 100px;
+                height: 100px;
+            }
+        }
+    </style>
+</head>
+<body class="menu-type-classic menu-type-classic-navbar-sticky-scroll radius-square padding-md hover-auto" data-bs-target=".spy-scroll" data-bs-spy="scroll" data-bs-offset="100">
+<div class="loading-overlay d-flex"><div class="m-auto"><div class="spinner-border" role="status" style="color:#ccc;"></div></div></div>
+
+<div class="js-data body bg-body">
+    <div class="js-header">
+        <header id="header">
+            <div class="">
+                <nav id="navbar" class="navbar navbar-expand-lg bg-transparent navbar-dark navbar-sticky-scroll navbar-links navbar-hover navbar-uppercase navbar-home navbar-dark2light spy-scroll">
+                    <div class="container-fluid">
+                        <div class="my-auto header-logo flex-grow-0"><a href=""><div class="h5 m-0 p-0">ЗАЩИТА ЖИВОТНЫХ</div></a></div>
+                        <div class="navbar-slogan d-none"></div>
+                        <div class="d-flex flex-grow-1 d-lg-none justify-content-end navbar-mobile">
+                            <button class="btn btn-outline my-auto" type="button" data-bs-toggle="collapse"><i class="bi bi-list"></i></button>
+                        </div>
+                        <div class="navbar-dropdown d-none d-lg-flex flex-grow-1 justify-content-end order-last order-lg-0" id="navbarNavDropdown">
+                            <ul itemscope itemtype="http://schema.org/SiteNavigationElement" class="navbar-nav">
+                                <li class="nav-item me-1 mb-1 my-md-auto"><a itemprop="url" class="nav-link" href="#services">Услуги</a></li>
+                                <li class="nav-item me-1 mb-1 my-md-auto"><a itemprop="url" class="nav-link" href="#portfolio">Портфолио</a></li>
+                                <li class="nav-item me-1 mb-1 my-md-auto"><a itemprop="url" class="nav-link" href="#help">Как помочь</a></li>
+                                <li class="nav-item me-1 mb-1 my-md-auto"><a itemprop="url" class="nav-link" href="#stories">Истории</a></li>
+                                <li class="nav-item me-1 mb-1 my-md-auto"><a itemprop="url" class="nav-link" href="#trust">Почему доверяют</a></li>
+                                <li class="nav-item me-1 mb-1 my-md-auto"><a itemprop="url" class="nav-link" href="#contact">Контакты</a></li>
+                            </ul>
+                            <div id="menu-more-box" class="d-none navbar-nav">
+                                <button type="button" class="btn btn-outline" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><i class="bi bi-three-dots"></i></button>
+                                <ul class="dropdown-menu bg-primary" id="menu-more"></ul>
+                            </div>
+                            <div class="d-block p-3 d-xl-none d-not-empty"></div>
+                            <div class="d-block d-xl-none d-not-empty"></div>
+                            <div class="d-block p-3 d-xl-none d-not-empty buttons-mobile">
+                                <a href="#contact" class="btn btn-outline"><i class="bi bi-plus"></i> &nbsp;Сообщить о животном</a>
+                            </div>
+                        </div>
+                        <div class="my-auto header-buttons d-none d-xl-flex d-not-empty ms-2">
+                            <a href="#contact" class="btn btn-outline"><i class="bi bi-plus"></i> &nbsp;Сообщить о животному</a>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+        </header>
+    </div>
+    
+    <div class="js-content">
+        <div class="js-body h-100vh" id="main_body">
+            
+            <!-- Главный экран (Hero) -->
+            <div id="hero" class="section bg-primary section-fluid section-type-text bg-cover bg-default bg-parallax bg-opacity bg-opacity-25 section-first section-margin-top-minus-left-before section-static" style="background-image: url('images/hero-bg.jpg');">
+                <div>
+                    <div class="container h-105vh auto d-flex">
+                        <div class="section-p col-data col-text col-sticky my-auto">
+                            <div class="overlay-dark"></div>
+                            <div class="content-relative z-index-1">
+                                <div class="opacity-7 mb-3 small text-white">
+                                    <span class="from-animate-fit">
+                                        <span class="from-animate fadeInUp" data-wow-duration="0.4s" data-wow-delay="0s">Спасение и защита животных</span>
+                                    </span>
+                                </div>
+                                <h1 class="h1-xxl text-white">
+                                    <span class="from-animate-fit">
+                                        <span class="from-animate fadeInUp" data-wow-duration="0.4s" data-wow-delay="0s">Профессиональная помощь</span>
+                                    </span>
+                                    <span class="from-animate-fit">
+                                        <span class="from-animate fadeInUp" data-wow-duration="0.4s" data-wow-delay="0s">животным в беде</span>
+                                    </span>
+                                </h1>
+                                <div class="mt-4">
+                                    <a href="#help" class="btn btn-primary me-2">Помочь животным</a>
+                                    <a href="#contact" class="btn btn-outline text-white border-white">Сообщить о животном</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Введение -->
+            <div id="about" class="section bg-transparent section-margin-top-minus-left section-boxed section-type-text -before section-static">
+                <div>
+                    <div class="container bg-body clip-parallelogram-end-bottom h-auto auto d-flex">
+                        <div class="section-p col-data col-text col-sticky my-auto">
+                            <h3><span class="from-animate-fit"><span class="from-animate fadeInUp" data-wow-duration="0.4s" data-wow-delay="0s">Почему наша работа важна</span></span></h3>
+                            <p class="opacity-7 mb-3">
+                                <span class="from-animate-fit">
+                                    <span class="from-animate fadeInUp" data-wow-duration="0.4s" data-wow-delay="0.1s">
+                                        Ежедневно животные оказываются на улице в опасных для жизни условий: без еды, медицинской помощи и защиты. Мы создаем системную помощь животным, объединяя профессионалов, волонтеров и неравнодушных людей.
+                                    </span>
+                                </span>
+                            </p>
+                            <p class="opacity-7">
+                                <span class="from-animate-fit">
+                                    <span class="from-animate fadeInUp" data-wow-duration="0.4s" data-wow-delay="0.2s">
+                                        Наша деятельность направлена не только на спасение, но и на долгосрочное решение проблемы безнадзорных животных через ответственное пристройство и просвещение общества.
+                                    </span>
+                                </span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- О компании -->
+            <div id="box335637" data-id="335637" class="section bg-body section-fluid section-type-list">
+                <div>
+                    <div class="container h-zero auto d-flex">
+                        <div class="section-p col-data col-text col-sticky my-auto">
+                            <div class="small opacity-7 h-before-rotate">
+                                <span class="from-animate-fit">
+                                    <span class="from-animate fadeInUp" data-wow-duration="0.4s" data-wow-delay="0s">О НАС</span>
+                                </span>
+                            </div>
+                            <h2>
+                                <span class="from-animate-fit">
+                                    <span class="from-animate fadeInUp" data-wow-duration="0.4s" data-wow-delay="0s">Наша цель — защитить тех,</span>
+                                </span>
+                                <span class="from-animate-fit">
+                                    <span class="from-animate fadeInUp" data-wow-duration="0.4s" data-wow-delay="0s">кто не может защитить себя сам</span>
+                                </span>
+                            </h2>
+                            <div class="row row-cols-1 row-cols-lg-2 list-icons">
+                                <div class="col-lg-6">
+                                    <div class="list-box list-box-icon-top list-box-icon-md from-animate fadeInUp" data-wow-duration="0.4s" data-wow-delay="0.1s">
+                                        <div class="list-box-icon"></div>
+                                        <div class="list-box-info">
+                                            <div>
+                                                <p class="opacity-7">
+                                                    Мы оказываем срочную и плановую помощь бездомным и пострадавшим животным: спасение, лечение, уход и поиск нового дома. Наша миссия — создать безопасную среду для животных, которые оказались в трудной ситуации.
+                                                </p>
+                                            </div>
+                                            <div class="list-box-footer"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="list-box list-box-icon-top list-box-icon-md from-animate fadeInUp" data-wow-duration="0.4s" data-wow-delay="0.2s">
+                                        <div class="list-box-icon"></div>
+                                        <div class="list-box-info">
+                                            <div>
+                                                <p class="opacity-7">
+                                                    Мы верим, что каждое животное заслуживает заботы и уважения. Наша команда работает круглосуточно, чтобы обеспечить медицинскую помощь, реабилитацию и поиск любящей семьи для каждого подопечного.
+                                                </p>
+                                            </div>
+                                            <div class="list-box-footer"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Изображения о компании -->
+            <div id="box335931" data-id="335931" class="section bg-body section-fluid section-type-list -before">
+                <div>
+                    <div class="container h-zero auto d-flex">
+                        <div class="section-p col-data col-text col-sticky my-auto">
+                            <div class="row row-cols-1 row-cols-lg-2 list-icons">
+                                <div class="col-lg-6">
+                                    <div class="list-box list-box-icon-top list-box-icon-source from-animate fadeInUp" data-wow-duration="0.4s" data-wow-delay="0.1s">
+                                        <div class="list-box-icon icon-img">
+                                            <img alt="Спасение животных" class="img-fluid rounded" src="images/about-01.jpg" style="width: 100%; height: 400px; object-fit: cover;">
+                                        </div>
+                                        <div class="list-box-info">
+                                            <div></div>
+                                            <div class="list-box-footer"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="list-box list-box-icon-top list-box-icon-source from-animate fadeInUp" data-wow-duration="0.4s" data-wow-delay="0.2s">
+                                        <div class="list-box-icon icon-img">
+                                            <img alt="Реабилитация животных" class="img-fluid rounded" src="images/about-02.jpg" style="width: 100%; height: 400px; object-fit: cover;">
+                                        </div>
+                                        <div class="list-box-info">
+                                            <div></div>
+                                            <div class="list-box-footer"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Портфолио -->
+            <div id="portfolio" class="section bg-body section-fluid section-type-text">
+                <div>
+                    <div class="container h-auto auto d-flex">
+                        <div class="section-p col-data col-text col-sticky my-auto">
+                            <div class="small opacity-7 h-before-rotate">
+                                <span class="from-animate-fit">
+                                    <span class="from-animate fadeInUp" data-wow-duration="0.4s" data-wow-delay="0s">ПОРТФОЛИО</span>
+                                </span>
+                            </div>
+                            <h2>
+                                <span class="from-animate-fit">
+                                    <span class="from-animate fadeInUp" data-wow-duration="0.4s" data-wow-delay="0s">Примеры</span>
+                                </span>
+                                <span class="from-animate-fit">
+                                    <span class="from-animate fadeInUp" data-wow-duration="0.4s" data-wow-delay="0s">работ</span>
+                                </span>
+                            </h2>
+                            <p class="opacity-7 mb-3">
+                                <span class="from-animate-fit">
+                                    <span class="from-animate fadeInUp" data-wow-duration="0.4s" data-wow-delay="0.1s">
+                                        Каждый спасенный питомец — это уникальная история. Мы гордимся каждой успешной реабилитацией и устройством животного в любящую семью.
+                                    </span>
+                                </span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Примеры работ -->
+            <div id="box335628" data-id="335628" class="section bg-body section-fluid section-type-pages -before">
+                <div>
+                    <div class="container-100 h-zero auto d-flex">
+                        <div class="section-p col-data col-text col-sticky my-auto">
+                            <div class="owl-carousel owl-theme list-tile" data-plugin-options="{'responsive': {'100': {'items': 1}, '1199': {'items': 2, 'dotsData': false, 'dotsContainer': false}}, 'margin': 32, 'loop': true, 'center': true, 'nav': false, 'dots': true, 'autoplay':true, 'autoplayTimeout': 7500, 'stagePadding': 0}">
+                                <div>
+                                    <div class="list-box bg-dark list-box-icon-top list-box-icon-xxl list-box-icon-form-source" data-wow-duration="0.4s" data-wow-delay="0.1s">
+                                        <a href="#story1" class="d-flex align-items-end m-0 list-box-icon list-box-icon-background bg-opacity bg-opacity-25" style="background-image: url('images/portfolio-01.jpg');">
+                                            <div class="list-box-info p-3">
+                                                <h5 class="text-white">Спасение кошки Мурки</h5>
+                                                <div class="list-box-overlay">
+                                                    <div class="opacity-7 text-white">Найдена с переломом лапы, после лечения устроена в любящую семью</div>
+                                                    <div class="mt-2 d-not-empty"></div>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </div>
+                                </div>
+                                <div>
+                                    <div class="list-box bg-dark list-box-icon-top list-box-icon-xxl list-box-icon-form-source" data-wow-duration="0.4s" data-wow-delay="0.2s">
+                                        <a href="#story2" class="d-flex align-items-end m-0 list-box-icon list-box-icon-background bg-opacity bg-opacity-25" style="background-image: url('images/portfolio-02.jpg');">
+                                            <div class="list-box-info p-3">
+                                                <h5 class="text-white">Реабилитация собаки Барсика</h5>
+                                                <div class="list-box-overlay">
+                                                    <div class="opacity-7 text-white">Подобрали истощенным на улице, выходили и нашли новых хозяев</div>
+                                                    <div class="mt-2 d-not-empty"></div>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </div>
+                                </div>
+                                <div>
+                                    <div class="list-box bg-dark list-box-icon-top list-box-icon-xxl list-box-icon-form-source" data-wow-duration="0.4s" data-wow-delay="0.2s">
+                                        <a href="#story3" class="d-flex align-items-end m-0 list-box-icon list-box-icon-background bg-opacity bg-opacity-25" style="background-image: url('images/portfolio-03.jpg');">
+                                            <div class="list-box-info p-3">
+                                                <h5 class="text-white">Лечение котят</h5>
+                                                <div class="list-box-overlay">
+                                                    <div class="opacity-7 text-white">Помощь целому помету котят, все нашли новый дом</div>
+                                                    <div class="mt-2 d-not-empty"></div>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Услуги -->
+            <div id="services" class="section bg-body section-fluid section-type-text">
+                <div>
+                    <div class="container h-auto auto d-flex">
+                        <div class="section-p col-data col-text col-sticky my-auto">
+                            <div class="small opacity-7 h-before-rotate">
+                                <span class="from-animate-fit">
+                                    <span class="from-animate fadeInUp" data-wow-duration="0.4s" data-wow-delay="0s">УСЛУГИ</span>
+                                </span>
+                            </div>
+                            <h2>
+                                <span class="from-animate-fit">
+                                    <span class="from-animate fadeInUp" data-wow-duration="0.4s" data-wow-delay="0s">Комплексная помощь</span>
+                                </span>
+                                <span class="from-animate-fit">
+                                    <span class="from-animate fadeInUp" data-wow-duration="0.4s" data-wow-delay="0s">животным</span>
+                                </span>
+                            </h2>
+                            <p class="opacity-7 mb-3">
+                                <span class="from-animate-fit">
+                                    <span class="from-animate fadeInUp" data-wow-duration="0.4s" data-wow-delay="0.1s">
+                                        Мы предоставляем полный цикл помощи животным: от спасения до устройства в новую семью
+                                    </span>
+                                </span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Карточки услуг -->
+            <div id="box335632" data-id="335632" class="section bg-body section-fluid section-type-pages">
+                <div>
+                    <div class="container container-custom-lg h-zero auto d-flex">
+                        <div class="section-p col-data col-text col-sticky my-auto">
+                            <div class="row row-31 list-tile list-tile-type-3">
+                                <div class="col-lg-4">
+                                    <div class="list-box bg-dark list-box-bg list-box-icon-top list-box-icon-lg list-box-icon-form-source from-animate fadeInUp" data-wow-duration="0.4s" data-wow-delay="0.1s">
+                                        <a href="#rescue" class="position-relative d-flex list-box-icon list-box-icon-background bg-opacity bg-opacity-25 m-0" style="background-image: url('images/services-01.jpg');">
+                                            <div class="list-box-info mt-auto mb-0 p-3">
+                                                <h5 class="text-white">Спасение животных</h5>
+                                                <div class="list-box-overlay">
+                                                    <div class="opacity-7 text-white">Оперативный выезд и помощь животным, находящимся в опасных или экстремальных условиях</div>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="col-lg-4">
+                                    <div class="list-box bg-dark list-box-bg list-box-icon-top list-box-icon-lg list-box-icon-form-source from-animate fadeInUp" data-wow-duration="0.4s" data-wow-delay="0.2s">
+                                        <a href="#vet" class="position-relative d-flex list-box-icon list-box-icon-background bg-opacity bg-opacity-25 m-0" style="background-image: url('images/services-02.jpg');">
+                                            <div class="list-box-info mt-auto mb-0 p-3">
+                                                <h5 class="text-white">Ветеринарная помощь</h5>
+                                                <div class="list-box-overlay">
+                                                    <div class="opacity-7 text-white">Осмотр, диагностика, лечение и реабилитация животных в сотрудничестве с клиниками</div>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="col-lg-4">
+                                    <div class="list-box bg-dark list-box-bg list-box-icon-top list-box-icon-lg list-box-icon-form-source from-animate fadeInUp" data-wow-duration="0.4s" data-wow-delay="0.3s">
+                                        <a href="#care" class="position-relative d-flex list-box-icon list-box-icon-background bg-opacity bg-opacity-25 m-0" style="background-image: url('images/services-03.jpg');">
+                                            <div class="list-box-info mt-auto mb-0 p-3">
+                                                <h5 class="text-white">Пристройство в семью</h5>
+                                                <div class="list-box-overlay">
+                                                    <div class="opacity-7 text-white">Подбор ответственных владельцев и сопровождение адаптации животного в новом доме</div>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- НОВЫЙ РАЗДЕЛ 1: Как помочь -->
+            <div id="help" class="section bg-body section-fluid section-type-text">
+                <div>
+                    <div class="container h-auto auto d-flex">
+                        <div class="section-p col-data col-text col-sticky my-auto">
+                            <div class="small opacity-7 h-before-rotate">
+                                <span class="from-animate-fit">
+                                    <span class="from-animate fadeInUp" data-wow-duration="0.4s" data-wow-delay="0s">ПОМОЩЬ</span>
+                                </span>
+                            </div>
+                            <h2>
+                                <span class="from-animate-fit">
+                                    <span class="from-animate fadeInUp" data-wow-duration="0.4s" data-wow-delay="0s">Ваша поддержка</span>
+                                </span>
+                                <span class="from-animate-fit">
+                                    <span class="from-animate fadeInUp" data-wow-duration="0.4s" data-wow-delay="0s">спасает жизни</span>
+                                </span>
+                            </h2>
+                            <p class="opacity-7 mb-3">
+                                <span class="from-animate-fit">
+                                    <span class="from-animate fadeInUp" data-wow-duration="0.4s" data-wow-delay="0.1s">
+                                        Каждый может внести свой вклад в спасение животных. Выберите удобный для вас способ помочь.
+                                    </span>
+                                </span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section bg-body section-fluid section-type-list">
+                <div>
+                    <div class="container container-custom-lg h-zero auto d-flex">
+                        <div class="section-p col-data col-text col-sticky my-auto">
+                            <div class="row row-31 list-tile list-tile-type-3">
+                                <div class="col-lg-4">
+                                    <div class="help-card list-box list-box-icon-top list-box-icon-lg from-animate fadeInUp" data-wow-duration="0.4s" data-wow-delay="0.1s">
+                                        <div class="list-box-icon">
+                                            <!-- Изображение вместо синего кружка -->
+                                            <img src="images/financial-help.jpg" alt="Финансовая помощь животным" class="help-image">
+                                        </div>
+                                        <div class="list-box-info mt-3">
+                                            <h5>Финансовая помощь</h5>
+                                            <div class="opacity-7">
+                                                <p>Пожертвования направляются на лечение, корм, содержание и экстренную помощь животным</p>
+                                            </div>
+                                            <div class="mt-3">
+                                                <a href="#donate" class="btn btn-outline btn-sm">Сделать пожертвование</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-4">
+                                    <div class="help-card list-box list-box-icon-top list-box-icon-lg from-animate fadeInUp" data-wow-duration="0.4s" data-wow-delay="0.2s">
+                                        <div class="list-box-icon">
+                                            <!-- Изображение вместо синего кружка -->
+                                            <img src="images/volunteer-help.jpg" alt="Волонтерская помощь животным" class="help-image">
+                                        </div>
+                                        <div class="list-box-info mt-3">
+                                            <h5>Волонтерская помощь</h5>
+                                            <div class="opacity-7">
+                                                <p>Вы можете помочь уходом за животными, перевозкой, организацией мероприятий или информационной поддержкой</p>
+                                            </div>
+                                            <div class="mt-3">
+                                                <a href="#volunteer" class="btn btn-outline btn-sm">Стать волонтером</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-4">
+                                    <div class="help-card list-box list-box-icon-top list-box-icon-lg from-animate fadeInUp" data-wow-duration="0.4s" data-wow-delay="0.3s">
+                                        <div class="list-box-icon">
+                                            <!-- Изображение вместо синего кружка -->
+                                            <img src="images/adopt-help.jpg" alt="Взять животное домой" class="help-image">
+                                        </div>
+                                        <div class="list-box-info mt-3">
+                                            <h5>Взять животное домой</h5>
+                                            <div class="opacity-7">
+                                                <p>Приютив животное, вы даете ему шанс на безопасную и счастливую жизнь в любящей семье</p>
+                                            </div>
+                                            <div class="mt-3">
+                                                <a href="#adopt" class="btn btn-outline btn-sm">Посмотреть питомцев</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- НОВЫЙ РАЗДЕЛ 2: Кому мы уже помогли -->
+            <div id="stories" class="section bg-body section-fluid section-type-text">
+                <div>
+                    <div class="container h-auto auto d-flex">
+                        <div class="section-p col-data col-text col-sticky my-auto">
+                            <div class="small opacity-7 h-before-rotate">
+                                <span class="from-animate-fit">
+                                    <span class="from-animate fadeInUp" data-wow-duration="0.4s" data-wow-delay="0s">ИСТОРИИ</span>
+                                </span>
+                            </div>
+                            <h2>
+                                <span class="from-animate-fit">
+                                    <span class="from-animate fadeInUp" data-wow-duration="0.4s" data-wow-delay="0s">Реальные истории</span>
+                                </span>
+                                <span class="from-animate-fit">
+                                    <span class="from-animate fadeInUp" data-wow-duration="0.4s" data-wow-delay="0s">спасения</span>
+                                </span>
+                            </h2>
+                            <p class="opacity-7 mb-3">
+                                <span class="from-animate-fit">
+                                    <span class="from-animate fadeInUp" data-wow-duration="0.4s" data-wow-delay="0.1s">
+                                        За время нашей работы мы помогли десяткам животных вернуться к полноценной жизни и найти новый дом. Каждая история — это результат совместных усилий специалистов, волонтеров и людей, которые не остались равнодушными.
+                                    </span>
+                                </span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Истории спасения - карусель -->
+            <div class="section bg-body section-fluid section-type-pages -before">
+                <div>
+                    <div class="container-100 h-zero auto d-flex">
+                        <div class="section-p col-data col-text col-sticky my-auto">
+                            <div class="stories-carousel">
+                                <div class="carousel-track">
+                                    <div class="carousel-item">
+                                        <div class="story-item from-animate fadeInUp" data-wow-duration="0.4s" data-wow-delay="0.1s">
+                                            <div class="story-image">
+                                                <img src="images/portfolio-01.jpg" alt="История спасения 1" style="width: 100%; height: 200px; object-fit: cover;">
+                                                <div class="story-badge">Спасена</div>
+                                            </div>
+                                            <div class="story-content">
+                                                <div class="story-title">Кошка Муся</div>
+                                                <div class="story-description">Найдена в подвале с травмой лапы. После лечения и реабилитации обрела новый дом.</div>
+                                                <div class="story-stats">
+                                                    <div class="stat-item">
+                                                        <span class="stat-value">2</span>
+                                                        <span class="stat-label">месяца лечения</span>
+                                                    </div>
+                                                    <div class="stat-item">
+                                                        <span class="stat-value">1</span>
+                                                        <span class="stat-label">новая семья</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="carousel-item">
+                                        <div class="story-item from-animate fadeInUp" data-wow-duration="0.4s" data-wow-delay="0.2s">
+                                            <div class="story-image">
+                                                <img src="images/portfolio-02.jpg" alt="История спасения 2" style="width: 100%; height: 200px; object-fit: cover;">
+                                                <div class="story-badge">Вылечен</div>
+                                            </div>
+                                            <div class="story-content">
+                                                <div class="story-title">Собака Бобик</div>
+                                                <div class="story-description">Подобран на улице с сильным истощением. После реабилитации стал веселым и здоровым псом.</div>
+                                                <div class="story-stats">
+                                                    <div class="stat-item">
+                                                        <span class="stat-value">3</span>
+                                                        <span class="stat-label">недели ухода</span>
+                                                    </div>
+                                                    <div class="stat-item">
+                                                        <span class="stat-value">1</span>
+                                                        <span class="stat-label">счастливый пес</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="carousel-item">
+                                        <div class="story-item from-animate fadeInUp" data-wow-duration="0.4s" data-wow-delay="0.3s">
+                                            <div class="story-image">
+                                                <img src="images/portfolio-03.jpg" alt="История спасения 3" style="width: 100%; height: 200px; object-fit: cover;">
+                                                <div class="story-badge">Устроен</div>
+                                            </div>
+                                            <div class="story-content">
+                                                <div class="story-title">Котенок Рыжик</div>
+                                                <div class="story-description">Найден в коробке у магазина. Выращен и передан в заботливую семью с детьми.</div>
+                                                <div class="story-stats">
+                                                    <div class="stat-item">
+                                                        <span class="stat-value">4</span>
+                                                        <span class="stat-label">котенка спасено</span>
+                                                    </div>
+                                                    <div class="stat-item">
+                                                        <span class="stat-value">4</span>
+                                                        <span class="stat-label">новых дома</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="carousel-nav mt-4">
+                                    <button class="carousel-dot active"></button>
+                                    <button class="carousel-dot"></button>
+                                    <button class="carousel-dot"></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- НОВЫЙ РАЗДЕЛ 3: Почему нам доверяют -->
+            <div id="trust" class="section bg-body section-fluid section-type-text">
+                <div>
+                    <div class="container h-auto auto d-flex">
+                        <div class="section-p col-data col-text col-sticky my-auto">
+                            <div class="small opacity-7 h-before-rotate">
+                                <span class="from-animate-fit">
+                                    <span class="from-animate fadeInUp" data-wow-duration="0.4s" data-wow-delay="0s">ДОВЕРИЕ</span>
+                                </span>
+                            </div>
+                            <h2>
+                                <span class="from-animate-fit">
+                                    <span class="from-animate fadeInUp" data-wow-duration="0.4s" data-wow-delay="0s">Почему нам</span>
+                                </span>
+                                <span class="from-animate-fit">
+                                    <span class="from-animate fadeInUp" data-wow-duration="0.4s" data-wow-delay="0s">доверяют</span>
+                                </span>
+                            </h2>
+                            <p class="opacity-7 mb-3">
+                                <span class="from-animate-fit">
+                                    <span class="from-animate fadeInUp" data-wow-duration="0.4s" data-wow-delay="0.1s">
+                                        Мы понимаем, что доверие — основа любой благотворительной деятельности, и открыты к диалогу и сотрудничеству.
+                                    </span>
+                                </span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section bg-body section-fluid section-type-list">
+                <div>
+                    <div class="container h-zero auto d-flex">
+                        <div class="section-p col-data col-text col-sticky my-auto">
+                            <div class="trust-features">
+                                <div class="row row-cols-1 row-cols-lg-2 list-icons">
+                                    <div class="col-lg-6">
+                                        <div class="trust-item list-box list-box-icon-left list-box-icon-md from-animate fadeInUp" data-wow-duration="0.4s" data-wow-delay="0.1s">
+                                            <div class="list-box-icon bg-primary text-color-light rounded-circle d-flex align-items-center justify-content-center">
+                                                <i class="bi bi-shield-check fs-4"></i>
+                                            </div>
+                                            <div class="list-box-info">
+                                                <h5>Профессиональная ветеринарная помощь</h5>
+                                                <div class="opacity-7">
+                                                    <p>Сотрудничаем с лучшими ветеринарными клиниками и специалистами</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-6">
+                                        <div class="trust-item list-box list-box-icon-left list-box-icon-md from-animate fadeInUp" data-wow-duration="0.4s" data-wow-delay="0.2s">
+                                            <div class="list-box-icon bg-primary text-color-light rounded-circle d-flex align-items-center justify-content-center">
+                                                <i class="bi bi-graph-up-arrow fs-4"></i>
+                                            </div>
+                                            <div class="list-box-info">
+                                                <h5>Прозрачное использование пожертвований</h5>
+                                                <div class="opacity-7">
+                                                    <p>Ежемесячные отчеты о всех поступлениях и расходах</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-6">
+                                        <div class="trust-item list-box list-box-icon-left list-box-icon-md from-animate fadeInUp" data-wow-duration="0.4s" data-wow-delay="0.3s">
+                                            <div class="list-box-icon bg-primary text-color-light rounded-circle d-flex align-items-center justify-content-center">
+                                                <i class="bi bi-house-check fs-4"></i>
+                                            </div>
+                                            <div class="list-box-info">
+                                                <h5>Ответственное пристройство животных</h5>
+                                                <div class="opacity-7">
+                                                    <p>Тщательная проверка новых владельцев и сопровождение адаптации</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-6">
+                                        <div class="trust-item list-box list-box-icon-left list-box-icon-md from-animate fadeInUp" data-wow-duration="0.4s" data-wow-delay="0.4s">
+                                            <div class="list-box-icon bg-primary text-color-light rounded-circle d-flex align-items-center justify-content-center">
+                                                <i class="bi bi-person-heart fs-4"></i>
+                                            </div>
+                                            <div class="list-box-info">
+                                                <h5>Индивидуальный подход к каждому случаю</h5>
+                                                <div class="opacity-7">
+                                                    <p>Разрабатываем персональные программы реабилитации для каждого животного</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- НОВЫЙ РАЗДЕЛ 4: Контакты и обращение -->
+            <div id="contact" class="section bg-body section-fluid section-type-text">
+                <div>
+                    <div class="container h-auto auto d-flex">
+                        <div class="section-p col-data col-text col-sticky my-auto">
+                            <div class="small opacity-7 h-before-rotate">
+                                <span class="from-animate-fit">
+                                    <span class="from-animate fadeInUp" data-wow-duration="0.4s" data-wow-delay="0s">КОНТАКТЫ</span>
+                                </span>
+                            </div>
+                            <h2>
+                                <span class="from-animate-fit">
+                                    <span class="from-animate fadeInUp" data-wow-duration="0.4s" data-wow-delay="0s">Нужна помощь</span>
+                                </span>
+                                <span class="from-animate-fit">
+                                    <span class="from-animate fadeInUp" data-wow-duration="0.4s" data-wow-delay="0s">животному?</span>
+                                </span>
+                            </h2>
+                            <p class="opacity-7 mb-3">
+                                <span class="from-animate-fit">
+                                    <span class="from-animate fadeInUp" data-wow-duration="0.4s" data-wow-delay="0.1s">
+                                        Если вы нашли животное, которому требуется помощь, или хотите задать вопрос — свяжитесь с нами. Мы рассматриваем каждое обращение и стараемся реагировать максимально оперативно.
+                                    </span>
+                                </span>
+                            </p>
+                            <div class="mt-4">
+                                <a href="tel:+70000000000" class="btn btn-primary me-2">Позвонить нам</a>
+                                <a href="mailto:help@animals.ru" class="btn btn-outline">Написать на почту</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Контактная информация -->
+            <div class="section bg-body section-fluid section-type-list">
+                <div>
+                    <div class="container h-auto auto d-flex">
+                        <div class="section-p col-data col-text col-sticky my-auto">
+                            <div class="contact-info">
+                                <div class="row">
+                                    <div class="col-lg-6">
+                                        <div class="contact-item">
+                                            <div class="contact-icon">
+                                                <i class="bi bi-geo-alt"></i>
+                                            </div>
+                                            <div class="contact-details">
+                                                <h5>Адрес</h5>
+                                                <p>Москва, улица Мира, 119</p>
+                                            </div>
+                                        </div>
+                                        <div class="contact-item">
+                                            <div class="contact-icon">
+                                                <i class="bi bi-telephone"></i>
+                                            </div>
+                                            <div class="contact-details">
+                                                <h5>Телефон</h5>
+                                                <p>+7 (000)-000-00-00</p>
+                                            </div>
+                                        </div>
+                                        <div class="contact-item">
+                                            <div class="contact-icon">
+                                                <i class="bi bi-envelope"></i>
+                                            </div>
+                                            <div class="contact-details">
+                                                <h5>Email</h5>
+                                                <p>help@animals.ru</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-6">
+                                        <div class="contact-item">
+                                            <div class="contact-icon">
+                                                <i class="bi bi-clock"></i>
+                                            </div>
+                                            <div class="contact-details">
+                                                <h5>Режим работы</h5>
+                                                <p>Пн-Пт: 9:00-18:00<br>Сб-Вс: 10:00-16:00</p>
+                                            </div>
+                                        </div>
+                                        <div class="contact-item">
+                                            <div class="contact-icon">
+                                                <i class="bi bi-chat-dots"></i>
+                                            </div>
+                                            <div class="contact-details">
+                                                <h5>Экстренная помощь</h5>
+                                                <p>Круглосуточно: +7 (000)-000-00-01</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Партнеры (текстовые логотипы) -->
+            <div id="partners" class="section bg-body section-fluid section-type-list">
+                <div>
+                    <div class="container h-auto auto d-flex">
+                        <div class="section-p col-data col-text col-sticky my-auto">
+                            <div class="text-center mb-4">
+                                <h4>Наши партнеры</h4>
+                                <p class="opacity-7">Организации, которые помогают нам в спасении животных</p>
+                            </div>
+                            <div class="row row-cols-1 row-cols-lg-4 list-icons">
+                                <div class="col-lg-3">
+                                    <div class="list-box list-box-icon-left list-box-icon-md mb-4">
+                                        <div class="list-box-icon icon-img my-auto d-flex align-items-center justify-content-center" style="height:auto !important; min-height: 100px;">
+                                            <div class="text-center">
+                                                <div class="logo-text">ВетКлиника<br>"Здоровье"</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-3">
+                                    <div class="list-box list-box-icon-left list-box-icon-md mb-4">
+                                        <div class="list-box-icon icon-img my-auto d-flex align-items-center justify-content-center" style="height:auto !important; min-height: 100px;">
+                                            <div class="text-center">
+                                                <div class="logo-text">Зоомагазин<br>"Лапа"</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-3">
+                                    <div class="list-box list-box-icon-left list-box-icon-md mb-4">
+                                        <div class="list-box-icon icon-img my-auto d-flex align-items-center justify-content-center" style="height:auto !important; min-height: 100px;">
+                                            <div class="text-center">
+                                                <div class="logo-text">Корм<br>"PremiumPet"</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-3">
+                                    <div class="list-box list-box-icon-left list-box-icon-md mb-4">
+                                        <div class="list-box-icon icon-img my-auto d-flex align-items-center justify-content-center" style="height:auto !important; min-height: 100px;">
+                                            <div class="text-center">
+                                                <div class="logo-text">Фонд<br>"Помощь животным"</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SEO блок -->
+            <div class="section bg-light section-fluid section-type-text">
+                <div>
+                    <div class="container h-auto auto d-flex">
+                        <div class="section-p col-data col-text col-sticky my-auto">
+                            <div class="text-center opacity-7 small">
+                                <p>Мы оказываем помощь бездомным животным, занимаемся спасением, лечением и пристройством кошек и собак. Наша организация — надежный партнер в сфере помощи животным и защиты их прав.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="js-footer">
+            <footer id="footer" class="bg-body">
+                <div>
+                    <div class="container section-p">
+                        <div class="d-block d-sm-flex justify-content-between">
+                            <div class="">
+                                <div class="d-not-empty mb-4">
+                                    <h5>ЗАЩИТА ЖИВОТНЫХ</h5>
+                                </div>
+                                <div class="d-not-empty opacity-5">
+                                    Адрес: Москва, улица Мира, 119<br>
+                                    Телефон: +7 (000)-000-00-00<br>
+                                    Email: help@animals.ru
+                                </div>
+                                <div class="d-not-empty opacity-5 mt-4 section-buttons">
+                                    <a target="_blank" href="https://vk.com/feed" class="btn btn-outline btn-sm me-2"><i class="fab fa-vk"></i></a>
+                                    <a target="_blank" href="https://t.me" class="btn btn-outline btn-sm me-2"><i class="bi bi-telegram"></i></a>
+                                    <a target="_blank" href="https://wa.me" class="btn btn-outline btn-sm me-2"><i class="bi bi-whatsapp"></i></a>
+                                </div>
+                            </div>
+                            <div class="my-4 my-sm-0 text-sm-end opacity-5">
+                                <p>Мы оказываем помощь бездомным животным, занимаемся спасением, лечением и пристройством кошек и собак. Наша организация — надежный партнер в сфере помощи животным и защиты их прав.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="border-top">
+                    <div class="container">
+                        <div class="py-3 text-center opacity-5">
+                            <small>© 2024 Защита животных. Все права защищены.</small>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" data-backdrop="false" id="modal-notify" tabindex="-1">
+    <div class="modal-dialog modal-sm modal-dialog-centered">
+        <div class="modal-content border-0">
+            <!-- Уведомление -->
+        </div>
+    </div>
+</div>
+
+<script src="https://from.biz/from/cdn/default/js/from-js-footer.min.js?d=15-12-2025-rnd1765797820"></script>
+<script src="js/main.js"></script>
+
+<script>
+    // Простой скрипт для карусели историй
+    document.addEventListener('DOMContentLoaded', function() {
+        const carouselTrack = document.querySelector('.carousel-track');
+        const carouselDots = document.querySelectorAll('.carousel-dot');
+        let currentSlide = 0;
+        
+        if (carouselTrack && carouselDots.length > 0) {
+            // Функция для переключения слайдов
+            function goToSlide(slideIndex) {
+                if (slideIndex >= 0 && slideIndex < carouselDots.length) {
+                    currentSlide = slideIndex;
+                    const translateX = -currentSlide * 320; // 300px + 20px gap
+                    carouselTrack.style.transform = `translateX(${translateX}px)`;
+                    
+                    // Обновляем активную точку
+                    carouselDots.forEach((dot, index) => {
+                        if (index === currentSlide) {
+                            dot.classList.add('active');
+                        } else {
+                            dot.classList.remove('active');
+                        }
+                    });
+                }
+            }
+            
+            // Добавляем обработчики событий для точек
+            carouselDots.forEach((dot, index) => {
+                dot.addEventListener('click', () => {
+                    goToSlide(index);
+                });
+            });
+            
+            // Автопереключение слайдов
+            setInterval(() => {
+                const nextSlide = (currentSlide + 1) % carouselDots.length;
+                goToSlide(nextSlide);
+            }, 5000);
+        }
+    });
+</script>
+
+</body>
+</html>

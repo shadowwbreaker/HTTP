@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rolex - Официальный дилер | Швейцарские часы премиум-класса</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/landing.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Шапка -->
+    <header id="header">
+        <div class="container header-container">
+            <div class="header-left">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-crown logo-icon"></i>
+                    ROLEX<span>.</span>
+                </a>
+            </div>
+            
+            <div class="header-center">
+                <div class="input-container">
+                    <input type="text" id="search-input" required="">
+                    <div class="underline"></div>
+                    <label class="label">Поиск моделей</label>
+                </div>
+            </div>
+            
+            <div class="header-right">
+                <nav class="header-nav" id="mainNav">
+                    <ul>
+                        <li><a href="#home" class="nav-link">Главная</a></li>
+                        <li><a href="#about" class="nav-link">О бренде</a></li>
+                        <li><a href="#collections" class="nav-link">Коллекции</a></li>
+                        <li><a href="#features" class="nav-link">Преимущества</a></li>
+                        <li><a href="catalog.html" class="nav-link">Каталог</a></li>
+                        <li><a href="#contact" class="nav-link">Контакты</a></li>
+                    </ul>
+                </nav>
+                
+                <div class="header-social">
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Главная страница -->
+    <div id="main-content">
+        <!-- Герой секция -->
+        <section class="hero section-reveal" id="home">
+            <div class="hero-background"></div>
+            <div class="hero-overlay"></div>
+            
+            <!-- Фоновое изображение для герой-секции -->
+            <div class="custom-hero-image" style="background: url('images/hero-bg.jpg') center center / cover no-repeat;"></div>
+            
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <span>Официальный дилер</span>
+                    </div>
+                    <h1>Легендарные часы <span>Rolex</span></h1>
+                    <p class="typewriter">Символ престижа, точности и безупречного стиля. Каждая модель — это воплощение швейцарского мастерства и инноваций.</p>
+                    <div class="hero-buttons">
+                        <a href="#collections" class="Btn">
+                            Смотреть коллекцию
+                            <svg class="svgIcon" viewBox="0 0 512 512" height="1em" xmlns="http://www.w3.org/2000/svg"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zm50.7-186.9L162.4 380.6c-19.4 7.5-38.5-11.6-31-31l55.5-144.3c3.3-8.5 9.9-15.1 18.4-18.4l144.3-55.5c19.4-7.5 38.5 11.6 31 31L325.1 306.7c-3.2 8.5-9.9 15.1-18.4 18.4zM288 256a32 32 0 1 0 -64 0 32 32 0 1 0 64 0z"></path></svg>
+                        </a>
+                        <a href="#about" class="cta">
+                            <span class="hover-underline-animation"> О бренде </span>
+                            <svg viewBox="0 0 46 16" height="10" width="30" xmlns="http://www.w3.org/2000/svg" id="arrow-horizontal">
+                                <path transform="translate(30)" d="M8,0,6.545,1.455l5.506,5.506H-30V9.039H12.052L6.545,14.545,8,16l8-8Z" data-name="Path 10" id="Path_10"></path>
+                            </svg>
+                        </a>
+                    </div>
+                    <div class="live-clock-container">
+                        <div class="card" style="display: inline-block; padding: 15px 25px;">
+                            <div style="font-size: 0.9rem; margin-bottom: 5px;">
+                                Точное время
+                            </div>
+                            <div id="liveClock" style="font-size: 1.2rem; font-variant-numeric: tabular-nums;">
+                                00:00:00
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция с изображением -->
+        <section class="luxury-pattern section-with-gradient section-reveal">
+            <div class="container">
+                <div class="custom-image-section card" style="background: url('images/heritage-bg.jpg') center center / cover no-repeat;">
+                    <div class="custom-image-content">
+                        <h3>Наследие и Инновации</h3>
+                        <p>С 1905 года Rolex определяет стандарты часового искусства, сочетая вековые традиции с передовыми технологиями.</p>
+                        <a href="#about" class="Btn">
+                            Изучить историю
+                            <svg class="svgIcon" viewBox="0 0 512 512" height="1em" xmlns="http://www.w3.org/2000/svg"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zm50.7-186.9L162.4 380.6c-19.4 7.5-38.5-11.6-31-31l55.5-144.3c3.3-8.5 9.9-15.1 18.4-18.4l144.3-55.5c19.4-7.5 38.5 11.6 31 31L325.1 306.7c-3.2 8.5-9.9 15.1-18.4 18.4zM288 256a32 32 0 1 0 -64 0 32 32 0 1 0 64 0z"></path></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Статистика -->
+        <section class="stats section-reveal">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-item card">
+                        <div class="stat-number">1905</div>
+                        <div class="stat-label">Год основания</div>
+                    </div>
+                    <div class="stat-item card">
+                        <div class="stat-number">80</div>
+                        <div class="stat-label">Стран присутствия</div>
+                    </div>
+                    <div class="stat-item card">
+                        <div class="stat-number">5</div>
+                        <div class="stat-label">Лет гарантии</div>
+                    </div>
+                    <div class="stat-item card">
+                        <div class="stat-number">100</div>
+                        <div class="stat-label">Оригинальность</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- О бренде -->
+        <section class="about section-with-gradient section-reveal" id="about">
+            <!-- Фоновое изображение для секции "О бренде" -->
+            <div class="about-background" style="background: url('images/about-bg.jpg') center center / cover no-repeat;"></div>
+            <div class="container">
+                <h2 class="section-title">О бренде Rolex</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <h3>Более века совершенства</h3>
+                        <p>Основанная в 1905 году Гансом Вильсдорфом, компания Rolex стала синонимом роскоши, инноваций и непревзойденного качества. Каждые часы Rolex производятся с использованием самых передовых технологий и проходят строгий контроль качества.</p>
+                        
+                        <p>Наше стремление к совершенству проявляется в каждой детали — от точного механизма до безупречного дизайна. Rolex не просто показывает время, а олицетворяет собой историю, традиции и стремление к величайшим достижениям.</p>
+                        
+                        <h4>История инноваций</h4>
+                        <p>Rolex имеет богатую историю инноваций, включая создание первых в мире водонепроницаемых часов - Oyster (1926), первых часов с автоматической сменой даты (1945) и первых часов, показывающих два часовых пояса одновременно (1955).</p>
+                        
+                        <h4>Собственное производство</h4>
+                        <p>Каждый компонент часов Rolex производится на собственных заводах компании в Швейцарии. Это позволяет контролировать каждый этап производства и гарантировать высочайшее качество.</p>
+                        
+                        <h4>Сертификация хронометров</h4>
+                        <p>Все механизмы Rolex сертифицированы Швейцарским институтом хронометрии (COSC) как хронометры, что гарантирует их исключительную точность.</p>
+                        
+                        <div class="about-features">
+                            <div class="mini-feature card">
+                                <div class="feature-icon">🕰️</div>
+                                <h4>Традиции</h4>
+                                <p>Более 100 лет часового искусства</p>
+                            </div>
+                            <div class="mini-feature card">
+                                <div class="feature-icon">⚙️</div>
+                                <h4>Инновации</h4>
+                                <p>Патентованные технологии</p>
+                            </div>
+                            <div class="mini-feature card">
+                                <div class="feature-icon">🎯</div>
+                                <h4>Точность</h4>
+                                <p>Сертифицированные хронометры</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-visual card">
+                        <img src="images/models/day-date-1.jpg" alt="Rolex мастерская" class="about-image">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Коллекции -->
+        <section class="collections section-with-gradient section-reveal" id="collections">
+            <div class="container">
+                <h2 class="section-title">Эксклюзивные коллекции</h2>
+                <div class="collection-grid">
+                    <div class="collection-item card">
+                        <div class="collection-badge">Хит продаж</div>
+                        <div class="collection-image">
+                            <img src="images/models/gmt-master-1.jpg" alt="Rolex GMT-Master II" class="watch-image">
+                        </div>
+                        <div class="collection-info">
+                            <h3>GMT-Master II 126710 Batman</h3>
+                            <p>Легендарные часы с функцией двух часовых поясов и узнаваемым сине-черным безелем.</p>
+                            <div class="collection-meta">
+                                <p class="price">от 650 000 руб.</p>
+                                <div class="collection-tags">
+                                    <span class="tag">GMT</span>
+                                    <span class="tag">Сталь</span>
+                                    <span class="tag">40mm</span>
+                                </div>
+                            </div>
+                            <a href="catalog.html" class="Btn view-details">
+                                В каталог
+                                <svg class="svgIcon" viewBox="0 0 512 512" height="1em" xmlns="http://www.w3.org/2000/svg"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zm50.7-186.9L162.4 380.6c-19.4 7.5-38.5-11.6-31-31l55.5-144.3c3.3-8.5 9.9-15.1 18.4-18.4l144.3-55.5c19.4-7.5 38.5 11.6 31 31L325.1 306.7c-3.2 8.5-9.9 15.1-18.4 18.4zM288 256a32 32 0 1 0 -64 0 32 32 0 1 0 64 0z"></path></svg>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="collection-item card">
+                        <div class="collection-badge">Новинка</div>
+                        <div class="collection-image">
+                            <img src="images/models/datejust-1.jpg" alt="Rolex Datejust" class="watch-image">
+                        </div>
+                        <div class="collection-info">
+                            <h3>Datejust 36 mm 126281RBR</h3>
+                            <p>Классические часы с бриллиантами на циферблате и вечным календарем.</p>
+                            <div class="collection-meta">
+                                <p class="price">от 720 000 руб.</p>
+                                <div class="collection-tags">
+                                    <span class="tag">Золото</span>
+                                    <span class="tag">Бриллианты</span>
+                                    <span class="tag">36mm</span>
+                                </div>
+                            </div>
+                            <a href="catalog.html" class="Btn view-details">
+                                В каталог
+                                <svg class="svgIcon" viewBox="0 0 512 512" height="1em" xmlns="http://www.w3.org/2000/svg"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zm50.7-186.9L162.4 380.6c-19.4 7.5-38.5-11.6-31-31l55.5-144.3c3.3-8.5 9.9-15.1 18.4-18.4l144.3-55.5c19.4-7.5 38.5 11.6 31 31L325.1 306.7c-3.2 8.5-9.9 15.1-18.4 18.4zM288 256a32 32 0 1 0 -64 0 32 32 0 1 0 64 0z"></path></svg>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="collection-item card">
+                        <div class="collection-image">
+                            <img src="images/models/day-date-1.jpg" alt="Rolex Day-Date" class="watch-image">
+                        </div>
+                        <div class="collection-info">
+                            <h3>Day-Date 40 mm 228235</h3>
+                            <p>Престижная модель из розового золота с индикацией дня недели и даты.</p>
+                            <div class="collection-meta">
+                                <p class="price">от 980 000 руб.</p>
+                                <div class="collection-tags">
+                                    <span class="tag">Розовое золото</span>
+                                    <span class="tag">President</span>
+                                    <span class="tag">40mm</span>
+                                </div>
+                            </div>
+                            <a href="catalog.html" class="Btn view-details">
+                                В каталог
+                                <svg class="svgIcon" viewBox="0 0 512 512" height="1em" xmlns="http://www.w3.org/2000/svg"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zm50.7-186.9L162.4 380.6c-19.4 7.5-38.5-11.6-31-31l55.5-144.3c3.3-8.5 9.9-15.1 18.4-18.4l144.3-55.5c19.4-7.5 38.5 11.6 31 31L325.1 306.7c-3.2 8.5-9.9 15.1-18.4 18.4zM288 256a32 32 0 1 0 -64 0 32 32 0 1 0 64 0z"></path></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Преимущества -->
+        <section class="features section-with-gradient section-reveal" id="features">
+            <div class="container">
+                <h2 class="section-title">Почему выбирают Rolex</h2>
+                <div class="features-grid">
+                    <div class="feature-item card">
+                        <div class="feature-icon">
+                            <i class="fas fa-crosshairs"></i>
+                        </div>
+                        <h3>Точность</h3>
+                        <p>Все часы Rolex сертифицированы как хронометры, что гарантирует их исключительную точность.</p>
+                    </div>
+                    <div class="feature-item card">
+                        <div class="feature-icon">
+                            <i class="fas fa-gem"></i>
+                        </div>
+                        <h3>Качество</h3>
+                        <p>Использование только самых качественных материалов и передовых технологий производства.</p>
+                    </div>
+                    <div class="feature-item card">
+                        <div class="feature-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>Надежность</h3>
+                        <p>Каждая модель проходит строгие испытания на водонепроницаемость и ударопрочность.</p>
+                    </div>
+                    <div class="feature-item card">
+                        <div class="feature-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <h3>Гарантия</h3>
+                        <p>Международная гарантия 5 лет и пожизненное сервисное обслуживание.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Контакты -->
+        <section class="contact section-with-gradient section-reveal" id="contact">
+            <!-- Фоновое изображение для секции "Контакты" -->
+            <div class="contact-background" style="background: url('images/contact-bg.jpg') center center / cover no-repeat;"></div>
+            <div class="container">
+                <h2 class="section-title">Свяжитесь с нами</h2>
+                <div class="contact-container">
+                    <div class="contact-info">
+                        <div class="contact-card card">
+                            <h3>Официальный дилер Rolex</h3>
+                            <p>Мы предлагаем только оригинальные часы Rolex с полной гарантией и сертификатами подлинности.</p>
+                            <div class="contact-details">
+                                <div class="contact-item">
+                                    <span class="contact-icon">📍</span>
+                                    <span>Москва, ул. Тверская, 15</span>
+                                </div>
+                                <div class="contact-item">
+                                    <span class="contact-icon">📞</span>
+                                    <span>+7 (495) 123-45-67</span>
+                                </div>
+                                <div class="contact-item">
+                                    <span class="contact-icon">✉️</span>
+                                    <span>info@rolex-dealer.ru</span>
+                                </div>
+                                <div class="contact-item">
+                                    <span class="contact-icon">🕒</span>
+                                    <span>Пн-Пт: 10:00-20:00, Сб-Вс: 11:00-19:00</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-form">
+                        <form class="form card" id="contactForm">
+                            <div id="heading">СВЯЖИТЕСЬ С НАМИ</div>
+                            <div class="field">
+                                <svg class="input-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                                    <path d="M13.106 7.222c0-2.967-2.249-5.032-5.482-5.032-3.35 0-5.646 2.318-5.646 5.702 0 3.493 2.235 5.708 5.762 5.708.862 0 1.689-.123 2.304-.335v-.862c-.43.199-1.354.328-2.29.328-2.926 0-4.813-1.88-4.813-4.798 0-2.844 1.921-4.881 4.594-4.881 2.735 0 4.608 1.688 4.608 4.156 0 1.682-.554 2.769-1.416 2.769-.492 0-.772-.28-.772-.76V5.206H8.923v.834h-.11c-.266-.595-.881-.964-1.6-.964-1.4 0-2.378 1.162-2.378 2.823 0 1.737.957 2.906 2.379 2.906.8 0 1.415-.39 1.709-1.087h.11c.081.67.703 1.148 1.503 1.148 1.572 0 2.57-1.415 2.57-3.643zm-7.177.704c0-1.197.54-1.907 1.456-1.907.888 0 1.524.738 1.524 1.907S8.308 9.84 7.392 9.84c-.895 0-1.442-.725-1.442-1.914z"></path>
+                                </svg>
+                                <input autocomplete="off" id="name" placeholder="Ваше имя" class="input-field" name="name" type="text" required>
+                            </div>
+                            <div class="field">
+                                <svg class="input-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                                    <path d="M8 1a2 2 0 0 1 2 2v4H6V3a2 2 0 0 1 2-2zm3 6V3a3 3 0 0 0-6 0v4a2 2 0 0 0-2 2v5a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2z"></path>
+                                </svg>
+                                <input autocomplete="off" id="email" placeholder="Email" class="input-field" name="email" type="email" required>
+                            </div>
+                            <div class="field">
+                                <svg class="input-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                                    <path d="M8 1a2 2 0 0 1 2 2v4H6V3a2 2 0 0 1 2-2zm3 6V3a3 3 0 0 0-6 0v4a2 2 0 0 0-2 2v5a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2z"></path>
+                                </svg>
+                                <input autocomplete="off" id="phone" placeholder="Телефон" class="input-field" name="phone" type="tel" required>
+                            </div>
+                            <div class="field">
+                                <svg class="input-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                                    <path d="M8 1a2 2 0 0 1 2 2v4H6V3a2 2 0 0 1 2-2zm3 6V3a3 3 0 0 0-6 0v4a2 2 0 0 0-2 2v5a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2z"></path>
+                                </svg>
+                                <textarea autocomplete="off" id="message" placeholder="Сообщение" class="input-field" name="message" rows="3"></textarea>
+                            </div>
+                            <div class="btn">
+                                <button type="submit" class="button1">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Отправить&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Подвал -->
+        <footer>
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-column">
+                        <h3>Rolex</h3>
+                        <p>Официальный дилер швейцарских часов премиум-класса с полной гарантией и сертификатами подлинности.</p>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Коллекции</h3>
+                        <ul>
+                            <li><a href="catalog.html">GMT-Master II</a></li>
+                            <li><a href="catalog.html">Datejust</a></li>
+                            <li><a href="catalog.html">Day-Date</a></li>
+                            <li><a href="catalog.html">Submariner</a></li>
+                            <li><a href="catalog.html">Daytona</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Информация</h3>
+                        <ul>
+                            <li><a href="#about">О компании</a></li>
+                            <li><a href="#">Доставка и оплата</a></li>
+                            <li><a href="#">Гарантия</a></li>
+                            <li><a href="#">Сервисное обслуживание</a></li>
+                            <li><a href="#contact">Контакты</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Контакты</h3>
+                        <ul>
+                            <li>Москва, ул. Тверская, 15</li>
+                            <li>+7 (495) 123-45-67</li>
+                            <li>info@rolex-dealer.ru</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="copyright">
+                    <p>&copy; 2023 Rolex. Все права защищены.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/landing.js"></script>
+</body>
+</html>

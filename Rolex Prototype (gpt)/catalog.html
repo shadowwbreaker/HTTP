@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог часов Rolex | Rolex Store</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container header-container">
+        <div class="logo">ROLEX STORE</div>
+        <nav class="nav">
+            <a href="index.html">Главная</a>
+            <a href="index.html#about">О магазине</a>
+            <a href="index.html#history">История</a>
+            <a href="index.html#reviews">Отзывы</a>
+            <a href="index.html#contact">Контакты</a>
+        </nav>
+        <button class="mobile-menu-btn" id="mobileMenuBtn">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </div>
+</header>
+
+<!-- ============================================= -->
+<!-- КАТАЛОГ -->
+<!-- ============================================= -->
+<section class="catalog-full container" style="background: linear-gradient(rgba(255,255,255,0.95), rgba(255,255,255,0.95)), url('images/catalog-bg.jpg') center/cover no-repeat; border-radius: 20px; padding: 80px 20px;">
+    <div class="catalog-header">
+        <h1>Каталог часов Rolex</h1>
+        <p>Выберите свою идеальную модель из нашего эксклюзивного ассортимента</p>
+    </div>
+
+    <!-- Фильтры для каталога -->
+    <div class="filters catalog-filters">
+        <div class="filters-grid">
+            <input type="text" id="searchCatalog" placeholder="Поиск по модели...">
+            <select id="catalogModel">
+                <option value="all">Все модели</option>
+            </select>
+            <select id="catalogCondition">
+                <option value="all">Любое состояние</option>
+                <option value="new">Новые</option>
+                <option value="preowned">Б/у</option>
+            </select>
+            <button class="Btn" id="clearCatalog" style="width: auto; padding: 0 15px;">
+                Сбросить
+                <svg class="svgIcon" viewBox="0 0 512 512" height="1em" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zm50.7-186.9L162.4 380.6c-19.4 7.5-38.5-11.6-31-31l55.5-144.3c3.3-8.5 9.9-15.1 18.4-18.4l144.3-55.5c19.4-7.5 38.5 11.6 31 31L325.1 306.7c-3.2 8.5-9.9 15.1-18.4 18.4zM288 256a32 32 0 1 0 -64 0 32 32 0 1 0 64 0z"></path>
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <div class="catalog-grid-full" id="catalogFull">
+        <!-- Товары будут рендериться через JavaScript -->
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>ROLEX STORE</h3>
+                <p>Официальный дилер швейцарских часов премиум-класса с полной гарантией и сертификатами подлинности.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Контакты</h3>
+                <p><i class="fas fa-phone"></i> +7 (495) 123-45-67</p>
+                <p><i class="fas fa-envelope"></i> info@rolex-store.ru</p>
+                <p><i class="fas fa-map-marker-alt"></i> Москва, ул. Тверская, 15</p>
+                <p><i class="fas fa-clock"></i> Пн-Пт: 10:00-20:00</p>
+            </div>
+            <div class="footer-section">
+                <h3>Социальные сети</h3>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-telegram"></i> Telegram</a>
+                    <a href="#"><i class="fab fa-instagram"></i> Instagram</a>
+                    <a href="#"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2024 Rolex Store • Все права защищены</p>
+            <p>Telegram для связи: @rolexstore</p>
+        </div>
+    </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

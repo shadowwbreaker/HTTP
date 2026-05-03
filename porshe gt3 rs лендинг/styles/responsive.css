@@ -1,0 +1,840 @@
+/* Large Desktops */
+@media (min-width: 1400px) {
+    .container {
+        max-width: 1320px;
+    }
+    
+    .hero-title {
+        font-size: 5.5rem;
+    }
+    
+    .section-title {
+        font-size: 4rem;
+    }
+}
+
+/* Tablets and Small Desktops */
+@media (max-width: 1199px) {
+    .section-title {
+        font-size: 2.8rem;
+    }
+    
+    .hero-title {
+        font-size: 4rem;
+    }
+    
+    .hero-stats {
+        gap: 20px;
+    }
+    
+    .performance-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+    }
+    
+    .stats-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .tech-features-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .color-preview-container {
+        grid-template-columns: 1.5fr 1fr;
+        gap: 30px;
+    }
+    
+    .preview-image {
+        height: 350px;
+    }
+    
+    /* Navigation adjustments */
+    .nav-link {
+        font-size: 0.75rem;
+        padding: 8px 10px;
+    }
+    
+    .nav-menu {
+        gap: 6px;
+    }
+}
+
+/* Tablets */
+@media (max-width: 991px) {
+    :root {
+        --section-padding: 80px 0;
+    }
+    
+    .section-title {
+        font-size: 2.4rem;
+    }
+    
+    .hero-title {
+        font-size: 3.2rem;
+    }
+    
+    .hero-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .specs-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .specs-details {
+        grid-template-columns: 1fr;
+    }
+    
+    .tech-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .experience-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .test-drive-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+    
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .tech-features-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    /* Mobile menu */
+    .mobile-menu-btn {
+        display: flex;
+    }
+    
+    .nav-menu {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 280px;
+        height: 100vh;
+        background: var(--bg-darker);
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: flex-start;
+        padding: 100px 30px 30px;
+        transition: var(--transition);
+        z-index: 999;
+        backdrop-filter: blur(20px);
+        border-left: 1px solid var(--border);
+        gap: 0;
+    }
+    
+    .nav-menu.active {
+        right: 0;
+    }
+    
+    .nav-item {
+        margin: 0 0 15px;
+        width: 100%;
+    }
+    
+    .nav-link {
+        font-size: 1rem;
+        padding: 12px 0;
+        width: 100%;
+        display: block;
+        border-radius: 0;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    
+    .nav-link::after {
+        display: none;
+    }
+    
+    .nav-link:hover {
+        background: transparent;
+        padding-left: 10px;
+    }
+    
+    /* Color Configurator adjustments for tablets */
+    .color-options {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .color-preview-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    
+    .preview-image {
+        height: 300px;
+    }
+    
+    /* Timeline adjustments for tablets */
+    .timeline::before {
+        left: 30px;
+    }
+    
+    .timeline-item {
+        width: 100%;
+        padding-left: 70px;
+        padding-right: 20px;
+        text-align: left !important;
+        left: 0 !important;
+    }
+    
+    .timeline-item:nth-child(odd) .timeline-content::after,
+    .timeline-item:nth-child(even) .timeline-content::after {
+        left: -10px;
+        right: auto;
+    }
+    
+    /* Design section adjustments */
+    .glass-card-content.horizontal-content {
+        flex-direction: column;
+        gap: 25px;
+        padding: 25px 20px;
+    }
+    
+    .glass-card.horizontal.reverse .glass-card-content.horizontal-content {
+        flex-direction: column;
+    }
+    
+    .design-image {
+        min-height: 250px;
+    }
+}
+
+/* Mobile Landscape */
+@media (max-width: 767px) {
+    :root {
+        --section-padding: 60px 0;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+    
+    .hero-title {
+        font-size: 2.8rem;
+    }
+    
+    .title-part-1 {
+        font-size: 2.5rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1.2rem;
+    }
+    
+    .hero-stats {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    
+    .hero-btns {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+    
+    .specs-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .performance-stats {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .speedometer {
+        width: 250px;
+        height: 250px;
+    }
+    
+    .speed-value {
+        font-size: 3rem;
+    }
+    
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    /* Header adjustments */
+    .header-container {
+        padding: 12px 15px;
+    }
+    
+    .logo {
+        font-size: 1.1rem;
+    }
+    
+    .logo svg {
+        width: 120px;
+        height: 40px;
+    }
+    
+    .nav-menu {
+        width: 250px;
+        padding: 90px 25px 25px;
+    }
+    
+    /* Color Configurator adjustments for mobile */
+    .color-options {
+        grid-template-columns: 1fr;
+    }
+    
+    .color-option {
+        max-width: 100%;
+    }
+    
+    .color-categories {
+        gap: 30px;
+    }
+    
+    .color-category h3 {
+        font-size: 1.3rem;
+    }
+    
+    .preview-image {
+        height: 250px;
+    }
+    
+    /* Gallery adjustments */
+    .gallery-tabs {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .gallery-tab {
+        width: 200px;
+        text-align: center;
+    }
+    
+    /* Test drive form adjustments */
+    .form-container {
+        padding: 25px 20px;
+    }
+    
+    .contact-info {
+        gap: 15px;
+    }
+    
+    .contact-item {
+        padding: 12px;
+    }
+    
+    /* Footer adjustments */
+    .footer-content {
+        gap: 30px;
+    }
+    
+    .social-links {
+        justify-content: center;
+    }
+    
+    .copyright {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+    
+    .copyright .footer-links {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    
+    /* Performance visual adjustments */
+    .performance-features {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .perf-feature {
+        width: 100%;
+        justify-content: flex-start;
+    }
+}
+
+/* Mobile Portrait */
+@media (max-width: 575px) {
+    .container {
+        padding: 0 15px;
+    }
+    
+    .section-title {
+        font-size: 1.8rem;
+    }
+    
+    .hero-title {
+        font-size: 2.2rem;
+    }
+    
+    .title-part-1 {
+        font-size: 1.8rem;
+    }
+    
+    .title-gt3rs {
+        height: 80px;
+    }
+    
+    .title-svg {
+        height: 80px;
+    }
+    
+    .title-text {
+        font-size: 32px;
+    }
+    
+    .hero-subtitle {
+        font-size: 1rem;
+    }
+    
+    .stat-value {
+        font-size: 2rem;
+    }
+    
+    .specs-grid,
+    .tech-grid,
+    .experience-grid {
+        gap: 15px;
+    }
+    
+    .glass-card {
+        height: 400px;
+    }
+    
+    .glass-card-content {
+        padding: 20px 15px;
+    }
+    
+    .card-value {
+        font-size: 2.5rem;
+    }
+    
+    .form-container {
+        padding: 20px 15px;
+    }
+    
+    .btn-main,
+    .btn-secondary,
+    .btn-tertiary {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    /* Navigation adjustments */
+    .nav-menu {
+        width: 100%;
+        padding: 80px 20px 20px;
+    }
+    
+    .nav-link {
+        font-size: 1.1rem;
+        padding: 15px 0;
+    }
+    
+    /* Timeline adjustments for small mobile */
+    .timeline-item {
+        padding-left: 50px;
+        padding-right: 10px;
+    }
+    
+    .timeline-content {
+        padding: 20px 15px;
+        min-height: auto;
+    }
+    
+    .timeline-year {
+        font-size: 1.5rem;
+    }
+    
+    .timeline-title {
+        font-size: 1.3rem;
+    }
+    
+    /* Color configurator small mobile adjustments */
+    .color-preview {
+        border-radius: var(--border-radius);
+    }
+    
+    .preview-controls {
+        padding: 15px;
+    }
+    
+    .preview-controls button {
+        padding: 10px 15px;
+        font-size: 0.9rem;
+    }
+    
+    .color-current-name {
+        font-size: 1.5rem;
+    }
+    
+    /* Quick stats adjustments */
+    .quick-stat {
+        padding: 20px 10px;
+    }
+    
+    .quick-stat-value {
+        font-size: 1.3rem;
+    }
+    
+    .quick-stat-icon {
+        font-size: 1.5rem;
+    }
+    
+    /* Hero section mobile optimizations */
+    .hero {
+        height: 100vh;
+        min-height: 600px;
+    }
+    
+    .hero-content {
+        padding: 0 15px;
+    }
+    
+    .scroll-indicator {
+        bottom: 20px;
+        font-size: 0.7rem;
+    }
+    
+    /* Notification adjustments */
+    .notification {
+        right: 10px;
+        left: 10px;
+        max-width: none;
+    }
+    
+    /* Lightbox mobile adjustments */
+    .lightbox-content {
+        max-width: 95%;
+        max-height: 95%;
+    }
+    
+    .lightbox-nav {
+        width: 40px;
+        height: 40px;
+        font-size: 1.5rem;
+    }
+    
+    .lightbox-prev {
+        left: 10px;
+    }
+    
+    .lightbox-next {
+        right: 10px;
+    }
+    
+    .lightbox-close {
+        top: -35px;
+        right: 0;
+    }
+    
+    /* Scroll to top button mobile */
+    .scroll-to-top {
+        bottom: 20px;
+        right: 20px;
+        width: 45px;
+        height: 45px;
+        font-size: 1rem;
+    }
+}
+
+/* Very small mobile devices */
+@media (max-width: 375px) {
+    .hero-title {
+        font-size: 2rem;
+    }
+    
+    .title-part-1 {
+        font-size: 1.6rem;
+    }
+    
+    .title-gt3rs {
+        height: 60px;
+    }
+    
+    .title-svg {
+        height: 60px;
+    }
+    
+    .title-text {
+        font-size: 24px;
+    }
+    
+    .section-title {
+        font-size: 1.6rem;
+    }
+    
+    .section-subtitle {
+        font-size: 1rem;
+    }
+    
+    .stat {
+        padding: 15px 10px;
+    }
+    
+    .stat-value {
+        font-size: 1.8rem;
+    }
+    
+    .color-option {
+        padding: 15px 10px;
+    }
+    
+    .color-sample {
+        height: 60px;
+    }
+    
+    .preview-image {
+        height: 200px;
+    }
+    
+    /* Header adjustments */
+    .header-container {
+        padding: 10px 12px;
+    }
+    
+    .logo {
+        font-size: 1rem;
+    }
+    
+    .logo svg {
+        width: 100px;
+        height: 35px;
+    }
+}
+
+/* Height-based media queries */
+@media (max-height: 700px) and (orientation: landscape) {
+    .hero {
+        height: auto;
+        min-height: 100vh;
+        padding: 100px 0 50px;
+    }
+    
+    .hero-title {
+        font-size: 3rem;
+        margin-bottom: 1rem;
+    }
+    
+    .title-part-1 {
+        font-size: 2.5rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1rem;
+        margin-bottom: 1.5rem;
+    }
+    
+    .hero-stats {
+        margin-bottom: 2rem;
+    }
+    
+    .nav-menu {
+        height: calc(100vh - 70px);
+        padding-top: 40px;
+    }
+}
+
+/* High DPI Displays */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+    .hero-bg {
+        background-size: 10px 10px;
+    }
+}
+
+/* Dark mode support (if user prefers dark mode) */
+@media (prefers-color-scheme: dark) {
+    /* The site is already dark themed, so no changes needed */
+}
+
+/* Print styles */
+@media print {
+    .hero-bg,
+    .particles,
+    .animated-bg,
+    .gallery-nav,
+    .mobile-menu-btn,
+    .btn-main,
+    .btn-secondary,
+    .btn-tertiary,
+    .scroll-indicator,
+    .scroll-to-top,
+    .notification {
+        display: none !important;
+    }
+    
+    body {
+        background: white !important;
+        color: black !important;
+        font-size: 12pt;
+        line-height: 1.4;
+    }
+    
+    .glass-card,
+    .detail-card,
+    .feature-item {
+        border: 1px solid #ccc !important;
+        break-inside: avoid;
+        background: white !important;
+        color: black !important;
+        box-shadow: none !important;
+    }
+    
+    .hero-title span {
+        -webkit-text-fill-color: black !important;
+        background: none !important;
+        color: black !important;
+    }
+    
+    .section-title {
+        -webkit-text-fill-color: black !important;
+        background: none !important;
+        color: black !important;
+    }
+    
+    .stat-value,
+    .card-value,
+    .perf-value {
+        color: #d40000 !important;
+    }
+    
+    a {
+        color: #d40000 !important;
+        text-decoration: underline;
+    }
+    
+    .hero {
+        height: auto !important;
+        background: white !important;
+    }
+    
+    footer {
+        background: white !important;
+        color: black !important;
+    }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+    .hero-title,
+    .hero-subtitle,
+    .hero-stats,
+    .hero-btns,
+    .scroll-indicator,
+    .bg-shape,
+    .particle,
+    .glass-card,
+    .stat,
+    .quick-stat,
+    .feature-item {
+        animation: none !important;
+        transition: none !important;
+    }
+    
+    .hero-title,
+    .hero-subtitle,
+    .hero-stats,
+    .hero-btns {
+        opacity: 1 !important;
+        transform: none !important;
+    }
+    
+    .scroll-reveal {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+    }
+}
+
+/* Touch device optimizations */
+@media (hover: none) and (pointer: coarse) {
+    .glass-card:hover,
+    .stat:hover,
+    .quick-stat:hover,
+    .feature-item:hover,
+    .gallery-item:hover,
+    .color-option:hover {
+        transform: none;
+    }
+    
+    .nav-link::after {
+        display: none;
+    }
+    
+    /* Improve touch targets */
+    .btn-main,
+    .btn-secondary,
+    .btn-tertiary,
+    .gallery-tab,
+    .color-option,
+    .nav-link {
+        min-height: 44px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    .mobile-menu-btn {
+        width: 44px;
+        height: 44px;
+    }
+}
+
+/* Orientation specific styles */
+@media (orientation: portrait) {
+    .hero-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (orientation: landscape) and (max-height: 500px) {
+    .hero {
+        padding: 80px 0;
+    }
+    
+    .hero-title {
+        font-size: 2.5rem;
+        margin-bottom: 0.5rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1rem;
+        margin-bottom: 1rem;
+    }
+    
+    .hero-stats {
+        grid-template-columns: repeat(4, 1fr);
+        margin-bottom: 1.5rem;
+    }
+    
+    .hero-btns {
+        margin-bottom: 1rem;
+    }
+}

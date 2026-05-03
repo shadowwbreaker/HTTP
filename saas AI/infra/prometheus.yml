@@ -1,0 +1,11 @@
+global:
+  scrape_interval: 10s
+
+scrape_configs:
+  - job_name: 'fastapi'
+    static_configs:
+      - targets: ['backend:8000']
+
+  - job_name: 'gpu_worker'
+    static_configs:
+      - targets: ['gpu_worker:9000'] # предполагается exporter

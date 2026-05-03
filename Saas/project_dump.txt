@@ -1,0 +1,5989 @@
+===== СТРУКТУРА ПРОЕКТА =====
+.
+├── .pytest_cache
+│   ├── v
+│   │   └── cache
+│   │       ├── lastfailed
+│   │       └── nodeids
+│   ├── .gitignore
+│   ├── CACHEDIR.TAG
+│   └── README.md
+├── app
+│   ├── api
+│   │   ├── dependencies
+│   │   │   └── auth.py
+│   │   ├── routes
+│   │   │   └── exchange.py
+│   │   ├── v1
+│   │   │   ├── __init__.py
+│   │   │   ├── analytics.py
+│   │   │   ├── bots.py
+│   │   │   ├── payments.py
+│   │   │   ├── router.py
+│   │   │   ├── subscriptions.py
+│   │   │   └── ws.py
+│   │   ├── __init__.py
+│   │   ├── api_keys.py
+│   │   ├── auth.py
+│   │   ├── auth_extra.py
+│   │   ├── bots.py
+│   │   ├── exchange_accounts.py
+│   │   ├── payments.py
+│   │   ├── sessions.py
+│   │   ├── start_bot.py
+│   │   └── stripe_webhook.py
+│   ├── bot_engine
+│   │   ├── workers
+│   │   │   ├── __init__.py
+│   │   │   ├── bot_worker.py
+│   │   │   └── trade_worker.py
+│   │   ├── __init__.py
+│   │   ├── manager.py
+│   │   ├── risk.py
+│   │   ├── state.py
+│   │   ├── worker.py
+│   │   └── worker_ws.py
+│   ├── cache
+│   │   └── redis.py
+│   ├── core
+│   │   ├── accounting
+│   │   │   ├── balance_manager.py
+│   │   │   ├── fee_engine.py
+│   │   │   ├── loss_tracker.py
+│   │   │   ├── mark_price_service.py
+│   │   │   └── unrealized_updater.py
+│   │   ├── bots
+│   │   │   ├── bot_orchestrator.py
+│   │   │   ├── bot_runtime.py
+│   │   │   └── bot_state.py
+│   │   ├── exchange
+│   │   │   ├── base.py
+│   │   │   ├── binance_stream.py
+│   │   │   ├── exceptions.py
+│   │   │   ├── factory.py
+│   │   │   ├── futures_adapter.py
+│   │   │   ├── key_manager.py
+│   │   │   ├── metadata_service.py
+│   │   │   ├── precision.py
+│   │   │   ├── spot_adapter.py
+│   │   │   ├── ws_client.py
+│   │   │   └── ws_handlers.py
+│   │   ├── lifecycle
+│   │   │   └── shutdown_manager.py
+│   │   ├── market
+│   │   │   ├── market_event_bus.py
+│   │   │   └── market_stream_processor.py
+│   │   ├── middleware
+│   │   │   ├── rate_limit_middleware.py
+│   │   │   └── subscription_middleware.py
+│   │   ├── models
+│   │   │   └── idempotency.py
+│   │   ├── orders
+│   │   │   ├── enums.py
+│   │   │   ├── events.py
+│   │   │   ├── execution_handler.py
+│   │   │   ├── fsm.py
+│   │   │   ├── models.py
+│   │   │   ├── order_engine.py
+│   │   │   ├── order_event_bus.py
+│   │   │   ├── order_event_processor.py
+│   │   │   ├── order_state.py
+│   │   │   ├── order_transitions.py
+│   │   │   ├── partial_fill.py
+│   │   │   ├── repository.py
+│   │   │   └── service.py
+│   │   ├── positions
+│   │   │   ├── calculator.py
+│   │   │   ├── enums.py
+│   │   │   ├── execution_bridge.py
+│   │   │   ├── funding.py
+│   │   │   ├── liquidation.py
+│   │   │   ├── manager.py
+│   │   │   ├── models.py
+│   │   │   ├── pnl_service.py
+│   │   │   └── position_engine.py
+│   │   ├── rate_limit
+│   │   │   └── rate_limiter.py
+│   │   ├── recovery
+│   │   │   ├── cold_start_sync.py
+│   │   │   ├── order_reconciler.py
+│   │   │   ├── position_reconciler.py
+│   │   │   ├── recovery_engine.py
+│   │   │   ├── snapshot_service.py
+│   │   │   └── startup.py
+│   │   ├── retry
+│   │   │   └── retry_engine.py
+│   │   ├── risk
+│   │   │   └── risk_engine_v2.py
+│   │   ├── security
+│   │   │   ├── __init__.py
+│   │   │   └── encryption.py
+│   │   ├── strategies
+│   │   │   ├── base_strategy.py
+│   │   │   ├── dca_strategy.py
+│   │   │   ├── ema_trend_strategy.py
+│   │   │   ├── grid_strategy.py
+│   │   │   ├── indicators.py
+│   │   │   ├── strategy_registry.py
+│   │   │   └── strategy_utils.py
+│   │   ├── subscription
+│   │   │   └── subscription_enforcer.py
+│   │   ├── celery_app.py
+│   │   ├── circuit_breaker.py
+│   │   ├── config.py
+│   │   ├── database.py
+│   │   ├── encryption.py
+│   │   ├── idempotency_service.py
+│   │   ├── order_fsm.py
+│   │   ├── pnl_service.py
+│   │   ├── position_manager.py
+│   │   ├── rate_limit.py
+│   │   ├── recovery_engine.py
+│   │   ├── risk_engine.py
+│   │   ├── security.py
+│   │   ├── security_tokens.py
+│   │   ├── state_machine.py
+│   │   └── trading_engine.py
+│   ├── db
+│   │   ├── migrations
+│   │   │   └── 003_trades_and_portfolio.sql
+│   │   ├── models
+│   │   │   ├── __init__.py
+│   │   │   ├── balance.py
+│   │   │   ├── bot.py
+│   │   │   ├── bot_log.py
+│   │   │   ├── bot_run.py
+│   │   │   ├── error_log.py
+│   │   │   ├── exchange_account.py
+│   │   │   ├── funding_history.py
+│   │   │   ├── idempotency_key.py
+│   │   │   ├── mixins.py
+│   │   │   ├── order.py
+│   │   │   ├── order_history.py
+│   │   │   ├── payment.py
+│   │   │   ├── plan.py
+│   │   │   ├── position.py
+│   │   │   ├── position_snapshot.py
+│   │   │   ├── risk_event.py
+│   │   │   ├── subscription.py
+│   │   │   ├── trade.py
+│   │   │   └── user.py
+│   │   ├── __init__.py
+│   │   ├── base.py
+│   │   ├── session.py
+│   │   └── types.py
+│   ├── dependencies
+│   │   ├── auth.py
+│   │   └── subscription.py
+│   ├── exchanges
+│   │   ├── binance
+│   │   │   ├── client.py
+│   │   │   ├── exceptions.py
+│   │   │   ├── rest.py
+│   │   │   └── websocket.py
+│   │   ├── __init__.py
+│   │   ├── base.py
+│   │   ├── binance.py
+│   │   ├── bybit.py
+│   │   ├── exchange_adapter.py
+│   │   └── okx.py
+│   ├── middleware
+│   │   └── security_headers.py
+│   ├── models
+│   │   ├── __init__.py
+│   │   ├── api_key.py
+│   │   ├── audit.py
+│   │   ├── bot.py
+│   │   ├── bot_run.py
+│   │   ├── email_verification_token.py
+│   │   ├── exchange_account.py
+│   │   ├── exchange_keys.py
+│   │   ├── login_history.py
+│   │   ├── orders.py
+│   │   ├── password_reset_token.py
+│   │   ├── payment.py
+│   │   ├── positions.py
+│   │   ├── refresh_session.py
+│   │   ├── risk_event.py
+│   │   ├── security_log.py
+│   │   ├── security_token.py
+│   │   ├── session.py
+│   │   ├── subscription.py
+│   │   ├── subscription_plan.py
+│   │   ├── trade.py
+│   │   ├── two_factor.py
+│   │   ├── user.py
+│   │   └── user_security.py
+│   ├── routes
+│   │   ├── auth.py
+│   │   ├── security.py
+│   │   └── two_factor.py
+│   ├── runner
+│   │   ├── bot_runner.py
+│   │   └── manager.py
+│   ├── schemas
+│   │   ├── analytics.py
+│   │   ├── auth.py
+│   │   ├── bot.py
+│   │   ├── exchange.py
+│   │   ├── subscription.py
+│   │   ├── trade.py
+│   │   ├── user.py
+│   │   └── ws.py
+│   ├── services
+│   │   ├── __init__.py
+│   │   ├── account_lock_service.py
+│   │   ├── analytics_service.py
+│   │   ├── audit_service.py
+│   │   ├── auth_service.py
+│   │   ├── bot_engine.py
+│   │   ├── bot_log_service.py
+│   │   ├── bot_service.py
+│   │   ├── email_service.py
+│   │   ├── encryption.py
+│   │   ├── exchange_key_service.py
+│   │   ├── exchange_service.py
+│   │   ├── exchange_validator.py
+│   │   ├── payment_service.py
+│   │   ├── risk_engine.py
+│   │   ├── security_logger.py
+│   │   ├── stripe_service.py
+│   │   ├── subscription_enforcer.py
+│   │   ├── threat_detector.py
+│   │   ├── token_service.py
+│   │   ├── trade_executor.py
+│   │   ├── trade_service.py
+│   │   ├── trading_engine.py
+│   │   └── two_factor_service.py
+│   ├── strategies
+│   │   ├── __init__.py
+│   │   ├── base.py
+│   │   ├── ema.py
+│   │   ├── factory.py
+│   │   ├── grid.py
+│   │   ├── manual.py
+│   │   ├── moving_average.py
+│   │   └── rsi.py
+│   ├── tasks
+│   │   └── bot_tasks.py
+│   ├── trading
+│   │   ├── accounting
+│   │   │   └── pnl_engine.py
+│   │   ├── bots
+│   │   │   ├── bot_manager.py
+│   │   │   ├── bot_runtime.py
+│   │   │   └── bot_worker.py
+│   │   ├── core
+│   │   │   └── precision_loader.py
+│   │   ├── exchange
+│   │   │   ├── binance_client.py
+│   │   │   └── manager.py
+│   │   ├── logging
+│   │   │   └── order_logger.py
+│   │   ├── market
+│   │   │   └── market_data.py
+│   │   ├── persistence
+│   │   │   ├── bot_repository.py
+│   │   │   ├── portfolio_repository.py
+│   │   │   └── trade_repository.py
+│   │   ├── recovery
+│   │   │   └── cold_start.py
+│   │   ├── risk
+│   │   │   └── circuit_breaker.py
+│   │   ├── signals
+│   │   │   └── signal.py
+│   │   ├── strategies
+│   │   │   ├── base.py
+│   │   │   ├── dca.py
+│   │   │   ├── grid.py
+│   │   │   ├── moving_average.py
+│   │   │   └── rsi.py
+│   │   └── engine.py
+│   ├── utils
+│   │   ├── __init__.py
+│   │   ├── datetime_utils.py
+│   │   ├── encryption.py
+│   │   ├── helpers.py
+│   │   ├── logger.py
+│   │   └── security.py
+│   ├── workers
+│   │   ├── bot_worker.py
+│   │   ├── market_ws_worker.py
+│   │   ├── scheduler.py
+│   │   ├── trade_worker.py
+│   │   └── worker_lifecycle.py
+│   ├── __init__.py
+│   ├── config.py
+│   ├── dependencies.py
+│   ├── main.py
+│   └── security.py
+├── backend
+│   ├── migrations
+│   └── tests
+│       ├── __init__.py
+│       ├── conftest.py
+│       ├── test_2fa.py
+│       ├── test_auth.py
+│       ├── test_bots.py
+│       ├── test_payments.py
+│       ├── test_risk_engine.py
+│       ├── test_strategies.py
+│       └── test_trades.py
+├── frontend
+│   ├── app
+│   │   ├── (auth)
+│   │   │   └── login
+│   │   │       ├── register
+│   │   │       │   └── page.tsx
+│   │   │       └── page.tsx
+│   │   ├── dashboard
+│   │   │   ├── api-keys
+│   │   │   │   └── page.tsx
+│   │   │   ├── billing
+│   │   │   │   └── page.tsx
+│   │   │   ├── bots
+│   │   │   │   ├── [id]
+│   │   │   │   │   └── page.tsx
+│   │   │   │   └── page.tsx
+│   │   │   ├── logs
+│   │   │   │   └── page.tsx
+│   │   │   ├── settings
+│   │   │   │   └── page.tsx
+│   │   │   ├── layout.tsx
+│   │   │   └── page.tsx
+│   │   ├── layout.tsx
+│   │   └── page.tsx
+│   ├── components
+│   │   ├── layout
+│   │   │   ├── Header.tsx
+│   │   │   └── Sidebar.tsx
+│   │   └── ui
+│   │       ├── Button.tsx
+│   │       └── Input.tsx
+│   ├── lib
+│   │   ├── api.ts
+│   │   ├── auth.ts
+│   │   └── axios.ts
+│   ├── services
+│   │   └── auth.service.ts
+│   ├── store
+│   │   └── authStore.ts
+│   ├── types
+│   │   ├── bot.ts
+│   │   └── user.ts
+│   └── middleware.ts
+├── .env
+├── 1.py
+├── Dockerfile
+├── alembic.ini
+├── docker-compose.yml
+├── requirements.txt
+└── run_project.ps1
+
+===== СОДЕРЖИМОЕ ФАЙЛОВ =====
+
+
+
+=== .env ===
+# =========================
+# APP
+# =========================
+DEBUG=True
+
+# =========================
+# POSTGRES
+# =========================
+POSTGRES_USER=postgres
+POSTGRES_PASSWORD=postgres
+POSTGRES_DB=saas_db
+POSTGRES_HOST=postgres
+POSTGRES_PORT=5432
+
+# =========================
+# REDIS
+# =========================
+REDIS_HOST=redis
+REDIS_PORT=6379
+
+# =========================
+# STRIPE
+# =========================
+STRIPE_SECRET_KEY=sk_test_xxxxxxxxxxxxxxxxx
+STRIPE_WEBHOOK_SECRET=whsec_xxxxxxxxxxxxxxxxx
+
+# =========================
+# SECURITY
+# =========================
+SECRET_KEY=super_secret_jwt_key_change_me
+ENCRYPTION_KEY=generate_fernet_key_here
+
+
+=== 1.py ===
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+
+import os
+import sys
+import argparse
+from pathlib import Path
+
+# Папки и файлы, которые игнорируются по умолчанию
+DEFAULT_IGNORE = {
+    '.git', '__pycache__', 'node_modules', 'venv', 'env', '.venv',
+    '.idea', '.vscode', 'build', 'dist', '*.pyc', '.DS_Store'
+}
+
+def is_ignored(entry, ignore_set):
+    """Проверяет, нужно ли игнорировать файл или папку."""
+    name = entry.name
+    # Проверка на точное совпадение или шаблон *.pyc
+    if name in ignore_set:
+        return True
+    if name.endswith('.pyc') and '*.pyc' in ignore_set:
+        return True
+    return False
+
+def build_tree(start_path, ignore_set, prefix=''):
+    """
+    Рекурсивно строит дерево каталогов в виде списка строк.
+    Возвращает список строк, представляющих структуру.
+    """
+    tree_lines = []
+    try:
+        entries = sorted(os.scandir(start_path), key=lambda e: (not e.is_dir(), e.name))
+    except PermissionError:
+        return [prefix + "??? (доступ запрещён)"]
+
+    # Фильтруем игнорируемые элементы
+    entries = [e for e in entries if not is_ignored(e, ignore_set)]
+
+    for i, entry in enumerate(entries):
+        is_last = (i == len(entries) - 1)
+        connector = '└── ' if is_last else '├── '
+        tree_lines.append(prefix + connector + entry.name)
+
+        if entry.is_dir():
+            extension = '    ' if is_last else '│   '
+            sub_tree = build_tree(entry.path, ignore_set, prefix + extension)
+            tree_lines.extend(sub_tree)
+    return tree_lines
+
+def is_text_file(filepath):
+    """Пытается прочитать файл как UTF-8; если успешно — считаем текстовым."""
+    try:
+        with open(filepath, 'r', encoding='utf-8') as f:
+            f.read(1024)  # читаем начало файла
+        return True
+    except (UnicodeDecodeError, PermissionError, OSError):
+        return False
+
+def get_file_content(filepath, max_size=10*1024*1024):
+    """Возвращает содержимое файла (если не превышает max_size)."""
+    try:
+        size = os.path.getsize(filepath)
+        if size > max_size:
+            return f"[Файл слишком большой ({size} байт), пропущен]\n"
+        with open(filepath, 'r', encoding='utf-8') as f:
+            return f.read()
+    except Exception as e:
+        return f"[Ошибка чтения: {e}]\n"
+
+def main():
+    parser = argparse.ArgumentParser(description='Создаёт дамп проекта: структуру + содержимое файлов')
+    parser.add_argument('project_path', nargs='?', default='.',
+                        help='Путь к проекту (по умолчанию текущая папка)')
+    parser.add_argument('--output', '-o', default='project_dump.txt',
+                        help='Имя выходного файла (по умолчанию project_dump.txt)')
+    parser.add_argument('--ignore', '-i', action='append', default=[],
+                        help='Добавить шаблон для игнорирования (можно несколько)')
+    args = parser.parse_args()
+
+    # Объединяем стандартные игнорируемые элементы с пользовательскими
+    ignore_set = DEFAULT_IGNORE.copy()
+    for pattern in args.ignore:
+        ignore_set.add(pattern)
+
+    root = Path(args.project_path).resolve()
+    if not root.exists() or not root.is_dir():
+        print(f"Ошибка: {root} не является папкой или не существует.")
+        sys.exit(1)
+
+    print(f"Сканируем {root}...")
+
+    # Собираем структуру
+    tree_lines = ['.']  # корневой каталог
+    tree_lines.extend(build_tree(root, ignore_set))
+
+    # Собираем все файлы, которые будем выводить
+    print("Сбор файлов...")
+    file_list = []
+    for dirpath, dirnames, filenames in os.walk(root):
+        # Исключаем игнорируемые папки прямо во время обхода (модифицируем dirnames на месте)
+        dirnames[:] = [d for d in dirnames if not is_ignored(Path(d), ignore_set)]
+        for f in filenames:
+            full_path = os.path.join(dirpath, f)
+            if is_ignored(Path(f), ignore_set):
+                continue
+            if is_text_file(full_path):
+                file_list.append(full_path)
+
+    # Запись в выходной файл
+    with open(args.output, 'w', encoding='utf-8') as out:
+        out.write("===== СТРУКТУРА ПРОЕКТА =====\n")
+        out.write("\n".join(tree_lines))
+        out.write("\n\n===== СОДЕРЖИМОЕ ФАЙЛОВ =====\n\n")
+
+        for filepath in file_list:
+            rel_path = os.path.relpath(filepath, root)
+            out.write(f"\n\n=== {rel_path} ===\n")
+            content = get_file_content(filepath)
+            out.write(content)
+            # Добавим перенос строки в конце, если его нет
+            if not content.endswith('\n'):
+                out.write('\n')
+
+    print(f"Готово! Результат сохранён в {args.output}")
+
+if __name__ == '__main__':
+    main()
+
+
+=== alembic.ini ===
+
+
+
+=== docker-compose.yml ===
+version: "3.9"
+
+services:
+  postgres:
+    image: postgres:16
+    container_name: trading-postgres
+    environment:
+      POSTGRES_DB: trading
+      POSTGRES_USER: trading
+      POSTGRES_PASSWORD: trading
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+  redis:
+    image: redis:7
+    container_name: trading-redis
+    ports:
+      - "6379:6379"
+
+  backend:
+    build: .
+    container_name: trading-backend
+    command: uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
+    ports:
+      - "8000:8000"
+    depends_on:
+      - postgres
+      - redis
+    environment:
+      POSTGRES_HOST: postgres      # 🔥 ВАЖНО
+      POSTGRES_PORT: 5432
+      POSTGRES_DB: trading
+      POSTGRES_USER: trading
+      POSTGRES_PASSWORD: trading
+
+      REDIS_HOST: redis
+      REDIS_PORT: 6379
+
+volumes:
+  postgres_data:
+
+
+=== Dockerfile ===
+FROM python:3.11-slim
+
+WORKDIR /app
+
+COPY requirements.txt .
+RUN pip install --upgrade pip && pip install -r requirements.txt
+
+COPY . .
+
+CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000"]
+
+
+=== requirements.txt ===
+fastapi
+uvicorn[standard]
+sqlalchemy
+asyncpg
+redis
+pydantic-settings
+
+
+=== run_project.ps1 ===
+# =========================================
+# Trading SaaS - Project Startup Script
+# Windows / PowerShell
+# =========================================
+
+Write-Host "========================================="
+Write-Host "Trading SaaS - project start"
+Write-Host "========================================="
+
+# Docker
+Write-Host "`nChecking Docker..."
+docker --version
+if ($LASTEXITCODE -ne 0) {
+    Write-Host "Docker not found"
+    exit 1
+}
+
+# Docker Compose
+Write-Host "`nChecking Docker Compose..."
+docker compose version
+if ($LASTEXITCODE -ne 0) {
+    Write-Host "Docker Compose not found"
+    exit 1
+}
+
+# Docker up
+Write-Host "`nStarting Docker containers..."
+docker compose up --build -d
+if ($LASTEXITCODE -ne 0) {
+    Write-Host "Docker compose failed"
+    exit 1
+}
+
+# Containers status
+Write-Host "`nContainers status:"
+docker compose ps
+
+# Backend check
+Write-Host "`nChecking backend (http://localhost:8000)..."
+$backendOk = $false
+for ($i=1; $i -le 10; $i++) {
+    try {
+        $r = Invoke-WebRequest http://localhost:8000 -TimeoutSec 5
+        if ($r.StatusCode -eq 200) {
+            $backendOk = $true
+            break
+        }
+    } catch {
+        Write-Host "Attempt $i/10 - backend not ready"
+        Start-Sleep 3
+    }
+}
+if ($backendOk) {
+    Write-Host "Backend is available"
+} else {
+    Write-Host "Backend is NOT responding"
+}
+
+# Postgres
+Write-Host "`nChecking Postgres (5432)..."
+$pg = Test-NetConnection localhost -Port 5432 -InformationLevel Quiet
+if ($pg) {
+    Write-Host "Postgres is available"
+} else {
+    Write-Host "Postgres is NOT available"
+}
+
+# Redis
+Write-Host "`nChecking Redis (6379)..."
+$redis = Test-NetConnection localhost -Port 6379 -InformationLevel Quiet
+if ($redis) {
+    Write-Host "Redis is available"
+} else {
+    Write-Host "Redis is NOT available"
+}
+
+# Python venv
+Write-Host "`nChecking virtualenv..."
+if (-not (Test-Path ".\venv")) {
+    Write-Host "Creating venv..."
+    python -m venv venv
+}
+
+Write-Host "Activating venv..."
+. .\venv\Scripts\Activate.ps1
+
+# Requirements
+Write-Host "`nInstalling Python dependencies..."
+pip install --upgrade pip
+pip install -r requirements.txt
+
+Write-Host "`n========================================="
+Write-Host "PROJECT READY"
+Write-Host "Backend:  http://localhost:8000"
+Write-Host "Postgres: localhost:5432"
+Write-Host "Redis:    localhost:6379"
+Write-Host "========================================="
+
+Write-Host "`nLocal backend start:"
+Write-Host "uvicorn app.main:app --reload"
+
+
+=== .pytest_cache\.gitignore ===
+# Created by pytest automatically.
+*
+
+
+=== .pytest_cache\CACHEDIR.TAG ===
+Signature: 8a477f597d28d172789f06886806bc55
+# This file is a cache directory tag created by pytest.
+# For information about cache directory tags, see:
+#	https://bford.info/cachedir/spec.html
+
+
+=== .pytest_cache\README.md ===
+# pytest cache directory #
+
+This directory contains data from the pytest's cache plugin,
+which provides the `--lf` and `--ff` options, as well as the `cache` fixture.
+
+**Do not** commit this to version control.
+
+See [the docs](https://docs.pytest.org/en/stable/how-to/cache.html) for more information.
+
+
+=== .pytest_cache\v\cache\lastfailed ===
+{
+  "backend/tests/test_2fa.py": true,
+  "backend/tests/test_auth.py": true,
+  "backend/tests/test_bots.py": true,
+  "backend/tests/test_payments.py": true,
+  "backend/tests/test_risk_engine.py": true,
+  "backend/tests/test_strategies.py": true,
+  "backend/tests/test_trades.py": true,
+  "backend/tests/test_2fa.py::test_2fa_setup_flow": true,
+  "backend/tests/test_auth.py::test_register_and_login": true,
+  "backend/tests": true
+}
+
+
+=== .pytest_cache\v\cache\nodeids ===
+[
+  "backend/tests/test_2fa.py::test_2fa_setup_flow",
+  "backend/tests/test_auth.py::test_register_and_login"
+]
+
+
+=== app\config.py ===
+from pydantic_settings import BaseSettings
+from typing import List
+from functools import lru_cache
+
+
+class Settings(BaseSettings):
+    # =========================
+    # APP
+    # =========================
+    APP_NAME: str = "SaaS Trading"
+    DEBUG: bool = True
+
+    BACKEND_CORS_ORIGINS: List[str] = ["*"]
+
+    # =========================
+    # DATABASE
+    # =========================
+    POSTGRES_USER: str
+    POSTGRES_PASSWORD: str
+    POSTGRES_DB: str
+    POSTGRES_HOST: str
+    POSTGRES_PORT: int
+
+    @property
+    def DATABASE_URL(self) -> str:
+        return (
+            f"postgresql+asyncpg://"
+            f"{self.POSTGRES_USER}:"
+            f"{self.POSTGRES_PASSWORD}@"
+            f"{self.POSTGRES_HOST}:"
+            f"{self.POSTGRES_PORT}/"
+            f"{self.POSTGRES_DB}"
+        )
+
+    # =========================
+    # REDIS
+    # =========================
+    REDIS_HOST: str
+    REDIS_PORT: int
+
+    @property
+    def REDIS_URL(self) -> str:
+        return f"redis://{self.REDIS_HOST}:{self.REDIS_PORT}"
+
+    # =========================
+    # STRIPE
+    # =========================
+    STRIPE_SECRET_KEY: str
+    STRIPE_WEBHOOK_SECRET: str
+
+    # =========================
+    # SECURITY
+    # =========================
+    SECRET_KEY: str
+    ENCRYPTION_KEY: str  # для API-ключей (Fernet)
+
+    class Config:
+        env_file = ".env"
+        case_sensitive = True
+
+
+@lru_cache
+def get_settings():
+    return Settings()
+
+
+settings = get_settings()
+
+
+=== app\dependencies.py ===
+
+
+
+=== app\main.py ===
+from fastapi import FastAPI
+from fastapi.middleware.cors import CORSMiddleware
+from slowapi.errors import RateLimitExceeded
+from slowapi.middleware import SlowAPIMiddleware
+from contextlib import asynccontextmanager
+
+from app.core.rate_limit import limiter, rate_limit_exceeded_handler
+from app.middleware.security_headers import SecurityHeadersMiddleware
+from app.core.logging_config import setup_logging
+
+from app.core.redis import init_redis, close_redis
+from app.db.session import engine
+
+from app.trading.engine import TradingEngine
+
+from app.api import auth as api_auth
+from app.api import sessions as api_sessions
+from app.api import bots as api_bots
+from app.api import payments as api_payments
+from app.api import exchange_accounts as api_exchange_accounts
+
+from app.api.v1 import analytics as v1_analytics
+from app.api.v1 import bots as v1_bots
+from app.api.v1 import payments as v1_payments
+from app.api.v1 import ws as v1_ws
+
+from app.routes import auth as auth_routes
+from app.routes import two_factor as two_factor_routes
+from app.routes import security as security_routes
+from core.middleware.rate_limit_middleware import RateLimitMiddleware
+
+from core.middleware.subscription_middleware import SubscriptionMiddleware
+from core.lifecycle.shutdown_manager import ShutdownManager
+from fastapi import FastAPI
+from core.recovery.startup import startup_recovery
+
+
+# ==========================================================
+# Lifespan
+# ==========================================================
+
+@asynccontextmanager
+async def lifespan(app: FastAPI):
+
+    setup_logging()
+    print("🚀 Starting Trading Bot SaaS API...")
+
+    # Redis
+    await init_redis()
+    print("📡 Redis connected")
+
+    # Trading Engine
+    trading_engine = TradingEngine()
+    app.state.trading_engine = trading_engine
+
+    await trading_engine.start()
+    print("🤖 Trading Engine started")
+
+    yield
+
+    # Shutdown
+    await trading_engine.shutdown()
+    print("🤖 Trading Engine stopped")
+
+    await close_redis()
+    await engine.dispose()
+
+    print("🛑 Shutdown complete")
+
+    await limiter.initialize()
+
+
+# ==========================================================
+# Create App
+# ==========================================================
+
+def create_application() -> FastAPI:
+
+    app = FastAPI(
+        title="Trading Bot SaaS API",
+        version="2.0.0",
+        docs_url="/docs",
+        redoc_url="/redoc",
+        lifespan=lifespan,
+    )
+
+    # Rate limiting
+    app.state.limiter = limiter
+    app.add_exception_handler(
+        RateLimitExceeded,
+        rate_limit_exceeded_handler
+    )
+    app.add_middleware(SlowAPIMiddleware)
+
+    # Security
+    app.add_middleware(SecurityHeadersMiddleware)
+
+    # CORS
+    app.add_middleware(
+        CORSMiddleware,
+        allow_origins=[
+            "http://localhost:3000",
+            "http://127.0.0.1:3000",
+        ],
+        allow_credentials=True,
+        allow_methods=["*"],
+        allow_headers=["*"],
+    )
+
+    # Routers
+    app.include_router(api_auth.router, prefix="/api")
+    app.include_router(api_sessions.router, prefix="/api")
+    app.include_router(api_bots.router, prefix="/api")
+    app.include_router(api_payments.router, prefix="/api")
+    app.include_router(api_exchange_accounts.router, prefix="/api")
+
+    app.include_router(v1_analytics.router, prefix="/api/v1")
+    app.include_router(v1_bots.router, prefix="/api/v1")
+    app.include_router(v1_payments.router, prefix="/api/v1")
+    app.include_router(v1_ws.router, prefix="/api/v1")
+
+    app.include_router(auth_routes.router, prefix="/api")
+    app.include_router(two_factor_routes.router, prefix="/api")
+    app.include_router(security_routes.router, prefix="/api")
+    app.add_middleware(RateLimitMiddleware, redis=redis_instance)
+    app.add_middleware(SubscriptionMiddleware, redis=redis_instance)
+
+    @app.get("/health", tags=["system"])
+    async def health_check():
+        return {
+            "status": "ok",
+            "service": "Trading Bot SaaS API",
+            "version": "2.0.0",
+            "trading_engine": "running",
+        }
+
+    return app
+
+    shutdown_manager = ShutdownManager(
+    shutdown_timeout=settings.SHUTDOWN_TIMEOUT
+)
+
+@app.on_event("startup")
+async def startup_event():
+    shutdown_manager.bind_signals()
+
+@app.on_event("shutdown")
+async def shutdown_event():
+    await shutdown_manager.initiate_shutdown()
+app = create_application()
+
+@app.on_event("startup")
+async def on_startup():
+
+    await startup_recovery()
+
+
+=== app\security.py ===
+
+
+
+=== app\__init__.py ===
+
+
+
+=== app\api\api_keys.py ===
+from fastapi import APIRouter, Depends, HTTPException
+from sqlalchemy.orm import Session
+from pydantic import BaseModel
+
+from app.db.session import get_db
+from app.models.api_key import APIKey
+from app.models.user import User
+from app.core.security import get_current_user
+from app.services.encryption import encrypt_value
+from app.services.security_logger import log_security_event
+from app.services.audit_service import audit_log
+
+
+router = APIRouter(prefix="/api-keys", tags=["API Keys"])
+
+
+class APIKeyCreate(BaseModel):
+    exchange: str
+    api_key: str
+    secret_key: str
+
+
+class APIKeyResponse(BaseModel):
+    id: int
+    exchange: str
+    created_at: str
+
+    class Config:
+        orm_mode = True
+
+
+@router.get("/", response_model=list[APIKeyResponse])
+def get_api_keys(
+    db: Session = Depends(get_db),
+    current_user: User = Depends(get_current_user)
+):
+    keys = db.query(APIKey).filter(APIKey.user_id == current_user.id).all()
+    return keys
+
+
+@router.post("/", response_model=APIKeyResponse)
+def create_api_key(
+    payload: APIKeyCreate,
+    db: Session = Depends(get_db),
+    current_user: User = Depends(get_current_user)
+):
+    if payload.exchange not in ["binance", "bybit"]:
+        raise HTTPException(status_code=400, detail="Unsupported exchange")
+
+    encrypted_api_key = encrypt_value(payload.api_key)
+    encrypted_secret_key = encrypt_value(payload.secret_key)
+
+    api_key = APIKey(
+        user_id=current_user.id,
+        exchange=payload.exchange,
+        encrypted_api_key=encrypted_api_key,
+        encrypted_secret_key=encrypted_secret_key
+    )
+
+    db.add(api_key)
+    db.commit()
+    db.refresh(api_key)
+
+    log_security_event(current_user.id, "API_KEY_CREATED")
+
+    audit_log(
+        db=db,
+        user_id=current_user.id,
+        entity="api_key",
+        entity_id=api_key.id,
+        action="create",
+        old_value=None,
+        new_value={"exchange": payload.exchange}
+    )
+
+    return api_key
+
+
+@router.delete("/{api_key_id}")
+def delete_api_key(
+    api_key_id: int,
+    db: Session = Depends(get_db),
+    current_user: User = Depends(get_current_user)
+):
+    api_key = db.query(APIKey).filter(
+        APIKey.id == api_key_id,
+        APIKey.user_id == current_user.id
+    ).first()
+
+    if not api_key:
+        raise HTTPException(status_code=404, detail="API key not found")
+
+    db.delete(api_key)
+    db.commit()
+
+    log_security_event(current_user.id, "API_KEY_DELETED")
+
+    audit_log(
+        db=db,
+        user_id=current_user.id,
+        entity="api_key",
+        entity_id=api_key_id,
+        action="delete",
+        old_value={"exchange": api_key.exchange},
+        new_value=None
+    )
+
+    return {"message": "API key deleted successfully"}
+
+
+=== app\api\auth.py ===
+from datetime import datetime, timedelta
+import hashlib
+import secrets
+
+from fastapi import APIRouter, HTTPException, Depends, Response, Request
+from pydantic import BaseModel, EmailStr
+from passlib.context import CryptContext
+from sqlalchemy.orm import Session
+
+from app.db.session import get_db
+from app.config import settings
+
+router = APIRouter(prefix="/auth", tags=["Auth"])
+pwd_context = CryptContext(schemes=["bcrypt"], deprecated="auto")
+
+class LoginSchema(BaseModel):
+    email: EmailStr
+    password: str
+
+def hash_token(token: str) -> str:
+    return hashlib.sha256(token.encode()).hexdigest()
+
+def create_access_token(user_id: int):
+    return secrets.token_urlsafe(32)
+
+def create_refresh_token():
+    return secrets.token_urlsafe(64)
+
+def create_csrf_token():
+    return secrets.token_urlsafe(32)
+
+def verify_csrf(request: Request):
+    csrf_cookie = request.cookies.get("csrf_token")
+    csrf_header = request.headers.get("X-CSRF-Token")
+    if not csrf_cookie or not csrf_header or csrf_cookie != csrf_header:
+        raise HTTPException(status_code=403, detail="CSRF token invalid")
+
+@router.post("/login")
+def login(data: LoginSchema, response: Response, request: Request, db: Session = Depends(get_db)):
+    from app.models.user import User
+    from app.models.refresh_session import RefreshSession
+
+    user = db.query(User).filter(User.email == data.email).first()
+    if not user or not pwd_context.verify(data.password, user.password_hash):
+        raise HTTPException(status_code=401, detail="Invalid credentials")
+
+    access_token = create_access_token(user.id)
+    raw_refresh = create_refresh_token()
+    hashed_refresh = hash_token(raw_refresh)
+
+    expires_at = datetime.utcnow() + timedelta(days=settings.REFRESH_TOKEN_EXPIRE_DAYS)
+    session = RefreshSession(
+        user_id=user.id,
+        token_hash=hashed_refresh,
+        ip_address=request.client.host,
+        user_agent=request.headers.get("user-agent"),
+        expires_at=expires_at,
+    )
+    db.add(session)
+    db.commit()
+
+    csrf_token = create_csrf_token()
+    response.set_cookie("refresh_token", raw_refresh, httponly=True, secure=True,
+                        samesite="lax", max_age=60*60*24*settings.REFRESH_TOKEN_EXPIRE_DAYS, path="/")
+    response.set_cookie("csrf_token", csrf_token, httponly=False, secure=True,
+                        samesite="lax", max_age=60*60*24*settings.REFRESH_TOKEN_EXPIRE_DAYS, path="/")
+
+    return {"access_token": access_token}
+
+
+=== app\api\auth_extra.py ===
+
+
+
+=== app\api\bots.py ===
+from fastapi import APIRouter, Depends, HTTPException
+from sqlalchemy.ext.asyncio import AsyncSession
+from sqlalchemy import select
+from typing import List
+from datetime import datetime
+
+from app.db.session import get_db
+from app.models.bot import Bot
+from app.models.user import User
+from app.models.subscription import Subscription
+from app.dependencies.auth import get_current_user
+from app.dependencies.subscription import get_active_subscription
+from app.services.subscription_enforcer import enforce_bot_creation_limits
+from app.bot_engine.manager import bot_manager
+
+router = APIRouter(prefix="/bots", tags=["Bots"])
+
+
+# ==========================================================
+# CREATE BOT
+# ==========================================================
+@router.post("/")
+async def create_bot(
+    bot_data: dict,
+    db: AsyncSession = Depends(get_db),
+    current_user: User = Depends(get_current_user),
+    subscription: Subscription = Depends(get_active_subscription),
+):
+    await enforce_bot_creation_limits(
+        db=db,
+        subscription=subscription,
+        strategy=bot_data["strategy"],
+        leverage=bot_data["leverage"],
+        capital=bot_data["capital"],
+    )
+
+    bot = Bot(
+        user_id=current_user.id,
+        name=bot_data["name"],
+        strategy=bot_data["strategy"],
+        leverage=bot_data["leverage"],
+        capital=bot_data["capital"],
+        is_active=False,
+        created_at=datetime.utcnow(),
+    )
+
+    db.add(bot)
+    await db.commit()
+    await db.refresh(bot)
+
+    return {
+        "message": "Bot created",
+        "bot_id": bot.id
+    }
+
+
+# ==========================================================
+# GET USER BOTS
+# ==========================================================
+@router.get("/", response_model=List[dict])
+async def get_user_bots(
+    db: AsyncSession = Depends(get_db),
+    current_user: User = Depends(get_current_user),
+):
+    result = await db.execute(
+        select(Bot).where(Bot.user_id == current_user.id)
+    )
+    bots = result.scalars().all()
+
+    return [
+        {
+            "id": bot.id,
+            "name": bot.name,
+            "strategy": bot.strategy,
+            "capital": bot.capital,
+            "leverage": bot.leverage,
+            "is_active": bot.is_active,
+            "created_at": bot.created_at,
+        }
+        for bot in bots
+    ]
+
+
+# ==========================================================
+# START BOT
+# ==========================================================
+@router.post("/{bot_id}/start")
+async def start_bot(
+    bot_id: int,
+    db: AsyncSession = Depends(get_db),
+    current_user: User = Depends(get_current_user),
+    subscription: Subscription = Depends(get_active_subscription),
+):
+    result = await db.execute(
+        select(Bot).where(
+            Bot.id == bot_id,
+            Bot.user_id == current_user.id
+        )
+    )
+    bot = result.scalar_one_or_none()
+
+    if not bot:
+        raise HTTPException(status_code=404, detail="Bot not found")
+
+    if bot.is_active:
+        raise HTTPException(status_code=400, detail="Bot already running")
+
+    if subscription.status != "active":
+        raise HTTPException(status_code=403, detail="Subscription inactive")
+
+    bot.is_active = True
+    await db.commit()
+
+    await bot_manager.start_bot(bot.id)
+
+    return {"message": "Bot started"}
+
+
+# ==========================================================
+# STOP BOT
+# ==========================================================
+@router.post("/{bot_id}/stop")
+async def stop_bot(
+    bot_id: int,
+    db: AsyncSession = Depends(get_db),
+    current_user: User = Depends(get_current_user),
+):
+    result = await db.execute(
+        select(Bot).where(
+            Bot.id == bot_id,
+            Bot.user_id == current_user.id
+        )
+    )
+    bot = result.scalar_one_or_none()
+
+    if not bot:
+        raise HTTPException(status_code=404, detail="Bot not found")
+
+    if not bot.is_active:
+        raise HTTPException(status_code=400, detail="Bot not running")
+
+    bot.is_active = False
+    await db.commit()
+
+    await bot_manager.stop_bot(bot.id)
+
+    return {"message": "Bot stopped"}
+
+
+# ==========================================================
+# DELETE BOT
+# ==========================================================
+@router.delete("/{bot_id}")
+async def delete_bot(
+    bot_id: int,
+    db: AsyncSession = Depends(get_db),
+    current_user: User = Depends(get_current_user),
+):
+    result = await db.execute(
+        select(Bot).where(
+            Bot.id == bot_id,
+            Bot.user_id == current_user.id
+        )
+    )
+    bot = result.scalar_one_or_none()
+
+    if not bot:
+        raise HTTPException(status_code=404, detail="Bot not found")
+
+    if bot.is_active:
+        raise HTTPException(
+            status_code=400,
+            detail="Stop bot before deleting"
+        )
+
+    await db.delete(bot)
+    await db.commit()
+
+    return {"message": "Bot deleted"}
+
+
+=== app\api\exchange_accounts.py ===
+from fastapi import APIRouter, Depends, HTTPException
+from app.services.exchange_key_service import ExchangeKeyService
+from app.db.session import get_db
+from sqlalchemy.ext.asyncio import AsyncSession
+
+router = APIRouter(prefix="/exchange-accounts", tags=["exchange_accounts"])
+
+
+@router.post("/")
+async def create_account(user=Depends(...), exchange_name: str = "", api_key: str = "", api_secret: str = "", db: AsyncSession = Depends(get_db)):
+    account = await ExchangeKeyService.create_exchange_account(db, user.id, exchange_name, api_key, api_secret)
+    return {"id": account.id, "exchange_name": account.exchange_name}
+
+
+@router.get("/")
+async def list_accounts(user=Depends(...), db: AsyncSession = Depends(get_db)):
+    accounts = await ExchangeKeyService.get_user_accounts(db, user.id)
+    return [{"id": acc.id, "exchange_name": acc.exchange_name} for acc in accounts]
+
+
+@router.delete("/{account_id}")
+async def delete_account(account_id: str, user=Depends(...), db: AsyncSession = Depends(get_db)):
+    success = await ExchangeKeyService.delete_account(db, account_id)
+    if not success:
+        raise HTTPException(status_code=404, detail="Account not found")
+    return {"status": "deleted"}
+
+
+=== app\api\payments.py ===
+from fastapi import APIRouter, Request, Depends, HTTPException
+from sqlalchemy.ext.asyncio import AsyncSession
+
+from app.services.payment_service import PaymentService
+from app.services.bot_log_service import BotLogService
+from app.db.session import get_db
+from app.db.models.bot_log import LogType
+from app.db.models.user import User
+from app.api.dependencies.auth import get_current_user
+
+router = APIRouter(prefix="/payments", tags=["payments"])
+
+
+@router.post("/create-checkout-session")
+async def create_checkout(
+    user: User = Depends(get_current_user),
+    plan_id: str = "",
+    db: AsyncSession = Depends(get_db)
+):
+    """
+    Создает Stripe Checkout для выбранного плана
+    """
+
+    # Временная заглушка плана
+    plan = {"id": plan_id, "name": "Test Plan"}
+
+    if not plan_id:
+        raise HTTPException(status_code=400, detail="plan_id required")
+
+    try:
+        session = PaymentService.create_checkout(
+            user,
+            plan,
+            success_url="https://frontend/success",
+            cancel_url="https://frontend/cancel"
+        )
+
+        await BotLogService.log(
+            db,
+            bot_id=None,
+            bot_run_id=None,
+            log_type=LogType.info,
+            message=f"Checkout session created for user {user.email} and plan {plan_id}"
+        )
+
+        return {"checkout_url": session.url}
+
+    except Exception as e:
+        await BotLogService.log(
+            db,
+            bot_id=None,
+            bot_run_id=None,
+            log_type=LogType.error,
+            message=f"Stripe checkout error: {e}"
+        )
+
+        raise HTTPException(status_code=500, detail="Checkout session creation failed")
+
+
+@router.post("/webhook")
+async def stripe_webhook(
+    request: Request,
+    db: AsyncSession = Depends(get_db)
+):
+    """
+    Обрабатывает Stripe webhook
+    """
+
+    payload = await request.body()
+    sig_header = request.headers.get("stripe-signature")
+
+    try:
+        subscription = PaymentService.handle_webhook(payload, sig_header, db)
+
+        await BotLogService.log(
+            db,
+            bot_id=None,
+            bot_run_id=None,
+            log_type=LogType.info,
+            message=f"Stripe webhook processed for user_id={subscription.user_id}, plan_id={subscription.plan_id}"
+        )
+
+        return {"status": "ok"}
+
+    except Exception as e:
+        await BotLogService.log(
+            db,
+            bot_id=None,
+            bot_run_id=None,
+            log_type=LogType.error,
+            message=f"Stripe webhook error: {e}"
+        )
+
+        raise HTTPException(status_code=400, detail=str(e))
+
+
+=== app\api\sessions.py ===
+
+
+
+=== app\api\start_bot.py ===
+
+
+
+=== app\api\stripe_webhook.py ===
+from fastapi import APIRouter, Request, HTTPException, Depends
+from sqlalchemy.ext.asyncio import AsyncSession
+import stripe
+
+from app.db.session import get_db
+from app.config import settings
+from app.services.stripe_service import (
+    handle_checkout_completed,
+    handle_subscription_updated,
+    handle_subscription_deleted,
+)
+
+router = APIRouter()
+
+endpoint_secret = settings.STRIPE_WEBHOOK_SECRET
+
+
+@router.post("/stripe/webhook")
+async def stripe_webhook(request: Request, db: AsyncSession = Depends(get_db)):
+    payload = await request.body()
+    sig_header = request.headers.get("stripe-signature")
+
+    try:
+        event = stripe.Webhook.construct_event(
+            payload,
+            sig_header,
+            endpoint_secret
+        )
+    except stripe.error.SignatureVerificationError:
+        raise HTTPException(status_code=400, detail="Invalid signature")
+    except Exception:
+        raise HTTPException(status_code=400, detail="Webhook error")
+
+    event_type = event["type"]
+
+    if event_type == "checkout.session.completed":
+        await handle_checkout_completed(db, event)
+
+    elif event_type == "customer.subscription.updated":
+        await handle_subscription_updated(db, event)
+
+    elif event_type == "customer.subscription.deleted":
+        await handle_subscription_deleted(db, event)
+
+    return {"status": "success"}
+
+
+=== app\api\__init__.py ===
+
+
+
+=== app\api\dependencies\auth.py ===
+
+
+
+=== app\api\routes\exchange.py ===
+
+
+
+=== app\api\v1\analytics.py ===
+from fastapi import APIRouter, Depends
+from app.services.analytics_service import AnalyticsService
+from app.db.session import get_db
+from app.schemas.analytics import BotStats, BotTradeHistory
+from app.models.user import User
+from sqlalchemy.ext.asyncio import AsyncSession
+
+router = APIRouter(prefix="/analytics", tags=["analytics"])
+
+# -------------------------------
+# Dependencies
+# -------------------------------
+async def get_current_user() -> User:
+    # TODO: Реализовать полноценную аутентификацию
+    ...
+
+# -------------------------------
+# Bot statistics
+# -------------------------------
+@router.get("/bots/{bot_id}/stats", response_model=BotStats)
+async def bot_stats(
+    bot_id: str,
+    user: User = Depends(get_current_user),
+    db: AsyncSession = Depends(get_db)
+):
+    return await AnalyticsService.bot_stats(db, bot_id)
+
+# -------------------------------
+# Bot trade history
+# -------------------------------
+@router.get("/bots/{bot_id}/trades", response_model=BotTradeHistory)
+async def bot_trade_history(
+    bot_id: str,
+    user: User = Depends(get_current_user),
+    db: AsyncSession = Depends(get_db)
+):
+    trades = await AnalyticsService.get_trade_history(db, bot_id)
+    return BotTradeHistory(trades=trades)
+
+
+=== app\api\v1\bots.py ===
+from fastapi import APIRouter, Depends, HTTPException
+from typing import List
+from app.schemas.bot import BotCreate, BotOut, BotStartResponse
+from app.services.bot_service import create_bot, start_bot, get_user_bots
+from app.db.session import get_db
+from app.models.user import User
+from sqlalchemy.ext.asyncio import AsyncSession
+
+router = APIRouter(prefix="/bots", tags=["bots"])
+
+# -------------------------------
+# Dependencies
+# -------------------------------
+async def get_current_user() -> User:
+    # TODO: Реализовать полноценную аутентификацию
+    ...
+
+# -------------------------------
+# Create bot
+# -------------------------------
+@router.post("/", response_model=BotOut)
+async def create_new_bot(
+    bot_data: BotCreate,
+    user: User = Depends(get_current_user),
+    db: AsyncSession = Depends(get_db)
+):
+    if not user.subscription_active:
+        raise HTTPException(status_code=403, detail="Active subscription required")
+    bot = await create_bot(db, bot_data.dict(), user)
+    return bot
+
+# -------------------------------
+# List bots
+# -------------------------------
+@router.get("/", response_model=List[BotOut])
+async def list_user_bots(
+    user: User = Depends(get_current_user),
+    db: AsyncSession = Depends(get_db)
+):
+    return await get_user_bots(db, user.id)
+
+# -------------------------------
+# Start bot
+# -------------------------------
+@router.post("/{bot_id}/start", response_model=BotStartResponse)
+async def start_existing_bot(
+    bot_id: str,
+    user: User = Depends(get_current_user),
+    db: AsyncSession = Depends(get_db)
+):
+    bot_run = await start_bot(db, bot_id, user)
+    return BotStartResponse(bot_run_id=bot_run.id)
+
+
+=== app\api\v1\payments.py ===
+from fastapi import APIRouter, Request, Depends
+from app.services.payment_service import PaymentService
+from app.db.session import get_db
+
+router = APIRouter(prefix="/payments", tags=["payments"])
+
+
+@router.post("/create-checkout-session")
+async def create_checkout(user=Depends(...), plan_id: str = "", db=Depends(get_db)):
+    """
+    Создает Stripe Checkout для выбранного плана
+    """
+    # Получаем план из БД
+    plan = ...  # TODO: выбрать план по plan_id
+    session = PaymentService.create_checkout(
+        user, plan,
+        success_url="https://frontend/success",
+        cancel_url="https://frontend/cancel"
+    )
+    return {"checkout_url": session.url}
+
+
+@router.post("/webhook")
+async def stripe_webhook(request: Request, db=Depends(get_db)):
+    """
+    Обрабатывает Stripe webhook
+    """
+    payload = await request.body()
+    sig_header = request.headers.get("stripe-signature")
+    PaymentService.handle_webhook(payload, sig_header, db)
+    return {"status": "ok"}
+
+
+=== app\api\v1\router.py ===
+
+
+
+=== app\api\v1\subscriptions.py ===
+
+
+
+=== app\api\v1\ws.py ===
+# app/api/v1/ws.py
+from fastapi import APIRouter, WebSocket, WebSocketDisconnect, Depends
+from typing import List
+import asyncio
+import json
+
+from app.schemas.ws import BotStateUpdate, BotTradeUpdate
+from app.models.user import User
+from app.api.dependencies.auth import get_current_user
+
+router = APIRouter(prefix="/ws", tags=["ws"])
+
+
+class ConnectionManager:
+    def __init__(self):
+        self.active_connections: dict[str, List[WebSocket]] = {}
+
+    async def connect(self, user_id: str, websocket: WebSocket):
+        await websocket.accept()
+        if user_id not in self.active_connections:
+            self.active_connections[user_id] = []
+        self.active_connections[user_id].append(websocket)
+
+    def disconnect(self, user_id: str, websocket: WebSocket):
+        self.active_connections[user_id].remove(websocket)
+        if not self.active_connections[user_id]:
+            del self.active_connections[user_id]
+
+    async def send_personal_message(self, user_id: str, message: dict):
+        if user_id in self.active_connections:
+            for connection in self.active_connections[user_id]:
+                await connection.send_text(json.dumps(message))
+
+
+manager = ConnectionManager()
+
+
+@router.websocket("/bots")
+async def websocket_endpoint(websocket: WebSocket, user: User = Depends(get_current_user)):
+    await manager.connect(str(user.id), websocket)
+    try:
+        while True:
+            data = await websocket.receive_text()
+            # Простейший echo / heartbeat
+            await websocket.send_text(json.dumps({"msg": "heartbeat"}))
+    except WebSocketDisconnect:
+        manager.disconnect(str(user.id), websocket)
+
+
+=== app\api\v1\__init__.py ===
+
+
+
+=== app\bot_engine\manager.py ===
+from typing import Dict
+from app.bot_engine.worker import BotWorker
+
+
+class BotManager:
+    def __init__(self):
+        self.active_workers: Dict[int, BotWorker] = {}
+
+    async def start_bot(self, bot_id: int):
+        if bot_id in self.active_workers:
+            return
+
+        worker = BotWorker(bot_id=bot_id)
+        self.active_workers[bot_id] = worker
+        await worker.start()
+
+    async def stop_bot(self, bot_id: int):
+        worker = self.active_workers.get(bot_id)
+        if not worker:
+            return
+
+        await worker.stop()
+        del self.active_workers[bot_id]
+
+    async def restore_bots(self, bot_ids: list[int]):
+        for bot_id in bot_ids:
+            try:
+                await self.start_bot(bot_id)
+            except Exception as e:
+                print(f"Failed to restore bot {bot_id}: {e}")
+
+
+bot_manager = BotManager()
+
+
+=== app\bot_engine\risk.py ===
+class RiskManager:
+    def __init__(self, config: dict, state):
+        """
+        config: словарь с настройками риска бота
+        state: объект BotState
+        """
+        self.cfg = config.get("risk", {})
+        self.state = state
+
+    def allow_trade(self) -> bool:
+        """Можно ли вообще торговать сегодня (по дневному PnL)?"""
+        max_loss = self.cfg.get("max_daily_loss_pct", 100)
+        if abs(self.state.daily_pnl) >= max_loss:
+            return False
+        return True
+
+    def allow_entry(self) -> bool:
+        """Можно ли открывать новую сделку по количеству сделок в день"""
+        max_trades = self.cfg.get("max_trades_per_day", 100)
+        return self.state.trades_today < max_trades
+
+    def allow_position_size(self, amount_pct: float) -> bool:
+        """Проверка размера позиции"""
+        max_pct = self.cfg.get("max_position_pct", 100)
+        return amount_pct <= max_pct
+
+    def should_stop_loss(self, price: float) -> bool:
+        """Проверка стоп-лосса"""
+        if not self.state.entry_price:
+            return False
+        loss_pct = (self.state.entry_price - price) / self.state.entry_price * 100
+        stop_loss_pct = self.cfg.get("stop_loss_pct", 100)
+        return loss_pct >= stop_loss_pct
+
+    def should_take_profit(self, price: float) -> bool:
+        """Проверка тейк-профита"""
+        if not self.state.entry_price:
+            return False
+        profit_pct = (price - self.state.entry_price) / self.state.entry_price * 100
+        take_profit_pct = self.cfg.get("take_profit_pct", 100)
+        return profit_pct >= take_profit_pct
+
+
+=== app\bot_engine\state.py ===
+from dataclasses import dataclass
+
+@dataclass
+class BotState:
+    position: str = None       # 'long' или None
+    entry_price: float = None  # цена входа
+    trades_today: int = 0      # количество сделок сегодня
+    daily_pnl: float = 0       # дневной PnL
+
+
+=== app\bot_engine\worker.py ===
+import asyncio
+from datetime import datetime
+from app.services.trade_service import execute_trade, TradeExecutionError
+from app.bot_engine.risk import RiskManager
+from app.bot_engine.state import BotState
+from app.exchanges.base import BaseExchange
+from app.services.bot_log_service import BotLogService
+from app.db.models.bot_log import LogType
+from app.bot_engine.worker_ws import broadcast_bot_state
+
+
+class BotWorker:
+
+    def __init__(self, bot, bot_run, exchange: BaseExchange, db, redis):
+        self.bot = bot
+        self.bot_run = bot_run
+        self.exchange = exchange
+        self.db = db
+        self.redis = redis
+        self.state = BotState()
+
+        # Отложенный импорт load_strategy
+        from app.services.bot_service import load_strategy
+        self.strategy = load_strategy(bot)
+
+    async def run(self):
+        """
+        Главный цикл работы бота
+        """
+        while True:
+            try:
+                ticker = self.exchange.fetch_ticker(self.bot.symbol)
+                price = ticker["last"]
+
+                decision = self.strategy.on_tick({
+                    "price": price,
+                    "timestamp": datetime.utcnow()
+                })
+
+                risk = RiskManager(self.bot.config, self.state)
+                if not risk.allow_trade():
+                    await BotLogService.log(
+                        self.db,
+                        self.bot.id,
+                        self.bot_run.id,
+                        LogType.warning,
+                        "Trade skipped due to risk limits",
+                        price
+                    )
+                    await asyncio.sleep(5)
+                    continue
+
+                if decision == "buy" and risk.allow_entry():
+                    await self.execute("buy", price)
+                    await BotLogService.log(
+                        self.db,
+                        self.bot.id,
+                        self.bot_run.id,
+                        LogType.trade,
+                        "Buy executed",
+                        price
+                    )
+                elif decision == "sell" and self.state.position == "long":
+                    await self.execute("sell", price)
+                    await BotLogService.log(
+                        self.db,
+                        self.bot.id,
+                        self.bot_run.id,
+                        LogType.trade,
+                        "Sell executed",
+                        price
+                    )
+
+                if self.state.position == "long":
+                    if risk.should_stop_loss(price) or risk.should_take_profit(price):
+                        await self.execute("sell", price)
+                        await BotLogService.log(
+                            self.db,
+                            self.bot.id,
+                            self.bot_run.id,
+                            LogType.warning,
+                            "Position closed due to stop-loss/take-profit",
+                            price
+                        )
+
+                self.redis.set(f"bot:{self.bot.id}:state", self.state.__dict__)
+                await broadcast_bot_state(str(self.bot.user_id), self)
+
+                await asyncio.sleep(self.bot.config.get("tick_interval", 5))
+
+            except Exception as e:
+                await BotLogService.log(
+                    self.db,
+                    self.bot.id,
+                    self.bot_run.id,
+                    LogType.error,
+                    f"[BotWorker Error] {e}"
+                )
+                await asyncio.sleep(5)
+
+    async def execute(self, side, price):
+        """
+        Исполнение сделки
+        """
+        amount = self.bot.config.get("position_size", 0.01)
+        try:
+            trade = await execute_trade(self.db, self.exchange, self.bot, self.bot_run, side, amount, price)
+
+            if side == "buy":
+                self.state.position = "long"
+                self.state.entry_price = price
+            else:
+                pnl = (price - self.state.entry_price) * amount if side == "sell" else 0
+                self.state.daily_pnl += pnl
+                self.state.position = None
+                self.state.entry_price = None
+
+            self.state.trades_today += 1
+
+        except TradeExecutionError as e:
+            await BotLogService.log(
+                self.db,
+                self.bot.id,
+                self.bot_run.id,
+                LogType.error,
+                f"[TradeExecutionError] {e}"
+            )
+
+
+=== app\bot_engine\worker_ws.py ===
+import asyncio
+import json
+from app.api.v1.ws import manager
+from datetime import datetime
+
+async def broadcast_bot_state(user_id: str, bot_state):
+    """
+    Публикуем состояние бота пользователю через WebSocket
+    """
+    update = {
+        "bot_id": str(bot_state.bot.id),
+        "status": bot_state.bot.status.value,
+        "position": bot_state.state.position,
+        "entry_price": bot_state.state.entry_price,
+        "daily_pnl": bot_state.state.daily_pnl,
+        "trades_today": bot_state.state.trades_today,
+        "timestamp": datetime.utcnow().isoformat()
+    }
+    await manager.send_personal_message(user_id, update)
+
+
+=== app\bot_engine\__init__.py ===
+
+
+
+=== app\bot_engine\workers\bot_worker.py ===
+import asyncio
+from datetime import datetime
+from app.services.trade_service import execute_trade, TradeExecutionError
+from app.bot_engine.risk import RiskManager
+from app.bot_engine.state import BotState
+from app.services.bot_service import load_strategy
+from app.exchanges.base import BaseExchange
+
+class BotWorker:
+
+    def __init__(self, bot, bot_run, exchange: BaseExchange, db, redis):
+        self.bot = bot
+        self.bot_run = bot_run
+        self.exchange = exchange
+        self.db = db
+        self.redis = redis
+        self.state = BotState()
+        self.strategy = load_strategy(bot)
+
+    async def run(self):
+        while True:
+            try:
+                ticker = self.exchange.fetch_ticker(self.bot.symbol)
+                price = ticker["last"]
+
+                decision = self.strategy.on_tick({"price": price, "timestamp": datetime.utcnow()})
+                risk = RiskManager(self.bot.config, self.state)
+
+                # Проверка risk
+                if not risk.allow_trade():
+                    await asyncio.sleep(5)
+                    continue
+
+                # Buy / Sell логика
+                if decision == "buy" and risk.allow_entry():
+                    await self.execute("buy", price)
+                elif decision == "sell" and self.state.position == "long":
+                    await self.execute("sell", price)
+
+                # Stop loss / Take profit
+                if self.state.position == "long":
+                    if risk.should_stop_loss(price) or risk.should_take_profit(price):
+                        await self.execute("sell", price)
+
+                # Обновляем Redis
+                self.redis.set(f"bot:{self.bot.id}:state", self.state.__dict__)
+                await asyncio.sleep(self.bot.config.get("tick_interval", 5))
+
+            except Exception as e:
+                print(f"[BotWorker] Error: {e}")
+                await asyncio.sleep(5)
+
+    async def execute(self, side, price):
+        amount = self.bot.config.get("position_size", 0.01)
+        try:
+            trade = await execute_trade(self.db, self.exchange, self.bot, self.bot_run, side, amount, price)
+            if side == "buy":
+                self.state.position = "long"
+                self.state.entry_price = price
+            else:
+                pnl = (price - self.state.entry_price) * amount if side == "sell" else 0
+                self.state.daily_pnl += pnl
+                self.state.position = None
+                self.state.entry_price = None
+            self.state.trades_today += 1
+        except TradeExecutionError as e:
+            print(f"[TradeExecutionError] {e}")
+
+
+=== app\bot_engine\workers\trade_worker.py ===
+
+
+
+=== app\bot_engine\workers\__init__.py ===
+
+
+
+=== app\cache\redis.py ===
+
+
+
+=== app\core\celery_app.py ===
+# app/core/celery_app.py
+
+from celery import Celery
+from app.core.config import settings
+
+celery = Celery(
+    "bot_worker",
+    broker=settings.REDIS_BROKER_URL,
+    backend=settings.REDIS_BACKEND_URL,
+)
+
+celery.conf.update(
+    task_serializer="json",
+    accept_content=["json"],
+    result_serializer="json",
+    timezone="UTC",
+    enable_utc=True,
+)
+
+
+=== app\core\circuit_breaker.py ===
+
+
+
+=== app\core\config.py ===
+from pydantic_settings import BaseSettings
+from pydantic import Field
+
+
+class Settings(BaseSettings):
+    # ===============================
+    # Database
+    # ===============================
+    DATABASE_URL: str
+
+    # ===============================
+    # Redis
+    # ===============================
+    REDIS_URL: str = "redis://localhost:6379/0"
+
+    # ===============================
+    # Binance
+    # ===============================
+    BINANCE_API_KEY: str = Field(default="")
+    BINANCE_API_SECRET: str = Field(default="")
+    BINANCE_BASE_URL: str = "https://api.binance.com"
+    BINANCE_WS_BASE: str = "wss://stream.binance.com:9443"
+
+    # Rate limits
+    RATE_LIMIT_PUBLIC = 100
+    RATE_LIMIT_PUBLIC_WINDOW = 60
+
+    RATE_LIMIT_AUTH = 10
+    RATE_LIMIT_AUTH_WINDOW = 60
+
+    RATE_LIMIT_TRADING = 30
+    RATE_LIMIT_TRADING_WINDOW = 60
+
+
+    # Retry settings
+    RETRY_MAX_ATTEMPTS = 5
+    RETRY_BASE_DELAY = 0.5
+    RETRY_MAX_DELAY = 8
+    RETRY_TIMEOUT = 15
+
+    PLAN_FREE_BOT_LIMIT = 1
+    PLAN_PRO_BOT_LIMIT = 5
+
+    SHUTDOWN_TIMEOUT = 30
+    
+    # Risk settings
+    RISK_MAX_EXPOSURE_PCT = 0.30
+    RISK_MAX_DAILY_LOSS = 500
+    RISK_MAX_DRAWDOWN_PCT = 0.25
+    RISK_MAX_CONSECUTIVE_LOSSES = 5
+    RISK_COOLDOWN_SECONDS = 3600
+
+    class Config:
+        env_file = ".env"
+
+
+settings = Settings()
+
+
+=== app\core\database.py ===
+
+
+
+=== app\core\encryption.py ===
+from cryptography.fernet import Fernet
+from app.config import settings
+
+cipher = Fernet(settings.ENCRYPTION_KEY.encode())
+
+
+def encrypt_value(value: str) -> str:
+    return cipher.encrypt(value.encode()).decode()
+
+
+def decrypt_value(value: str) -> str:
+    return cipher.decrypt(value.encode()).decode()
+
+
+=== app\core\idempotency_service.py ===
+
+
+
+=== app\core\order_fsm.py ===
+
+
+
+=== app\core\pnl_service.py ===
+
+
+
+=== app\core\position_manager.py ===
+
+
+
+=== app\core\rate_limit.py ===
+
+
+
+=== app\core\recovery_engine.py ===
+
+
+
+=== app\core\risk_engine.py ===
+
+
+
+=== app\core\security.py ===
+
+
+
+=== app\core\security_tokens.py ===
+
+
+
+=== app\core\state_machine.py ===
+
+
+
+=== app\core\trading_engine.py ===
+# app/core/trading_engine.py
+
+from decimal import Decimal
+from sqlalchemy.ext.asyncio import AsyncSession
+
+from app.core.order_fsm import OrderFSM, OrderState
+from app.core.idempotency_service import IdempotencyService
+from app.core.risk_engine import RiskEngine
+from app.core.position_manager import PositionManager
+from app.core.pnl_service import PnLService
+from app.core.circuit_breaker import CircuitBreaker
+
+from app.db.models.order import Order
+from app.db.models.trade import Trade
+from app.db.models.error_log import ErrorLog
+
+
+class TradingEngine:
+
+    def __init__(self, db: AsyncSession, exchange_client):
+        self.db = db
+        self.exchange = exchange_client
+
+        self.idempotency = IdempotencyService(db)
+        self.risk = RiskEngine(db)
+        self.position_manager = PositionManager(db)
+        self.pnl_service = PnLService(db)
+        self.circuit_breaker = CircuitBreaker(db)
+
+    # ==========================================================
+    # MAIN ENTRYPOINT
+    # ==========================================================
+
+    async def place_order(
+        self,
+        user_id,
+        bot_id,
+        symbol: str,
+        side: str,
+        quantity: Decimal,
+        price: Decimal | None,
+        order_type: str,
+        balance: Decimal,
+        risk_per_trade: Decimal,
+        idempotency_key: str,
+    ):
+
+        payload = {
+            "symbol": symbol,
+            "side": side,
+            "quantity": str(quantity),
+            "price": str(price) if price else None,
+            "order_type": order_type,
+        }
+
+        # ------------------------------------------------------
+        # 1️⃣ IDEMPOTENCY CHECK
+        # ------------------------------------------------------
+
+        existing_response = await self.idempotency.check_or_create(
+            user_id=user_id,
+            key=idempotency_key,
+            scope="order_create",
+            payload=payload,
+        )
+
+        if existing_response:
+            return existing_response
+
+        try:
+            # --------------------------------------------------
+            # 2️⃣ RISK VALIDATION
+            # --------------------------------------------------
+
+            await self.risk.validate_order(
+                user_id=user_id,
+                bot_id=bot_id,
+                balance=balance,
+                risk_per_trade=risk_per_trade,
+                order_size=quantity,
+            )
+
+            # --------------------------------------------------
+            # 3️⃣ CREATE ORDER (CREATED)
+            # --------------------------------------------------
+
+            order = Order(
+                user_id=user_id,
+                bot_id=bot_id,
+                symbol=symbol,
+                side=side,
+                quantity=quantity,
+                price=price,
+                order_type=order_type,
+                status=OrderState.CREATED.value,
+            )
+
+            self.db.add(order)
+            await self.db.flush()
+
+            # --------------------------------------------------
+            # 4️⃣ SEND TO EXCHANGE
+            # --------------------------------------------------
+
+            exchange_response = await self.exchange.create_order(
+                symbol=symbol,
+                side=side,
+                quantity=quantity,
+                price=price,
+                order_type=order_type,
+            )
+
+            # --------------------------------------------------
+            # 5️⃣ UPDATE FSM -> SENT
+            # --------------------------------------------------
+
+            OrderFSM.validate_transition(
+                order.status,
+                OrderState.SENT.value,
+            )
+
+            order.status = OrderState.SENT.value
+            order.exchange_order_id = exchange_response["order_id"]
+
+            await self.db.flush()
+
+            # --------------------------------------------------
+            # 6️⃣ HANDLE INSTANT FILL
+            # --------------------------------------------------
+
+            if exchange_response.get("status") == "filled":
+                await self._handle_fill(order, exchange_response)
+
+            response = {
+                "order_id": str(order.id),
+                "exchange_order_id": order.exchange_order_id,
+                "status": order.status,
+            }
+
+            # --------------------------------------------------
+            # 7️⃣ SAVE IDEMPOTENT RESPONSE
+            # --------------------------------------------------
+
+            await self.idempotency.save_response(
+                user_id=user_id,
+                key=idempotency_key,
+                scope="order_create",
+                response=response,
+            )
+
+            await self.db.commit()
+
+            return response
+
+        except Exception as e:
+
+            await self._log_error(user_id, bot_id, e)
+            await self.db.rollback()
+            raise
+
+    # ==========================================================
+    # FILL HANDLER
+    # ==========================================================
+
+    async def _handle_fill(self, order: Order, exchange_data: dict):
+
+        # FSM → FILLED
+        OrderFSM.validate_transition(
+            order.status,
+            OrderState.FILLED.value,
+        )
+
+        order.status = OrderState.FILLED.value
+
+        filled_qty = Decimal(str(exchange_data["filled_qty"]))
+        avg_price = Decimal(str(exchange_data["avg_price"]))
+        fee = Decimal(str(exchange_data.get("fee", 0)))
+
+        # --------------------------------------------------
+        # CREATE TRADE RECORD
+        # --------------------------------------------------
+
+        trade = Trade(
+            user_id=order.user_id,
+            bot_id=order.bot_id,
+            order_id=order.id,
+            symbol=order.symbol,
+            side=order.side,
+            quantity=filled_qty,
+            price=avg_price,
+            fee=fee,
+        )
+
+        self.db.add(trade)
+        await self.db.flush()
+
+        # --------------------------------------------------
+        # POSITION UPDATE
+        # --------------------------------------------------
+
+        position = await self.position_manager.apply_trade(
+            user_id=order.user_id,
+            bot_id=order.bot_id,
+            symbol=order.symbol,
+            side=order.side,
+            quantity=filled_qty,
+            price=avg_price,
+        )
+
+        # --------------------------------------------------
+        # IF POSITION CLOSED → CALCULATE PNL
+        # --------------------------------------------------
+
+        if position.is_closed:
+
+            pnl = await self.pnl_service.calculate_pnl(
+                entry_price=position.entry_price,
+                exit_price=avg_price,
+                quantity=filled_qty,
+                side=order.side,
+            )
+
+            await self.pnl_service.check_loss(
+                user_id=order.user_id,
+                bot_id=order.bot_id,
+                pnl=pnl,
+            )
+
+            # --------------------------------------------------
+            # CIRCUIT BREAKER CHECK
+            # --------------------------------------------------
+
+            await self.circuit_breaker.check(
+                user_id=order.user_id,
+                bot_id=order.bot_id,
+            )
+
+    # ==========================================================
+    # ERROR LOGGER
+    # ==========================================================
+
+    async def _log_error(self, user_id, bot_id, error: Exception):
+
+        log = ErrorLog(
+            user_id=user_id,
+            bot_id=bot_id,
+            error_type=error.__class__.__name__,
+            message=str(error),
+            severity="error",
+        )
+
+        self.db.add(log)
+        await self.db.flush()
+
+
+=== app\core\accounting\balance_manager.py ===
+
+
+
+=== app\core\accounting\fee_engine.py ===
+
+
+
+=== app\core\accounting\loss_tracker.py ===
+
+
+
+=== app\core\accounting\mark_price_service.py ===
+
+
+
+=== app\core\accounting\unrealized_updater.py ===
+
+
+
+=== app\core\bots\bot_orchestrator.py ===
+
+
+
+=== app\core\bots\bot_runtime.py ===
+
+
+
+=== app\core\bots\bot_state.py ===
+
+
+
+=== app\core\exchange\base.py ===
+
+
+
+=== app\core\exchange\binance_stream.py ===
+
+
+
+=== app\core\exchange\exceptions.py ===
+
+
+
+=== app\core\exchange\factory.py ===
+
+
+
+=== app\core\exchange\futures_adapter.py ===
+
+
+
+=== app\core\exchange\key_manager.py ===
+
+
+
+=== app\core\exchange\metadata_service.py ===
+
+
+
+=== app\core\exchange\precision.py ===
+
+
+
+=== app\core\exchange\spot_adapter.py ===
+
+
+
+=== app\core\exchange\ws_client.py ===
+
+
+
+=== app\core\exchange\ws_handlers.py ===
+
+
+
+=== app\core\lifecycle\shutdown_manager.py ===
+
+
+
+=== app\core\market\market_event_bus.py ===
+
+
+
+=== app\core\market\market_stream_processor.py ===
+
+
+
+=== app\core\middleware\rate_limit_middleware.py ===
+
+
+
+=== app\core\middleware\subscription_middleware.py ===
+
+
+
+=== app\core\models\idempotency.py ===
+
+
+
+=== app\core\orders\enums.py ===
+
+
+
+=== app\core\orders\events.py ===
+
+
+
+=== app\core\orders\execution_handler.py ===
+
+
+
+=== app\core\orders\fsm.py ===
+
+
+
+=== app\core\orders\models.py ===
+
+
+
+=== app\core\orders\order_engine.py ===
+
+
+
+=== app\core\orders\order_event_bus.py ===
+import asyncio
+from collections import defaultdict
+from typing import Dict, Set, Callable, Awaitable
+
+from core.logging import get_logger
+
+logger = get_logger(__name__)
+
+
+class OrderEventBus:
+
+    def __init__(self):
+
+        self.subscribers: Dict[int, Set[Callable]] = defaultdict(set)
+
+        self.lock = asyncio.Lock()
+
+    async def subscribe(self, bot_id: int, handler: Callable[[dict], Awaitable]):
+
+        async with self.lock:
+
+            self.subscribers[bot_id].add(handler)
+
+            logger.info(
+                f"Order subscription added bot_id={bot_id}"
+            )
+
+    async def unsubscribe(self, bot_id: int, handler):
+
+        async with self.lock:
+
+            if bot_id in self.subscribers:
+
+                self.subscribers[bot_id].discard(handler)
+
+                if not self.subscribers[bot_id]:
+
+                    del self.subscribers[bot_id]
+
+    async def publish(self, bot_id: int, order_event: dict):
+
+        handlers = self.subscribers.get(bot_id)
+
+        if not handlers:
+            return
+
+        tasks = []
+
+        for handler in handlers:
+
+            tasks.append(
+                asyncio.create_task(handler(order_event))
+            )
+
+        if tasks:
+
+            await asyncio.gather(
+                *tasks,
+                return_exceptions=True
+            )
+
+
+order_event_bus = OrderEventBus()
+
+
+=== app\core\orders\order_event_processor.py ===
+
+
+
+=== app\core\orders\order_state.py ===
+
+
+
+=== app\core\orders\order_transitions.py ===
+
+
+
+=== app\core\orders\partial_fill.py ===
+
+
+
+=== app\core\orders\repository.py ===
+
+
+
+=== app\core\orders\service.py ===
+
+
+
+=== app\core\positions\calculator.py ===
+
+
+
+=== app\core\positions\enums.py ===
+
+
+
+=== app\core\positions\execution_bridge.py ===
+
+
+
+=== app\core\positions\funding.py ===
+
+
+
+=== app\core\positions\liquidation.py ===
+
+
+
+=== app\core\positions\manager.py ===
+from sqlalchemy import select
+from decimal import Decimal
+from app.db.models.position import Position
+from app.core.positions.enums import PositionSide, MarketType
+from app.core.positions.calculator import PositionCalculator
+from app.core.positions.liquidation import LiquidationEngine
+
+
+class PositionManager:
+
+    def __init__(self, db):
+        self.db = db
+
+    async def apply_trade(
+        self,
+        user_id,
+        bot_id,
+        symbol,
+        side,
+        quantity: Decimal,
+        price: Decimal,
+        market_type: MarketType = MarketType.SPOT,
+        leverage: Decimal = Decimal("1"),
+    ):
+
+        result = await self.db.execute(
+            select(Position).where(
+                Position.user_id == user_id,
+                Position.bot_id == bot_id,
+                Position.symbol == symbol,
+                Position.market_type == market_type,
+                Position.is_closed == False,
+            )
+        )
+
+        position = result.scalar_one_or_none()
+
+        trade_side = (
+            PositionSide.LONG if side.upper() == "BUY"
+            else PositionSide.SHORT
+        )
+
+        if not position:
+
+            position = Position(
+                user_id=user_id,
+                bot_id=bot_id,
+                symbol=symbol,
+                market_type=market_type,
+                side=trade_side,
+                quantity=quantity,
+                entry_price=price,
+                leverage=leverage,
+                margin=(quantity * price) / leverage,
+            )
+
+            if market_type == MarketType.FUTURES:
+                position.liquidation_price = LiquidationEngine.calculate_liquidation_price(
+                    trade_side,
+                    price,
+                    leverage,
+                )
+
+            self.db.add(position)
+            await self.db.flush()
+            return position
+
+        # --------------------------------------------------
+        # SAME SIDE → INCREASE POSITION
+        # --------------------------------------------------
+
+        if position.side == trade_side:
+
+            new_avg = PositionCalculator.weighted_avg_price(
+                position.quantity,
+                position.entry_price,
+                quantity,
+                price,
+            )
+
+            position.quantity += quantity
+            position.entry_price = new_avg
+
+            return position
+
+        # --------------------------------------------------
+        # OPPOSITE SIDE → CLOSE OR FLIP
+        # --------------------------------------------------
+
+        if quantity < position.quantity:
+
+            pnl = PositionCalculator.realized_pnl(
+                position.side,
+                position.entry_price,
+                price,
+                quantity,
+            )
+
+            position.realized_pnl += pnl
+            position.quantity -= quantity
+
+            return position
+
+        # FULL CLOSE
+        pnl = PositionCalculator.realized_pnl(
+            position.side,
+            position.entry_price,
+            price,
+            position.quantity,
+        )
+
+        position.realized_pnl += pnl
+        position.quantity = Decimal("0")
+        position.is_closed = True
+
+        return position
+
+
+=== app\core\positions\models.py ===
+
+
+
+=== app\core\positions\pnl_service.py ===
+
+
+
+=== app\core\positions\position_engine.py ===
+
+
+
+=== app\core\rate_limit\rate_limiter.py ===
+
+
+
+=== app\core\recovery\cold_start_sync.py ===
+
+
+
+=== app\core\recovery\order_reconciler.py ===
+
+
+
+=== app\core\recovery\position_reconciler.py ===
+
+
+
+=== app\core\recovery\recovery_engine.py ===
+
+
+
+=== app\core\recovery\snapshot_service.py ===
+
+
+
+=== app\core\recovery\startup.py ===
+
+
+
+=== app\core\retry\retry_engine.py ===
+
+
+
+=== app\core\risk\risk_engine_v2.py ===
+
+
+
+=== app\core\security\encryption.py ===
+
+
+
+=== app\core\security\__init__.py ===
+
+
+
+=== app\core\strategies\base_strategy.py ===
+
+
+
+=== app\core\strategies\dca_strategy.py ===
+
+
+
+=== app\core\strategies\ema_trend_strategy.py ===
+
+
+
+=== app\core\strategies\grid_strategy.py ===
+
+
+
+=== app\core\strategies\indicators.py ===
+
+
+
+=== app\core\strategies\strategy_registry.py ===
+
+
+
+=== app\core\strategies\strategy_utils.py ===
+
+
+
+=== app\core\subscription\subscription_enforcer.py ===
+
+
+
+=== app\db\base.py ===
+from sqlalchemy.orm import DeclarativeBase
+
+class Base(DeclarativeBase):
+    pass
+
+
+=== app\db\session.py ===
+from sqlalchemy.ext.asyncio import AsyncSession, create_async_engine
+from sqlalchemy.orm import sessionmaker
+
+from app.config import settings
+
+# Создаем асинхронный движок SQLAlchemy
+engine = create_async_engine(
+    settings.DATABASE_URL,
+    echo=True,  # для логов SQL, можно отключить в продакшн
+    future=True
+)
+
+# Создаем сессию
+AsyncSessionLocal = sessionmaker(
+    bind=engine,
+    class_=AsyncSession,
+    expire_on_commit=False
+)
+
+# Dependency для FastAPI
+async def get_db():
+    async with AsyncSessionLocal() as session:
+        try:
+            yield session
+        finally:
+            await session.close()
+
+
+=== app\db\types.py ===
+
+
+
+=== app\db\__init__.py ===
+
+
+
+=== app\db\migrations\003_trades_and_portfolio.sql ===
+
+
+
+=== app\db\models\balance.py ===
+
+
+
+=== app\db\models\bot.py ===
+from sqlalchemy import Column, String, JSON, ForeignKey, Enum
+from sqlalchemy.dialects.postgresql import UUID
+from sqlalchemy.ext.declarative import declarative_base
+from uuid import uuid4
+import enum
+from datetime import datetime
+from sqlalchemy import DateTime
+
+Base = declarative_base()
+
+class BotStatus(str, enum.Enum):
+    created = "created"
+    running = "running"
+    stopped = "stopped"
+
+class Bot(Base):
+    __tablename__ = "bots"
+
+    id = Column(UUID(as_uuid=True), primary_key=True, default=uuid4)
+    user_id = Column(UUID(as_uuid=True), ForeignKey("users.id"), nullable=False)
+    name = Column(String, nullable=False)
+    symbol = Column(String, nullable=False)  # например "BTC/USDT"
+    strategy = Column(String, nullable=False)  # "RSI", "Grid", "Manual"
+    config = Column(JSON, default={})  # настройки стратегии и risk
+    status = Column(Enum(BotStatus), default=BotStatus.created)
+    created_at = Column(DateTime, default=datetime.utcnow)
+    updated_at = Column(DateTime, default=datetime.utcnow, onupdate=datetime.utcnow)
+
+
+=== app\db\models\bot_log.py ===
+from sqlalchemy import Column, String, Float, DateTime, ForeignKey, Enum
+from sqlalchemy.dialects.postgresql import UUID
+from sqlalchemy.ext.declarative import declarative_base
+from uuid import uuid4
+from datetime import datetime
+import enum
+
+Base = declarative_base()
+
+class LogType(str, enum.Enum):
+    info = "info"
+    warning = "warning"
+    error = "error"
+    trade = "trade"
+
+class BotLog(Base):
+    __tablename__ = "bot_logs"
+
+    id = Column(UUID(as_uuid=True), primary_key=True, default=uuid4)
+    bot_id = Column(UUID(as_uuid=True), ForeignKey("bots.id"), nullable=False)
+    bot_run_id = Column(UUID(as_uuid=True), ForeignKey("bot_runs.id"), nullable=True)
+    log_type = Column(Enum(LogType), default=LogType.info)
+    message = Column(String, nullable=False)
+    price = Column(Float, nullable=True)
+    timestamp = Column(DateTime, default=datetime.utcnow)
+
+
+=== app\db\models\bot_run.py ===
+from sqlalchemy import Column, Integer, ForeignKey, String, DateTime
+from sqlalchemy.orm import relationship
+from datetime import datetime
+from app.db.base import Base
+
+class BotRun(Base):
+    __tablename__ = "bot_runs"
+
+    id = Column(Integer, primary_key=True, index=True)
+    bot_id = Column(Integer, ForeignKey("bots.id"), nullable=False)
+    status = Column(String, default="stopped")
+    started_at = Column(DateTime, default=datetime.utcnow)
+    stopped_at = Column(DateTime, nullable=True)
+
+    # relationship к боту
+    bot = relationship("Bot", back_populates="runs")
+
+
+=== app\db\models\error_log.py ===
+
+
+
+=== app\db\models\exchange_account.py ===
+from sqlalchemy import Column, String, Boolean, ForeignKey
+from sqlalchemy.dialects.postgresql import UUID
+from sqlalchemy.ext.declarative import declarative_base
+from uuid import uuid4
+from app.utils.encryption import encrypt_data, decrypt_data
+
+Base = declarative_base()
+
+class ExchangeAccount(Base):
+    __tablename__ = "exchange_accounts"
+
+    id = Column(UUID(as_uuid=True), primary_key=True, default=uuid4)
+    user_id = Column(UUID(as_uuid=True), ForeignKey("users.id"), nullable=False)
+    exchange_name = Column(String, nullable=False)
+    api_key_encrypted = Column(String, nullable=False)
+    api_secret_encrypted = Column(String, nullable=False)
+    is_active = Column(Boolean, default=True)
+
+    def set_keys(self, api_key: str, api_secret: str):
+        self.api_key_encrypted = encrypt_data(api_key)
+        self.api_secret_encrypted = encrypt_data(api_secret)
+
+    def get_keys(self):
+        return decrypt_data(self.api_key_encrypted), decrypt_data(self.api_secret_encrypted)
+
+
+=== app\db\models\funding_history.py ===
+
+
+
+=== app\db\models\idempotency_key.py ===
+
+
+
+=== app\db\models\mixins.py ===
+
+
+
+=== app\db\models\order.py ===
+
+
+
+=== app\db\models\order_history.py ===
+
+
+
+=== app\db\models\payment.py ===
+
+
+
+=== app\db\models\plan.py ===
+
+
+
+=== app\db\models\position.py ===
+
+
+
+=== app\db\models\position_snapshot.py ===
+
+
+
+=== app\db\models\risk_event.py ===
+
+
+
+=== app\db\models\subscription.py ===
+from sqlalchemy import Column, Integer, String, Float, Boolean, DateTime, ForeignKey
+from sqlalchemy.orm import relationship
+from datetime import datetime
+from app.db.base import Base
+
+class Subscription(Base):
+    __tablename__ = "subscriptions"
+
+    id = Column(Integer, primary_key=True, index=True)
+    user_id = Column(Integer, ForeignKey("users.id"), nullable=False)
+    plan = Column(String, nullable=False)  # Например "Free", "Pro"
+    price = Column(Float, nullable=False, default=0.0)
+    active = Column(Boolean, default=True)
+    started_at = Column(DateTime, default=datetime.utcnow)
+    expires_at = Column(DateTime, nullable=True)
+
+    # Связь с пользователем
+    user = relationship("User", back_populates="subscriptions")
+
+
+=== app\db\models\trade.py ===
+from sqlalchemy import Column, Integer, String, Float, DateTime, ForeignKey
+from sqlalchemy.orm import relationship
+from datetime import datetime
+from app.db.base import Base
+
+class Trade(Base):
+    __tablename__ = "trades"
+
+    id = Column(Integer, primary_key=True, index=True)
+    bot_id = Column(Integer, ForeignKey("bots.id"), nullable=False)
+    symbol = Column(String, nullable=False)
+    side = Column(String, nullable=False)  # buy/sell
+    quantity = Column(Float, nullable=False)
+    price = Column(Float, nullable=False)
+    executed_at = Column(DateTime, default=datetime.utcnow)
+
+    bot = relationship("Bot", back_populates="trades")
+
+
+=== app\db\models\user.py ===
+from sqlalchemy import Column, String, Boolean, DateTime
+from sqlalchemy.dialects.postgresql import UUID
+from sqlalchemy.ext.declarative import declarative_base
+from uuid import uuid4
+from datetime import datetime
+
+Base = declarative_base()
+
+class User(Base):
+    __tablename__ = "users"
+
+    id = Column(UUID(as_uuid=True), primary_key=True, default=uuid4)
+    email = Column(String, unique=True, nullable=False)
+    hashed_password = Column(String, nullable=False)
+    is_active = Column(Boolean, default=True)
+    created_at = Column(DateTime, default=datetime.utcnow)
+
+
+=== app\db\models\__init__.py ===
+
+
+
+=== app\dependencies\auth.py ===
+
+
+
+=== app\dependencies\subscription.py ===
+from fastapi import Depends, HTTPException
+from sqlalchemy.ext.asyncio import AsyncSession
+from sqlalchemy import select
+from datetime import datetime
+
+from app.db.session import get_db
+from app.models.subscription import Subscription
+from app.models.user import User
+from app.dependencies.auth import get_current_user  # если есть
+
+
+async def get_active_subscription(
+    db: AsyncSession = Depends(get_db),
+    current_user: User = Depends(get_current_user),
+):
+    result = await db.execute(
+        select(Subscription).where(Subscription.user_id == current_user.id)
+    )
+    subscription = result.scalar_one_or_none()
+
+    if not subscription:
+        raise HTTPException(status_code=403, detail="No subscription")
+
+    if subscription.status != "active":
+        raise HTTPException(status_code=403, detail="Subscription not active")
+
+    if subscription.current_period_end and subscription.current_period_end < datetime.utcnow():
+        raise HTTPException(status_code=403, detail="Subscription expired")
+
+    return subscription
+
+
+=== app\exchanges\base.py ===
+from abc import ABC, abstractmethod
+
+
+class BaseExchange(ABC):
+    def __init__(self, api_key: str, api_secret: str, testnet: bool):
+        self.api_key = api_key
+        self.api_secret = api_secret
+        self.testnet = testnet
+        self.client = self._init_client()
+
+    @abstractmethod
+    def _init_client(self):
+        """Инициализация клиента биржи"""
+        pass
+
+    @abstractmethod
+    def fetch_balance(self):
+        """Получить баланс"""
+        pass
+
+    @abstractmethod
+    def fetch_ticker(self, symbol: str):
+        """Получить цену символа"""
+        pass
+
+    @abstractmethod
+    def create_order(self, symbol: str, side: str, amount: float, price: float = None):
+        """Создать ордер"""
+        pass
+
+    @abstractmethod
+    def fetch_open_orders(self, symbol: str):
+        """Получить открытые ордера"""
+        pass
+
+
+=== app\exchanges\binance.py ===
+import ccxt
+from .base import BaseExchange
+
+class BinanceExchange(BaseExchange):
+
+    def _init_client(self):
+        params = {"apiKey": self.api_key, "secret": self.api_secret, "enableRateLimit": True}
+        if self.testnet:
+            params["urls"] = {
+                "api": {
+                    "public": "https://testnet.binance.vision/api",
+                    "private": "https://testnet.binance.vision/api"
+                }
+            }
+        return ccxt.binance(params)
+
+    def fetch_balance(self):
+        return self.client.fetch_balance()
+
+    def fetch_ticker(self, symbol: str):
+        return self.client.fetch_ticker(symbol)
+
+    def create_order(self, symbol: str, side: str, amount: float, price: float = None):
+        order_type = "market" if price is None else "limit"
+        return self.client.create_order(symbol, order_type, side, amount, price)
+
+    def fetch_open_orders(self, symbol: str):
+        return self.client.fetch_open_orders(symbol)
+
+
+=== app\exchanges\bybit.py ===
+
+
+
+=== app\exchanges\exchange_adapter.py ===
+
+
+
+=== app\exchanges\okx.py ===
+
+
+
+=== app\exchanges\__init__.py ===
+
+
+
+=== app\exchanges\binance\client.py ===
+
+
+
+=== app\exchanges\binance\exceptions.py ===
+
+
+
+=== app\exchanges\binance\rest.py ===
+
+
+
+=== app\exchanges\binance\websocket.py ===
+
+
+
+=== app\middleware\security_headers.py ===
+
+
+
+=== app\models\api_key.py ===
+from sqlalchemy import Column, Integer, String, ForeignKey, DateTime, Boolean
+from sqlalchemy.orm import relationship
+from datetime import datetime
+from app.db.base import Base
+
+
+class ApiKey(Base):
+    __tablename__ = "api_keys"
+
+    id = Column(Integer, primary_key=True, index=True)
+
+    user_id = Column(Integer, ForeignKey("users.id"), nullable=False)
+
+    exchange = Column(String, nullable=False)
+
+    encrypted_key = Column(String, nullable=False)
+    encrypted_secret = Column(String, nullable=False)
+
+    is_active = Column(Boolean, default=True)
+
+    created_at = Column(DateTime, default=datetime.utcnow)
+
+    user = relationship("User")
+
+
+=== app\models\audit.py ===
+
+
+
+=== app\models\bot.py ===
+from sqlalchemy import (
+    Column,
+    Integer,
+    String,
+    Boolean,
+    DateTime,
+    ForeignKey,
+    Enum,
+    JSON,
+    Float,
+    Text
+)
+from sqlalchemy.orm import relationship
+from sqlalchemy.sql import func
+from app.core.database import Base
+import enum
+
+
+class BotStatus(str, enum.Enum):
+    DRAFT = "draft"          # создан, но не запущен
+    ACTIVE = "active"        # работает
+    PAUSED = "paused"        # временно остановлен
+    STOPPED = "stopped"      # остановлен полностью
+    ERROR = "error"          # ошибка
+    ARCHIVED = "archived"    # удалён (soft delete)
+
+
+class Bot(Base):
+    __tablename__ = "bots"
+
+    id = Column(Integer, primary_key=True, index=True)
+
+    # Основная информация
+    name = Column(String(100), nullable=False)
+    description = Column(Text, nullable=True)
+
+    # Владелец
+    user_id = Column(Integer, ForeignKey("users.id", ondelete="CASCADE"), nullable=False)
+
+    # Статус
+    status = Column(
+        Enum(BotStatus),
+        default=BotStatus.DRAFT,
+        nullable=False,
+        index=True
+    )
+
+    # Биржа
+    exchange = Column(String(50), nullable=False)
+    trading_pair = Column(String(20), nullable=False)
+
+    # Настройки стратегии
+    strategy_name = Column(String(100), nullable=False)
+    strategy_version = Column(String(20), default="1.0")
+
+    strategy_config = Column(JSON, nullable=False)  # параметры стратегии
+
+    # Risk management
+    risk_per_trade = Column(Float, default=1.0)  # % депозита
+    max_drawdown = Column(Float, default=10.0)   # %
+    stop_loss = Column(Float, nullable=True)
+    take_profit = Column(Float, nullable=True)
+
+    # Runtime метрики
+    total_profit = Column(Float, default=0.0)
+    total_trades = Column(Integer, default=0)
+    win_rate = Column(Float, default=0.0)
+
+    # Soft delete
+    is_deleted = Column(Boolean, default=False)
+
+    # timestamps
+    created_at = Column(DateTime(timezone=True), server_default=func.now())
+    updated_at = Column(DateTime(timezone=True), onupdate=func.now())
+
+    # Relationships
+    user = relationship("User", back_populates="bots")
+    trades = relationship(
+        "Trade",
+        back_populates="bot",
+        cascade="all, delete-orphan"
+    )
+
+
+=== app\models\bot_run.py ===
+from sqlalchemy import Column, Integer, ForeignKey, String, DateTime
+from sqlalchemy.orm import relationship
+from datetime import datetime
+from app.db.base import Base
+
+class BotRun(Base):
+    __tablename__ = "bot_runs"
+
+    id = Column(Integer, primary_key=True, index=True)
+    bot_id = Column(Integer, ForeignKey("bots.id"), nullable=False)
+    status = Column(String, default="stopped")
+    started_at = Column(DateTime, default=datetime.utcnow)
+    stopped_at = Column(DateTime, nullable=True)
+
+    # relationship к боту
+    bot = relationship("Bot", back_populates="runs")
+
+
+=== app\models\email_verification_token.py ===
+
+
+
+=== app\models\exchange_account.py ===
+
+
+
+=== app\models\exchange_keys.py ===
+
+
+
+=== app\models\login_history.py ===
+
+
+
+=== app\models\orders.py ===
+
+
+
+=== app\models\password_reset_token.py ===
+
+
+
+=== app\models\payment.py ===
+
+
+
+=== app\models\positions.py ===
+
+
+
+=== app\models\refresh_session.py ===
+
+
+
+=== app\models\risk_event.py ===
+
+
+
+=== app\models\security_log.py ===
+
+
+
+=== app\models\security_token.py ===
+
+
+
+=== app\models\session.py ===
+
+
+
+=== app\models\subscription.py ===
+from sqlalchemy import Column, Integer, String, Boolean, DateTime, ForeignKey
+from sqlalchemy.orm import relationship
+from datetime import datetime
+from app.db.base import Base
+
+
+class Subscription(Base):
+    __tablename__ = "subscriptions"
+
+    id = Column(Integer, primary_key=True, index=True)
+
+    user_id = Column(Integer, ForeignKey("users.id"), nullable=False)
+    plan_id = Column(Integer, ForeignKey("subscription_plans.id"))
+
+    stripe_customer_id = Column(String, nullable=True)
+    stripe_subscription_id = Column(String, nullable=True)
+
+    status = Column(String, default="inactive")
+
+    current_period_start = Column(DateTime, nullable=True)
+    current_period_end = Column(DateTime, nullable=True)
+
+    cancel_at_period_end = Column(Boolean, default=False)
+
+    created_at = Column(DateTime, default=datetime.utcnow)
+
+    user = relationship("User", back_populates="subscription")
+    plan = relationship("SubscriptionPlan")
+
+
+=== app\models\subscription_plan.py ===
+from sqlalchemy import Column, Integer, String, Float, Boolean
+from app.db.base import Base
+
+
+class SubscriptionPlan(Base):
+    __tablename__ = "subscription_plans"
+
+    id = Column(Integer, primary_key=True, index=True)
+
+    name = Column(String, unique=True, nullable=False)
+
+    max_bots = Column(Integer, default=1)
+    max_leverage = Column(Float, default=1.0)
+    max_capital_per_bot = Column(Float, default=1000.0)
+
+    allowed_strategies = Column(String)  
+    # хранится как CSV: "rsi,grid,manual"
+
+    is_active = Column(Boolean, default=True)
+
+
+=== app\models\trade.py ===
+from sqlalchemy import (
+    Column,
+    Integer,
+    Float,
+    String,
+    DateTime,
+    ForeignKey,
+    Enum
+)
+from sqlalchemy.orm import relationship
+from sqlalchemy.sql import func
+from app.core.database import Base
+import enum
+
+
+class TradeSide(str, enum.Enum):
+    BUY = "buy"
+    SELL = "sell"
+
+
+class TradeStatus(str, enum.Enum):
+    OPEN = "open"
+    CLOSED = "closed"
+    CANCELLED = "cancelled"
+
+
+class Trade(Base):
+    __tablename__ = "trades"
+
+    id = Column(Integer, primary_key=True, index=True)
+
+    bot_id = Column(Integer, ForeignKey("bots.id", ondelete="CASCADE"), nullable=False)
+
+    side = Column(Enum(TradeSide), nullable=False)
+    status = Column(Enum(TradeStatus), default=TradeStatus.OPEN)
+
+    entry_price = Column(Float, nullable=False)
+    exit_price = Column(Float, nullable=True)
+
+    quantity = Column(Float, nullable=False)
+    profit = Column(Float, nullable=True)
+
+    opened_at = Column(DateTime(timezone=True), server_default=func.now())
+    closed_at = Column(DateTime(timezone=True), nullable=True)
+
+    bot = relationship("Bot", back_populates="trades")
+
+
+=== app\models\two_factor.py ===
+
+
+
+=== app\models\user.py ===
+from sqlalchemy import Column, Integer, String, Boolean, DateTime
+from sqlalchemy.orm import relationship
+from datetime import datetime
+from app.db.base import Base
+
+
+class User(Base):
+    __tablename__ = "users"
+
+    id = Column(Integer, primary_key=True, index=True)
+    email = Column(String, unique=True, index=True, nullable=False)
+    password_hash = Column(String, nullable=False)
+
+    is_active = Column(Boolean, default=True)
+    is_verified = Column(Boolean, default=False)
+
+    created_at = Column(DateTime, default=datetime.utcnow)
+
+    # relationships (отложенный импорт)
+    security = relationship(
+        "UserSecurity",
+        back_populates="user",
+        uselist=False,
+        cascade="all, delete",
+    )
+    two_factor = relationship(
+        "TwoFactorAuth",
+        back_populates="user",
+        uselist=False,
+        cascade="all, delete",
+    )
+
+
+=== app\models\user_security.py ===
+
+
+
+=== app\models\__init__.py ===
+
+
+
+=== app\routes\auth.py ===
+from fastapi import APIRouter, Depends, HTTPException, Request
+from sqlalchemy.orm import Session
+from datetime import datetime, timedelta
+import jwt
+
+from app.db.session import get_db
+from app.models.user import User
+from app.models.security_token import SecurityToken
+from app.models.login_history import LoginHistory
+from app.core.security import verify_password
+from app.core.security_tokens import create_token_pair, verify_token
+from app.core.config import settings
+
+router = APIRouter(prefix="/auth", tags=["Auth"])
+
+
+@router.post("/login")
+def login(request: Request, email: str, password: str, db: Session = Depends(get_db)):
+
+    ip = request.client.host
+    user_agent = request.headers.get("user-agent")
+
+    user = db.query(User).filter(User.email == email).first()
+
+    success = False
+
+    if user and verify_password(password, user.password_hash):
+        success = True
+
+        access_token, refresh_token, jti = create_token_pair(user.id, ip)
+
+        token_record = SecurityToken(
+            user_id=user.id,
+            jti=jti,
+            refresh_token=refresh_token,
+            ip_address=ip,
+            user_agent=user_agent,
+            expires_at=datetime.utcnow() + timedelta(days=7)
+        )
+
+        db.add(token_record)
+
+        db.add(LoginHistory(
+            user_id=user.id,
+            ip_address=ip,
+            user_agent=user_agent,
+            success=True
+        ))
+
+        db.commit()
+
+        return {
+            "access_token": access_token,
+            "refresh_token": refresh_token
+        }
+
+    db.add(LoginHistory(
+        user_id=user.id if user else None,
+        ip_address=ip,
+        user_agent=user_agent,
+        success=False
+    ))
+    db.commit()
+
+    raise HTTPException(status_code=400, detail="Invalid credentials")
+
+
+@router.post("/refresh")
+def refresh(refresh_token: str, request: Request, db: Session = Depends(get_db)):
+
+    payload = verify_token(refresh_token)
+
+    if payload.get("type") != "refresh":
+        raise HTTPException(status_code=401, detail="Invalid refresh token")
+
+    token_record = db.query(SecurityToken).filter_by(refresh_token=refresh_token).first()
+
+    if not token_record or token_record.is_revoked:
+        raise HTTPException(status_code=401, detail="Token revoked")
+
+    token_record.is_revoked = True
+
+    access_token, new_refresh_token, new_jti = create_token_pair(
+        int(payload["sub"]),
+        request.client.host
+    )
+
+    new_token_record = SecurityToken(
+        user_id=int(payload["sub"]),
+        jti=new_jti,
+        refresh_token=new_refresh_token,
+        ip_address=request.client.host,
+        user_agent=request.headers.get("user-agent"),
+        expires_at=datetime.utcnow() + timedelta(days=7)
+    )
+
+    db.add(new_token_record)
+    db.commit()
+
+    return {
+        "access_token": access_token,
+        "refresh_token": new_refresh_token
+    }
+
+
+@router.post("/logout")
+def logout(refresh_token: str, db: Session = Depends(get_db)):
+
+    token_record = db.query(SecurityToken).filter_by(refresh_token=refresh_token).first()
+
+    if token_record:
+        token_record.is_revoked = True
+        db.commit()
+
+    return {"message": "Logged out"}
+
+
+=== app\routes\security.py ===
+
+
+
+=== app\routes\two_factor.py ===
+
+
+
+=== app\runner\bot_runner.py ===
+
+
+
+=== app\runner\manager.py ===
+
+
+
+=== app\schemas\analytics.py ===
+from pydantic import BaseModel
+from typing import List
+from datetime import datetime
+
+class TradeItem(BaseModel):
+    side: str
+    price: float
+    amount: float
+    fee: float
+    time: datetime
+
+class BotStats(BaseModel):
+    total_trades: int
+    wins: int
+    losses: int
+    total_pnl: float
+
+class BotTradeHistory(BaseModel):
+    trades: List[TradeItem]
+
+
+=== app\schemas\auth.py ===
+
+
+
+=== app\schemas\bot.py ===
+from pydantic import BaseModel, Field
+from typing import Optional, Dict
+from uuid import UUID
+from datetime import datetime
+
+class BotBase(BaseModel):
+    name: str = Field(..., example="BTC Grid Bot")
+    symbol: str = Field(..., example="BTC/USDT")
+    strategy: str = Field(..., example="grid")
+    config: Optional[Dict] = Field(default_factory=dict)
+
+class BotCreate(BotBase):
+    pass
+
+class BotUpdate(BaseModel):
+    name: Optional[str]
+    config: Optional[Dict]
+
+class BotOut(BotBase):
+    id: UUID
+    user_id: UUID
+    status: str
+    created_at: datetime
+    updated_at: datetime
+
+    class Config:
+        orm_mode = True
+
+class BotStartResponse(BaseModel):
+    bot_run_id: UUID
+    status: str = "started"
+
+
+=== app\schemas\exchange.py ===
+
+
+
+=== app\schemas\subscription.py ===
+
+
+
+=== app\schemas\trade.py ===
+
+
+
+=== app\schemas\user.py ===
+
+
+
+=== app\schemas\ws.py ===
+from pydantic import BaseModel
+from typing import Optional, List
+from datetime import datetime
+
+class BotStateUpdate(BaseModel):
+    bot_id: str
+    status: str
+    position: Optional[str]
+    entry_price: Optional[float]
+    daily_pnl: float
+    trades_today: int
+    timestamp: datetime
+
+class BotTradeUpdate(BaseModel):
+    bot_id: str
+    side: str
+    price: float
+    amount: float
+    fee: float
+    time: datetime
+
+
+=== app\services\account_lock_service.py ===
+
+
+
+=== app\services\analytics_service.py ===
+from app.db.models.trade import Trade
+from sqlalchemy.future import select
+
+
+class AnalyticsService:
+
+    @staticmethod
+    async def calc_bot_pnl(db, bot_id):
+        """Вычисляет суммарный PnL бота"""
+        result = await db.execute(select(Trade).where(Trade.bot_id == bot_id))
+        trades = result.scalars().all()
+
+        pnl = 0
+        for t in trades:
+            if t.side == "buy":
+                pnl -= t.price * t.amount + t.fee
+            else:  # sell
+                pnl += t.price * t.amount - t.fee
+        return pnl
+
+    @staticmethod
+    async def bot_stats(db, bot_id):
+        """Статистика бота: всего сделок, выигрышей, проигрышей, PnL"""
+        result = await db.execute(select(Trade).where(Trade.bot_id == bot_id))
+        trades = result.scalars().all()
+
+        total_pnl = await AnalyticsService.calc_bot_pnl(db, bot_id)
+
+        # wins = сделки sell, где цена продажи > цена покупки
+        wins = 0
+        losses = 0
+        for t in trades:
+            if t.side == "sell":
+                # получаем соответствующую покупку (упрощенно берем цену entry)
+                # здесь можно улучшить с учетом позиции
+                if t.price > t.price:  # временно placeholder
+                    wins += 1
+                else:
+                    losses += 1
+
+        losses = len(trades) - wins
+
+        return {
+            "total_trades": len(trades),
+            "wins": wins,
+            "losses": losses,
+            "total_pnl": total_pnl
+        }
+
+    @staticmethod
+    async def get_trade_history(db, bot_id):
+        """Возвращает историю всех сделок бота"""
+        result = await db.execute(
+            select(Trade)
+            .where(Trade.bot_id == bot_id)
+            .order_by(Trade.executed_at)
+        )
+        trades = result.scalars().all()
+
+        return [
+            {
+                "side": t.side,
+                "price": float(t.price),
+                "amount": float(t.amount),
+                "fee": float(t.fee),
+                "time": t.executed_at.isoformat()
+            } for t in trades
+        ]
+
+
+=== app\services\audit_service.py ===
+
+
+
+=== app\services\auth_service.py ===
+
+
+
+=== app\services\bot_engine.py ===
+
+
+
+=== app\services\bot_log_service.py ===
+from app.db.models.bot_log import BotLog, LogType
+from sqlalchemy.ext.asyncio import AsyncSession
+from datetime import datetime
+
+class BotLogService:
+
+    @staticmethod
+    async def log(db: AsyncSession, bot_id, bot_run_id=None, log_type: LogType = LogType.info, message: str = "", price: float = None):
+        log_entry = BotLog(
+            bot_id=bot_id,
+            bot_run_id=bot_run_id,
+            log_type=log_type,
+            message=message,
+            price=price,
+            timestamp=datetime.utcnow()
+        )
+        db.add(log_entry)
+        await db.commit()
+
+
+=== app\services\bot_service.py ===
+from sqlalchemy.ext.asyncio import AsyncSession
+from sqlalchemy import select, update
+from fastapi import HTTPException
+from app.models.bot import Bot, BotStatus
+from app.schemas.bot import BotCreateSchema
+from app.models.user import User
+from app.core.redis import get_redis
+import json
+
+
+class BotService:
+
+    def __init__(self, db: AsyncSession):
+        self.db = db
+
+    # ==========================================
+    # CREATE BOT
+    # ==========================================
+
+    async def create_bot(self, user: User, data: BotCreateSchema) -> Bot:
+
+        # SaaS restriction example
+        if user.subscription == "free":
+            result = await self.db.execute(
+                select(Bot).where(
+                    Bot.user_id == user.id,
+                    Bot.is_deleted == False
+                )
+            )
+            bots = result.scalars().all()
+            if len(bots) >= 1:
+                raise HTTPException(
+                    status_code=403,
+                    detail="Free plan allows only 1 bot"
+                )
+
+        bot = Bot(
+            user_id=user.id,
+            name=data.name,
+            description=data.description,
+            exchange=data.exchange.value,
+            trading_pair=data.trading_pair,
+            strategy_name=data.strategy_name,
+            strategy_config=data.strategy_config,
+            risk_per_trade=data.risk_per_trade,
+            max_drawdown=data.max_drawdown,
+            stop_loss=data.stop_loss,
+            take_profit=data.take_profit,
+            status=BotStatus.STOPPED
+        )
+
+        self.db.add(bot)
+        await self.db.commit()
+        await self.db.refresh(bot)
+
+        return bot
+
+    # ==========================================
+    # START BOT
+    # ==========================================
+
+    async def start_bot(self, bot_id: int, user: User) -> Bot:
+
+        bot = await self._get_user_bot(bot_id, user)
+
+        if bot.status == BotStatus.ACTIVE:
+            raise HTTPException(400, "Bot already active")
+
+        bot.status = BotStatus.ACTIVE
+        await self.db.commit()
+        await self.db.refresh(bot)
+
+        # 🔥 Publish event to Bot Runner service
+        redis = get_redis()
+        await redis.publish(
+            "bot_events",
+            json.dumps({
+                "event": "start",
+                "bot_id": bot.id
+            })
+        )
+
+        return bot
+
+    # ==========================================
+    # PAUSE BOT
+    # ==========================================
+
+    async def pause_bot(self, bot_id: int, user: User) -> Bot:
+
+        bot = await self._get_user_bot(bot_id, user)
+
+        if bot.status != BotStatus.ACTIVE:
+            raise HTTPException(400, "Bot not active")
+
+        bot.status = BotStatus.PAUSED
+        await self.db.commit()
+        await self.db.refresh(bot)
+
+        redis = get_redis()
+        await redis.publish(
+            "bot_events",
+            json.dumps({
+                "event": "pause",
+                "bot_id": bot.id
+            })
+        )
+
+        return bot
+
+    # ==========================================
+    # STOP BOT
+    # ==========================================
+
+    async def stop_bot(self, bot_id: int, user: User) -> Bot:
+
+        bot = await self._get_user_bot(bot_id, user)
+
+        if bot.status not in [BotStatus.ACTIVE, BotStatus.PAUSED]:
+            raise HTTPException(400, "Bot not running")
+
+        bot.status = BotStatus.STOPPED
+        await self.db.commit()
+        await self.db.refresh(bot)
+
+        redis = get_redis()
+        await redis.publish(
+            "bot_events",
+            json.dumps({
+                "event": "stop",
+                "bot_id": bot.id
+            })
+        )
+
+        return bot
+
+    # ==========================================
+    # ARCHIVE BOT
+    # ==========================================
+
+    async def archive_bot(self, bot_id: int, user: User):
+
+        bot = await self._get_user_bot(bot_id, user)
+
+        bot.is_deleted = True
+        bot.status = BotStatus.ARCHIVED
+
+        await self.db.commit()
+
+    # ==========================================
+    # LIST USER BOTS
+    # ==========================================
+
+    async def get_user_bots(self, user: User):
+
+        result = await self.db.execute(
+            select(Bot).where(
+                Bot.user_id == user.id,
+                Bot.is_deleted == False
+            )
+        )
+
+        return result.scalars().all()
+
+    # ==========================================
+    # PRIVATE HELPER
+    # ==========================================
+
+    async def _get_user_bot(self, bot_id: int, user: User) -> Bot:
+
+        result = await self.db.execute(
+            select(Bot).where(
+                Bot.id == bot_id,
+                Bot.user_id == user.id,
+                Bot.is_deleted == False
+            )
+        )
+
+        bot = result.scalar_one_or_none()
+
+        if not bot:
+            raise HTTPException(404, "Bot not found")
+
+        return bot
+
+
+=== app\services\email_service.py ===
+
+
+
+=== app\services\encryption.py ===
+
+
+
+=== app\services\exchange_key_service.py ===
+from app.db.models.exchange_account import ExchangeAccount
+from app.db.session import AsyncSession
+
+class ExchangeKeyService:
+
+    @staticmethod
+    async def create_exchange_account(db: AsyncSession, user_id, exchange_name, api_key, api_secret):
+        account = ExchangeAccount(
+            user_id=user_id,
+            exchange_name=exchange_name
+        )
+        account.set_keys(api_key, api_secret)
+        db.add(account)
+        await db.commit()
+        await db.refresh(account)
+        return account
+
+    @staticmethod
+    async def get_user_accounts(db: AsyncSession, user_id):
+        result = await db.execute(
+            "SELECT * FROM exchange_accounts WHERE user_id=:uid", {"uid": str(user_id)}
+        )
+        accounts = result.scalars().all()
+        return accounts
+
+    @staticmethod
+    async def delete_account(db: AsyncSession, account_id):
+        result = await db.execute(
+            "SELECT * FROM exchange_accounts WHERE id=:aid", {"aid": str(account_id)}
+        )
+        account = result.scalar_one_or_none()
+        if account:
+            await db.delete(account)
+            await db.commit()
+            return True
+        return False
+
+
+=== app\services\exchange_service.py ===
+
+
+
+=== app\services\exchange_validator.py ===
+
+
+
+=== app\services\payment_service.py ===
+import stripe
+from app.config import settings
+from app.db.models.subscription import Subscription  # убедись, что файл subscription.py есть
+from datetime import datetime, timedelta
+
+# Используем правильный ключ
+stripe.api_key = settings.STRIPE_SECRET_KEY
+
+
+class PaymentService:
+
+    @staticmethod
+    def create_checkout(user, plan, success_url, cancel_url):
+        session = stripe.checkout.Session.create(
+            payment_method_types=["card"],
+            line_items=[{
+                "price_data": {
+                    "currency": "usd",
+                    "product_data": {"name": plan.name},
+                    "unit_amount": int(plan.price_monthly * 100)
+                },
+                "quantity": 1
+            }],
+            mode="subscription",
+            customer_email=user.email,
+            success_url=success_url,
+            cancel_url=cancel_url
+        )
+        return session
+
+    @staticmethod
+    def handle_webhook(payload, sig_header, db):
+        event = stripe.Webhook.construct_event(
+            payload, sig_header, settings.STRIPE_WEBHOOK_SECRET
+        )
+
+        if event["type"] == "checkout.session.completed":
+            session = event["data"]["object"]
+            user_email = session["customer_email"]
+
+            sub = Subscription(
+                user_id=session["client_reference_id"],  # ID пользователя
+                plan_id=session["metadata"]["plan_id"],
+                status="active",
+                started_at=datetime.utcnow(),
+                expires_at=datetime.utcnow() + timedelta(days=30),
+                auto_renew=True
+            )
+            db.add(sub)
+            db.commit()
+            return sub
+
+
+=== app\services\risk_engine.py ===
+
+
+
+=== app\services\security_logger.py ===
+
+
+
+=== app\services\stripe_service.py ===
+import stripe
+from datetime import datetime
+from sqlalchemy.ext.asyncio import AsyncSession
+from sqlalchemy import select
+from app.models.subscription import Subscription
+from app.models.user import User
+from app.config import settings
+
+stripe.api_key = settings.STRIPE_SECRET_KEY
+
+
+async def handle_checkout_completed(session: AsyncSession, event: dict):
+    data = event["data"]["object"]
+
+    customer_id = data["customer"]
+    subscription_id = data["subscription"]
+
+    result = await session.execute(
+        select(User).where(User.stripe_customer_id == customer_id)
+    )
+    user = result.scalar_one_or_none()
+
+    if not user:
+        return
+
+    result = await session.execute(
+        select(Subscription).where(Subscription.user_id == user.id)
+    )
+    subscription = result.scalar_one_or_none()
+
+    if not subscription:
+        subscription = Subscription(
+            user_id=user.id,
+            stripe_customer_id=customer_id,
+            stripe_subscription_id=subscription_id,
+            plan_name="default",
+            status="active",
+        )
+        session.add(subscription)
+    else:
+        subscription.stripe_subscription_id = subscription_id
+        subscription.status = "active"
+
+    await session.commit()
+
+
+async def handle_subscription_updated(session: AsyncSession, event: dict):
+    data = event["data"]["object"]
+
+    subscription_id = data["id"]
+    status = data["status"]
+
+    result = await session.execute(
+        select(Subscription).where(
+            Subscription.stripe_subscription_id == subscription_id
+        )
+    )
+    subscription = result.scalar_one_or_none()
+
+    if not subscription:
+        return
+
+    subscription.status = status
+    subscription.cancel_at_period_end = data.get("cancel_at_period_end", False)
+
+    subscription.current_period_start = datetime.fromtimestamp(
+        data["current_period_start"]
+    )
+    subscription.current_period_end = datetime.fromtimestamp(
+        data["current_period_end"]
+    )
+
+    await session.commit()
+
+
+async def handle_subscription_deleted(session: AsyncSession, event: dict):
+    data = event["data"]["object"]
+    subscription_id = data["id"]
+
+    result = await session.execute(
+        select(Subscription).where(
+            Subscription.stripe_subscription_id == subscription_id
+        )
+    )
+    subscription = result.scalar_one_or_none()
+
+    if not subscription:
+        return
+
+    subscription.status = "canceled"
+
+    await session.commit()
+
+
+=== app\services\subscription_enforcer.py ===
+from fastapi import HTTPException
+from sqlalchemy.ext.asyncio import AsyncSession
+from sqlalchemy import select, func
+
+from app.models.bot import Bot
+from app.models.subscription import Subscription
+
+
+async def enforce_bot_creation_limits(
+    db: AsyncSession,
+    subscription: Subscription,
+    strategy: str,
+    leverage: float,
+    capital: float,
+):
+    plan = subscription.plan
+
+    if not plan:
+        raise HTTPException(status_code=403, detail="No plan assigned")
+
+    # 1️⃣ Проверка количества активных ботов
+    result = await db.execute(
+        select(func.count(Bot.id)).where(
+            Bot.user_id == subscription.user_id,
+            Bot.is_active == True
+        )
+    )
+    active_bots = result.scalar()
+
+    if active_bots >= plan.max_bots:
+        raise HTTPException(
+            status_code=403,
+            detail="Bot limit reached for your plan"
+        )
+
+    # 2️⃣ Проверка стратегии
+    allowed = plan.allowed_strategies.split(",")
+    if strategy not in allowed:
+        raise HTTPException(
+            status_code=403,
+            detail="Strategy not allowed for your plan"
+        )
+
+    # 3️⃣ Проверка leverage
+    if leverage > plan.max_leverage:
+        raise HTTPException(
+            status_code=403,
+            detail="Leverage exceeds plan limit"
+        )
+
+    # 4️⃣ Проверка капитала
+    if capital > plan.max_capital_per_bot:
+        raise HTTPException(
+            status_code=403,
+            detail="Capital exceeds plan limit"
+        )
+
+
+=== app\services\threat_detector.py ===
+
+
+
+=== app\services\token_service.py ===
+
+
+
+=== app\services\trade_executor.py ===
+import asyncio
+from typing import List
+from app.strategies.rsi import RSIStrategy
+from app.strategies.grid import GridStrategy
+
+
+class TradeExecutor:
+
+    def __init__(self, strategy_type: str, config: dict):
+        self.strategy = self._load_strategy(strategy_type, config)
+        self.prices: List[float] = []
+
+    def _load_strategy(self, strategy_type: str, config: dict):
+
+        if strategy_type == "rsi":
+            return RSIStrategy(config)
+
+        if strategy_type == "grid":
+            return GridStrategy(config)
+
+        raise ValueError("Unknown strategy type")
+
+    async def on_price_update(self, price: float):
+
+        self.prices.append(price)
+
+        # Ограничим память
+        if len(self.prices) > 500:
+            self.prices.pop(0)
+
+        signal = await self.strategy.generate_signal(self.prices)
+
+        if signal == "buy":
+            await self.execute_buy(price)
+
+        elif signal == "sell":
+            await self.execute_sell(price)
+
+    async def execute_buy(self, price: float):
+        print(f"BUY at {price}")
+
+    async def execute_sell(self, price: float):
+        print(f"SELL at {price}")
+
+
+=== app\services\trade_service.py ===
+from app.db.models.trade import Trade
+from datetime import datetime
+
+
+class TradeExecutionError(Exception):
+    pass
+
+
+async def execute_trade(db, exchange, bot, bot_run, side, amount, price=None):
+    """
+    Выполняет сделку на бирже и сохраняет результат в БД
+    """
+    try:
+        # Создаём ордер на бирже
+        order = exchange.create_order(bot.symbol, side, amount, price)
+    except Exception as e:
+        raise TradeExecutionError(str(e))
+
+    # Сохраняем сделку в БД
+    trade = Trade(
+        bot_id=bot.id,
+        bot_run_id=bot_run.id,
+        exchange_trade_id=order["id"],
+        side=side,
+        price=order.get("price", price),
+        amount=order.get("amount", amount),
+        fee=order.get("fee", {}).get("cost", 0),
+        symbol=bot.symbol,
+        executed_at=datetime.utcnow()
+    )
+
+    db.add(trade)
+    await db.commit()
+
+    return trade
+
+
+=== app\services\trading_engine.py ===
+
+
+
+=== app\services\two_factor_service.py ===
+
+
+
+=== app\services\__init__.py ===
+
+
+
+=== app\strategies\base.py ===
+from abc import ABC, abstractmethod
+
+class BaseStrategy(ABC):
+
+    def __init__(self, config: dict):
+        self.config = config
+
+    @abstractmethod
+    def on_tick(self, market_data: dict) -> str:
+        """
+        Return 'buy', 'sell' or 'hold'
+        """
+        pass
+
+
+=== app\strategies\ema.py ===
+
+
+
+=== app\strategies\factory.py ===
+
+
+
+=== app\strategies\grid.py ===
+from .base import BaseStrategy
+
+class GridStrategy(BaseStrategy):
+    """
+    Простая стратегия Grid:
+    - Разбивает цену на сетку
+    - Покупает на нижней границе, продает на верхней
+    """
+    def __init__(self, config: dict):
+        super().__init__(config)
+        self.grid_size = config.get("grid_size", 10)  # количество уровней
+        self.step = config.get("step", 100)  # шаг цены между уровнями
+        self.last_order_price = None
+        self.position = None
+
+    def on_tick(self, market_data: dict) -> str:
+        price = market_data["price"]
+
+        if self.position is None:
+            # Нет позиции — ждем ближайшего нижнего уровня
+            if self.last_order_price is None:
+                self.last_order_price = price
+            if price <= self.last_order_price:
+                self.position = "long"
+                self.last_order_price = price
+                return "buy"
+            return "hold"
+
+        elif self.position == "long":
+            # Есть позиция — продаем при достижении верхнего уровня
+            if price >= self.last_order_price + self.step:
+                self.position = None
+                self.last_order_price = price
+                return "sell"
+            return "hold"
+
+
+=== app\strategies\manual.py ===
+from .base import BaseStrategy
+
+class ManualStrategy(BaseStrategy):
+    """
+    Ручное управление — всегда 'hold'.
+    Используется, если решения принимает пользователь.
+    """
+    def on_tick(self, market_data: dict) -> str:
+        return "hold"
+
+
+=== app\strategies\moving_average.py ===
+
+
+
+=== app\strategies\rsi.py ===
+import pandas as pd
+from .base import BaseStrategy
+
+class RSIStrategy(BaseStrategy):
+
+    def __init__(self, config: dict):
+        super().__init__(config)
+        self.period = config.get("period", 14)
+        self.overbought = config.get("overbought", 70)
+        self.oversold = config.get("oversold", 30)
+        self.prices = []
+
+    def on_tick(self, market_data: dict) -> str:
+        price = market_data["price"]
+        self.prices.append(price)
+
+        if len(self.prices) < self.period:
+            return "hold"
+
+        rsi = self._calculate_rsi()
+
+        if rsi < self.oversold:
+            return "buy"
+        if rsi > self.overbought:
+            return "sell"
+        return "hold"
+
+    def _calculate_rsi(self) -> float:
+        series = pd.Series(self.prices[-self.period:])
+        delta = series.diff()
+        gain = delta.clip(lower=0).mean()
+        loss = -delta.clip(upper=0).mean()
+        if loss == 0:
+            return 100
+        rs = gain / loss
+        return 100 - (100 / (1 + rs))
+
+
+=== app\strategies\__init__.py ===
+
+
+
+=== app\tasks\bot_tasks.py ===
+
+
+
+=== app\trading\engine.py ===
+import asyncio
+import logging
+from typing import Optional
+from decimal import Decimal, getcontext
+from uuid import uuid4
+
+from app.trading.core.state_machine import OrderStateMachine
+from app.trading.core.position_manager import PositionManager
+from app.trading.core.idempotency import IdempotencyRegistry
+from app.trading.core.precision_loader import PrecisionLoader
+
+from app.trading.risk.circuit_breaker import CircuitBreaker
+from app.trading.accounting.pnl_engine import PnLEngine
+from app.trading.recovery.cold_start import ColdStartRecovery
+from app.trading.exchange.manager import ExchangeManager
+from app.trading.logging.order_logger import OrderLogger
+
+from app.trading.market.market_data import MarketDataBus
+from app.trading.bots.bot_manager import BotManager
+
+from app.trading.strategies.moving_average import MovingAverageStrategy
+from app.trading.strategies.rsi import RSIStrategy
+from app.trading.strategies.grid import GridStrategy
+
+from app.trading.persistence.bot_repository import BotRepository
+from app.trading.persistence.trade_repository import TradeRepository
+from app.trading.persistence.portfolio_repository import PortfolioRepository
+
+from core.orders.order_event_processor import order_event_processor
+
+getcontext().prec = 28
+
+logger = logging.getLogger("trading_engine")
+
+
+class TradingEngine:
+
+    def __init__(self, db, market_type: str = "spot"):
+
+        self.market_type = market_type.lower()
+
+        # Core
+        self.state_machine = OrderStateMachine()
+        self.positions = PositionManager()
+        self.idempotency = IdempotencyRegistry()
+
+        # Risk
+        self.pnl_engine = PnLEngine()
+        self.circuit_breaker = CircuitBreaker()
+
+        # Exchange
+        self.exchange_manager = ExchangeManager(
+            market_type=self.market_type
+        )
+
+        self.precision_loader: Optional[PrecisionLoader] = None
+
+        # Recovery
+        self.recovery = ColdStartRecovery()
+
+        # Bots
+        self.market_bus = MarketDataBus()
+        self.bot_manager = BotManager(self.market_bus)
+
+        # Persistence
+        self.bot_repository = BotRepository(db)
+        self.trade_repository = TradeRepository(db)
+        self.portfolio_repository = PortfolioRepository(db)
+
+        # Runtime
+        self._running = False
+        self._ws_task: Optional[asyncio.Task] = None
+        self._lock = asyncio.Lock()
+
+    # ==========================================================
+    # LIFECYCLE
+    # ==========================================================
+
+    async def start(self):
+
+        if self._running:
+            return
+
+        logger.info(f"Starting Trading Engine ({self.market_type})")
+
+        await self.exchange_manager.initialize()
+
+        self.precision_loader = PrecisionLoader(
+            self.exchange_manager.client
+        )
+
+        await self.precision_loader.load()
+
+        await self.recovery.sync_all(
+            positions=self.positions,
+            state_machine=self.state_machine,
+            exchange=self.exchange_manager.client
+        )
+
+        await self.sync_positions()
+
+        # Restore bots
+        await self.restore_bots()
+
+        self._running = True
+
+        self._ws_task = asyncio.create_task(
+            self._user_stream_loop()
+        )
+
+        logger.info("Trading Engine started")
+
+    async def shutdown(self):
+
+        logger.info("Shutting down engine")
+
+        self._running = False
+
+        if self._ws_task:
+
+            self._ws_task.cancel()
+
+            try:
+                await self._ws_task
+            except asyncio.CancelledError:
+                pass
+
+        await self.bot_manager.stop_all()
+        await self.exchange_manager.shutdown()
+
+        logger.info("Engine stopped")
+
+    # ==========================================================
+    # BOT RESTORE
+    # ==========================================================
+
+    async def restore_bots(self):
+
+        bots = await self.bot_repository.get_active_bots()
+
+        for bot in bots:
+
+            strategy_type = bot["strategy"]
+            symbol = bot["symbol"]
+            config = bot["config"]
+            bot_id = str(bot["id"])
+
+            await self.create_bot(
+                bot_id=bot_id,
+                strategy_type=strategy_type,
+                symbol=symbol,
+                config=config
+            )
+
+            await self.bot_manager.start_bot(bot_id)
+
+        logger.info(f"Restored {len(bots)} bots")
+
+    # ==========================================================
+    # BOT MANAGEMENT
+    # ==========================================================
+
+    async def create_bot(
+        self,
+        bot_id: str,
+        strategy_type: str,
+        symbol: str,
+        config: dict
+    ):
+
+        if strategy_type == "MA":
+            strategy = MovingAverageStrategy(symbol, config)
+
+        elif strategy_type == "RSI":
+            strategy = RSIStrategy(symbol, config)
+
+        elif strategy_type == "GRID":
+            strategy = GridStrategy(symbol, config)
+
+        else:
+            raise ValueError("Unknown strategy")
+
+        await self.bot_manager.create_bot(
+            bot_id,
+            strategy,
+            self
+        )
+
+    # ==========================================================
+    # SIGNAL EXECUTION
+    # ==========================================================
+
+    async def execute_signal(
+        self,
+        symbol: str,
+        side: str,
+        quantity: Decimal
+    ):
+
+        return await self.place_order(
+            symbol=symbol,
+            side=side,
+            quantity=quantity,
+            order_type="MARKET"
+        )
+
+    # ==========================================================
+    # ORDER PLACEMENT
+    # ==========================================================
+
+    async def place_order(
+        self,
+        symbol: str,
+        side: str,
+        quantity: Decimal,
+        order_type: str = "MARKET",
+        price: Optional[Decimal] = None,
+        reduce_only: bool = False,
+        client_order_id: Optional[str] = None
+    ):
+
+        if not self._running:
+            raise RuntimeError("Engine not running")
+
+        async with self._lock:
+
+            if client_order_id is None:
+                client_order_id = str(uuid4())
+
+            if not self.idempotency.register_once(client_order_id):
+                raise RuntimeError("Duplicate order prevented")
+
+            await self.circuit_breaker.evaluate_before_trade()
+
+            filters = self.precision_loader.get(symbol)
+
+            if not filters:
+                raise RuntimeError("Precision not loaded")
+
+            quantity, price = self._apply_precision(
+                filters,
+                quantity,
+                price
+            )
+
+            payload = {
+                "symbol": symbol,
+                "side": side,
+                "type": order_type,
+                "quantity": str(quantity),
+                "newClientOrderId": client_order_id
+            }
+
+            if price:
+                payload["price"] = str(price)
+
+            if self.market_type == "futures":
+                payload["reduceOnly"] = reduce_only
+
+            order = await self._retry_api_call(
+                self.exchange_manager.client.create_order,
+                **payload
+            )
+
+            order_id = str(order["orderId"])
+
+            self.state_machine.set_initial(
+                order_id,
+                client_order_id
+            )
+
+            OrderLogger.log_event(order)
+
+            return order
+
+    # ==========================================================
+    # WEBSOCKET LOOP
+    # ==========================================================
+
+    async def _user_stream_loop(self):
+
+        backoff = 1
+
+        while self._running:
+
+            try:
+
+                await self.exchange_manager.client.user_stream(
+                    self.handle_ws_event
+                )
+
+                backoff = 1
+
+            except asyncio.CancelledError:
+                break
+
+            except Exception:
+
+                logger.exception("WS disconnected")
+
+                await asyncio.sleep(backoff)
+
+                backoff = min(backoff * 2, 30)
+
+    async def handle_ws_event(self, event: dict):
+
+        if not self._running:
+            return
+
+        try:
+
+            event_type = event.get("e")
+
+            if event_type == "trade":
+
+                symbol = event["s"]
+                price = Decimal(event["p"])
+
+                await self.market_bus.publish(symbol, price)
+
+                return
+
+            if event_type == "executionReport":
+
+                await self._handle_execution_report(event)
+
+            if event_type == "ACCOUNT_UPDATE":
+
+                await self._handle_account_update(event)
+
+        except Exception:
+
+            self.circuit_breaker.register_api_error()
+            logger.exception("WS event failed")
+
+    # ==========================================================
+    # EXECUTION REPORT
+    # ==========================================================
+
+    async def _handle_execution_report(self, event: dict):
+
+        order_id = str(event.get("i"))
+        status = event.get("X")
+        symbol = event.get("s")
+        side = event.get("S")
+
+        filled_qty = Decimal(event.get("l", "0"))
+        fill_price = Decimal(event.get("L", "0"))
+        fee = Decimal(event.get("n", "0"))
+
+        user_id = event.get("u")
+        bot_id = event.get("b")
+
+        self.state_machine.safe_transition(order_id, status)
+
+        if filled_qty > 0:
+
+            result = self.positions.update_from_fill(
+                symbol=symbol,
+                side=side,
+                fill_qty=filled_qty,
+                fill_price=fill_price,
+                fee=fee
+            )
+
+            await self.pnl_engine.process_fill(result)
+
+            await self.circuit_breaker.evaluate_after_trade(
+                result.realized_pnl
+            )
+
+            await self.trade_repository.save_trade(
+                user_id=user_id,
+                bot_id=bot_id,
+                symbol=symbol,
+                side=side,
+                quantity=filled_qty,
+                price=fill_price,
+                fee=fee,
+                realized_pnl=result.realized_pnl
+            )
+
+        await order_event_processor.process_order_update(event)
+
+        OrderLogger.log_event(event)
+
+    async def _handle_account_update(self, event: dict):
+
+        logger.info("Account update received")
+
+    # ==========================================================
+    # POSITION SYNC
+    # ==========================================================
+
+    async def sync_positions(self):
+
+        if self.market_type == "spot":
+
+            balances = await self.exchange_manager.client.get_account()
+            self.positions.sync_spot(balances)
+
+        else:
+
+            positions = await self.exchange_manager.client.get_positions()
+            self.positions.sync_futures(positions)
+
+        logger.info("Positions synced")
+
+    # ==========================================================
+    # RETRY
+    # ==========================================================
+
+    async def _retry_api_call(self, func, *args, retries=3, **kwargs):
+
+        delay = 1
+
+        for attempt in range(retries):
+
+            try:
+                return await func(*args, **kwargs)
+
+            except Exception as e:
+
+                if attempt == retries - 1:
+                    raise e
+
+                await asyncio.sleep(delay)
+
+                delay *= 2
+
+    # ==========================================================
+    # PRECISION
+    # ==========================================================
+
+    def _apply_precision(self, filters, quantity, price):
+
+        step = Decimal(filters["stepSize"])
+        tick = Decimal(filters["tickSize"])
+        min_qty = Decimal(filters["minQty"])
+        min_notional = Decimal(filters["minNotional"])
+
+        qty = (quantity // step) * step
+
+        if qty < min_qty:
+            raise ValueError("Below minQty")
+
+        if price:
+
+            prc = (price // tick) * tick
+
+            if qty * prc < min_notional:
+                raise ValueError("Below minNotional")
+
+        else:
+
+            prc = None
+
+        return qty, prc
+
+
+=== app\trading\accounting\pnl_engine.py ===
+
+
+
+=== app\trading\bots\bot_manager.py ===
+
+
+
+=== app\trading\bots\bot_runtime.py ===
+
+
+
+=== app\trading\bots\bot_worker.py ===
+
+
+
+=== app\trading\core\precision_loader.py ===
+
+
+
+=== app\trading\exchange\binance_client.py ===
+
+
+
+=== app\trading\exchange\manager.py ===
+
+
+
+=== app\trading\logging\order_logger.py ===
+import logging
+
+logger = logging.getLogger("order_flow")
+
+
+class OrderLogger:
+
+    @staticmethod
+    def log_event(event: dict):
+        logger.info(f"ORDER EVENT: {event}")
+
+
+=== app\trading\market\market_data.py ===
+
+
+
+=== app\trading\persistence\bot_repository.py ===
+
+
+
+=== app\trading\persistence\portfolio_repository.py ===
+
+
+
+=== app\trading\persistence\trade_repository.py ===
+
+
+
+=== app\trading\recovery\cold_start.py ===
+
+
+
+=== app\trading\risk\circuit_breaker.py ===
+
+
+
+=== app\trading\signals\signal.py ===
+
+
+
+=== app\trading\strategies\base.py ===
+
+
+
+=== app\trading\strategies\dca.py ===
+import logging
+from decimal import Decimal
+from typing import Dict, Any
+
+from app.trading.strategies.base import StrategyBase
+
+
+logger = logging.getLogger("strategy_dca")
+
+
+class DCAStrategy(StrategyBase):
+    """
+    Dollar Cost Averaging strategy.
+
+    Logic:
+    - Open initial position
+    - Add orders when price drops by step %
+    - Close position when TP reached
+    """
+
+    def __init__(self, symbol: str, config: Dict[str, Any]):
+
+        super().__init__(symbol, config)
+
+        self.base_order_size: Decimal = Decimal(str(config["base_order_size"]))
+        self.safety_order_size: Decimal = Decimal(str(config["safety_order_size"]))
+
+        self.price_step: Decimal = Decimal(str(config["price_step"])) / Decimal("100")
+        self.take_profit: Decimal = Decimal(str(config["take_profit"])) / Decimal("100")
+
+        self.max_orders: int = int(config["max_orders"])
+
+        self.current_orders = 0
+        self.avg_price: Decimal | None = None
+        self.total_qty = Decimal("0")
+
+        self._last_entry_price: Decimal | None = None
+
+    # ==========================================================
+    # CONFIG VALIDATION
+    # ==========================================================
+
+    def _validate_config(self):
+
+        required = [
+            "base_order_size",
+            "safety_order_size",
+            "price_step",
+            "take_profit",
+            "max_orders",
+        ]
+
+        for field in required:
+            if field not in self.config:
+                raise ValueError(f"Missing config field: {field}")
+
+    # ==========================================================
+    # MARKET EVENT
+    # ==========================================================
+
+    async def on_tick(self, price: Decimal):
+
+        if self.current_orders == 0:
+            await self._open_base_order(price)
+            return
+
+        await self._check_take_profit(price)
+        await self._check_safety_orders(price)
+
+    # ==========================================================
+    # BASE ORDER
+    # ==========================================================
+
+    async def _open_base_order(self, price: Decimal):
+
+        order = await self.buy(self.base_order_size)
+
+        filled_price = Decimal(order.get("price", price))
+
+        self.total_qty += self.base_order_size
+        self.avg_price = filled_price
+        self._last_entry_price = filled_price
+        self.current_orders = 1
+
+        logger.info(
+            f"DCA base order bot={self.bot_id} price={filled_price}"
+        )
+
+    # ==========================================================
+    # SAFETY ORDERS
+    # ==========================================================
+
+    async def _check_safety_orders(self, price: Decimal):
+
+        if self.current_orders >= self.max_orders:
+            return
+
+        if not self._last_entry_price:
+            return
+
+        target = self._last_entry_price * (Decimal("1") - self.price_step)
+
+        if price <= target:
+
+            order = await self.buy(self.safety_order_size)
+
+            filled_price = Decimal(order.get("price", price))
+
+            self.total_qty += self.safety_order_size
+
+            self.avg_price = (
+                (self.avg_price * (self.total_qty - self.safety_order_size))
+                + (filled_price * self.safety_order_size)
+            ) / self.total_qty
+
+            self._last_entry_price = filled_price
+            self.current_orders += 1
+
+            logger.info(
+                f"DCA safety order bot={self.bot_id} price={filled_price}"
+            )
+
+    # ==========================================================
+    # TAKE PROFIT
+    # ==========================================================
+
+    async def _check_take_profit(self, price: Decimal):
+
+        if not self.avg_price:
+            return
+
+        tp_price = self.avg_price * (Decimal("1") + self.take_profit)
+
+        if price >= tp_price:
+
+            await self.sell(self.total_qty)
+
+            logger.info(
+                f"DCA TP hit bot={self.bot_id} price={price}"
+            )
+
+            self._reset()
+
+    # ==========================================================
+    # RESET STATE
+    # ==========================================================
+
+    def _reset(self):
+
+        self.current_orders = 0
+        self.avg_price = None
+        self.total_qty = Decimal("0")
+        self._last_entry_price = None
+
+
+=== app\trading\strategies\grid.py ===
+
+
+
+=== app\trading\strategies\moving_average.py ===
+
+
+
+=== app\trading\strategies\rsi.py ===
+
+
+
+=== app\utils\datetime_utils.py ===
+
+
+
+=== app\utils\encryption.py ===
+from cryptography.fernet import Fernet
+import base64
+import os
+
+# Ключ шифрования — хранить в ENV
+SECRET_KEY = os.getenv("EXCHANGE_KEY_SECRET", None)
+if not SECRET_KEY:
+    # Генерация случайного ключа (только для dev)
+    SECRET_KEY = base64.urlsafe_b64encode(os.urandom(32))
+fernet = Fernet(SECRET_KEY)
+
+
+def encrypt_data(data: str) -> str:
+    return fernet.encrypt(data.encode()).decode()
+
+
+def decrypt_data(token: str) -> str:
+    return fernet.decrypt(token.encode()).decode()
+
+
+=== app\utils\helpers.py ===
+
+
+
+=== app\utils\logger.py ===
+
+
+
+=== app\utils\security.py ===
+from passlib.context import CryptContext
+
+pwd_context = CryptContext(schemes=["bcrypt"], deprecated="auto")
+
+def hash_password(password: str) -> str:
+    return pwd_context.hash(password)
+
+def verify_password(password: str, hashed: str) -> bool:
+    return pwd_context.verify(password, hashed)
+
+
+=== app\utils\__init__.py ===
+
+
+
+=== app\workers\bot_worker.py ===
+import asyncio
+from datetime import datetime
+from app.services.trade_service import execute_trade, TradeExecutionError
+from app.bot_engine.risk import RiskManager
+from app.bot_engine.state import BotState
+from app.services.bot_service import load_strategy
+from app.exchanges.base import BaseExchange
+from app.bot_engine.worker_ws import broadcast_bot_state
+
+
+class BotWorker:
+    """
+    Асинхронный воркер для одного бота.
+    Отвечает за получение тикеров, выполнение стратегии,
+    проверку риска, исполнение сделок и обновление состояния.
+    """
+
+    def __init__(self, bot, bot_run, exchange: BaseExchange, db, redis):
+        self.bot = bot
+        self.bot_run = bot_run
+        self.exchange = exchange
+        self.db = db
+        self.redis = redis
+        self.state = BotState()
+        self.strategy = load_strategy(bot)
+
+    async def run(self):
+        """
+        Основной цикл воркера:
+        - Получение тикеров
+        - Решение стратегии
+        - Проверка риска
+        - Исполнение сделок
+        - Обновление состояния
+        - Публикация состояния в WebSocket
+        """
+        while True:
+            try:
+                ticker = self.exchange.fetch_ticker(self.bot.symbol)
+                price = ticker["last"]
+
+                # Получаем решение стратегии
+                decision = self.strategy.on_tick({
+                    "price": price,
+                    "timestamp": datetime.utcnow()
+                })
+
+                # Проверка риска
+                risk = RiskManager(self.bot.config, self.state)
+                if not risk.allow_trade():
+                    await asyncio.sleep(5)
+                    continue
+
+                # Исполнение ордеров
+                if decision == "buy" and risk.allow_entry():
+                    await self.execute("buy", price)
+                elif decision == "sell" and self.state.position == "long":
+                    await self.execute("sell", price)
+
+                # Stop loss / Take profit
+                if self.state.position == "long":
+                    if risk.should_stop_loss(price) or risk.should_take_profit(price):
+                        await self.execute("sell", price)
+
+                # Обновляем Redis
+                self.redis.set(f"bot:{self.bot.id}:state", self.state.__dict__)
+
+                # 🔹 WebSocket: отправка live-обновления пользователю
+                await broadcast_bot_state(str(self.bot.user_id), self)
+
+                await asyncio.sleep(self.bot.config.get("tick_interval", 5))
+
+            except Exception as e:
+                print(f"[BotWorker] Error: {e}")
+                await asyncio.sleep(5)
+
+    async def execute(self, side, price):
+        """
+        Исполнение сделки через сервис trade_service.
+        Обновляет BotState и PnL.
+        """
+        amount = self.bot.config.get("position_size", 0.01)
+        try:
+            trade = await execute_trade(self.db, self.exchange, self.bot, self.bot_run, side, amount, price)
+
+            if side == "buy":
+                self.state.position = "long"
+                self.state.entry_price = price
+            else:
+                pnl = (price - self.state.entry_price) * amount if side == "sell" else 0
+                self.state.daily_pnl += pnl
+                self.state.position = None
+                self.state.entry_price = None
+
+            self.state.trades_today += 1
+
+        except TradeExecutionError as e:
+            print(f"[TradeExecutionError] {e}")
+
+
+=== app\workers\market_ws_worker.py ===
+
+
+
+=== app\workers\scheduler.py ===
+
+
+
+=== app\workers\trade_worker.py ===
+
+
+
+=== app\workers\worker_lifecycle.py ===
+
+
+
+=== backend\tests\conftest.py ===
+import pytest
+from httpx import AsyncClient
+from sqlalchemy.ext.asyncio import create_async_engine, AsyncSession
+from sqlalchemy.orm import sessionmaker
+from app.db.base import Base
+from app.main import create_application
+from app.db.session import get_db
+
+DATABASE_URL = "sqlite+aiosqlite:///:memory:"
+
+# --- Асинхронный движок и сессия ---
+engine_test = create_async_engine(DATABASE_URL, echo=True)
+TestingSessionLocal = sessionmaker(
+    bind=engine_test,
+    class_=AsyncSession,
+    expire_on_commit=False
+)
+
+# --- Переопределяем get_db для тестов ---
+async def override_get_db():
+    async with TestingSessionLocal() as session:
+        yield session
+
+# --- Приложение ---
+@pytest.fixture(scope="session")
+def app():
+    _app = create_application()
+    _app.dependency_overrides[get_db] = override_get_db
+    return _app
+
+# --- Async TestClient ---
+@pytest.fixture(scope="session")
+async def client(app):
+    async with AsyncClient(app=app, base_url="http://testserver") as ac:
+        yield ac
+
+# --- Создание схемы БД перед тестами ---
+@pytest.fixture(scope="session", autouse=True)
+async def prepare_database():
+    async with engine_test.begin() as conn:
+        await conn.run_sync(Base.metadata.create_all)
+    yield
+    async with engine_test.begin() as conn:
+        await conn.run_sync(Base.metadata.drop_all)
+
+
+=== backend\tests\test_2fa.py ===
+def test_2fa_setup_flow(client):
+    # Login first
+    login = client.post("/api/auth/login", data={
+        "email": "test@test.com",
+        "password": "StrongPass123"
+    })
+
+    token = login.json()["access_token"]
+
+    headers = {"Authorization": f"Bearer {token}"}
+
+    response = client.post("/api/2fa/setup", headers=headers)
+
+    assert response.status_code == 200
+    assert "qr_code" in response.json()
+
+
+=== backend\tests\test_auth.py ===
+def test_register_and_login(client):
+    # Register
+    response = client.post("/api/auth/register", json={
+        "email": "test@test.com",
+        "password": "StrongPass123"
+    })
+
+    assert response.status_code in (200, 201)
+
+    # Login
+    response = client.post("/api/auth/login", data={
+        "email": "test@test.com",
+        "password": "StrongPass123"
+    })
+
+    assert response.status_code == 200
+    assert "access_token" in response.json()
+
+
+=== backend\tests\test_bots.py ===
+
+
+
+=== backend\tests\test_payments.py ===
+
+
+
+=== backend\tests\test_risk_engine.py ===
+
+
+
+=== backend\tests\test_strategies.py ===
+
+
+
+=== backend\tests\test_trades.py ===
+
+
+
+=== backend\tests\__init__.py ===
+
+
+
+=== frontend\middleware.ts ===
+import { NextResponse } from "next/server"
+import type { NextRequest } from "next/server"
+
+export function middleware(request: NextRequest) {
+  const refreshToken = request.cookies.get("refresh_token")
+
+  const isDashboard = request.nextUrl.pathname.startsWith(
+    "/dashboard"
+  )
+
+  if (!refreshToken && isDashboard) {
+    return NextResponse.redirect(
+      new URL("/login", request.url)
+    )
+  }
+
+  return NextResponse.next()
+}
+
+export const config = {
+  matcher: ["/dashboard/:path*"],
+}
+
+
+=== frontend\app\layout.tsx ===
+import Sidebar from "@/components/layout/Sidebar"
+import Header from "@/components/layout/Header"
+
+export default function DashboardLayout({
+  children,
+}: {
+  children: React.ReactNode
+}) {
+  return (
+    <div className="dashboard">
+      <Sidebar />
+      <div className="content">
+        <Header />
+        <main>{children}</main>
+      </div>
+    </div>
+  )
+}
+
+
+=== frontend\app\page.tsx ===
+
+
+
+=== frontend\app\(auth)\login\page.tsx ===
+"use client"
+
+import { login } from "@/services/auth.service"
+import { useState } from "react"
+import { useRouter } from "next/navigation"
+
+export default function LoginPage() {
+  const router = useRouter()
+
+  const [email, setEmail] = useState("")
+  const [password, setPassword] = useState("")
+
+  const handleSubmit = async (e: any) => {
+    e.preventDefault()
+
+    await login(email, password)
+
+    router.push("/dashboard")
+  }
+
+  return (
+    <div>
+      <form onSubmit={handleSubmit}>
+        <input
+          value={email}
+          onChange={(e) =>
+            setEmail(e.target.value)
+          }
+          placeholder="Email"
+        />
+        <input
+          value={password}
+          onChange={(e) =>
+            setPassword(e.target.value)
+          }
+          type="password"
+          placeholder="Password"
+        />
+        <button type="submit">
+          Login
+        </button>
+      </form>
+    </div>
+  )
+}
+
+
+=== frontend\app\(auth)\login\register\page.tsx ===
+
+
+
+=== frontend\app\dashboard\layout.tsx ===
+
+
+
+=== frontend\app\dashboard\page.tsx ===
+export default function DashboardPage() {
+  return <div />
+}
+
+
+=== frontend\app\dashboard\api-keys\page.tsx ===
+export default function ApiKeysPage() {
+  return <div />
+}
+
+
+=== frontend\app\dashboard\billing\page.tsx ===
+export default function BillingPage() {
+  return <div />
+}
+
+
+=== frontend\app\dashboard\bots\page.tsx ===
+export default function BotsPage() {
+  return <div />
+}
+
+
+=== frontend\app\dashboard\bots\[id]\page.tsx ===
+export default function BotDetailPage() {
+  return <div />
+}
+
+
+=== frontend\app\dashboard\logs\page.tsx ===
+export default function LogsPage() {
+  return <div />
+}
+
+
+=== frontend\app\dashboard\settings\page.tsx ===
+export default function SettingsPage() {
+  return <div />
+}
+
+
+=== frontend\components\layout\Header.tsx ===
+
+
+
+=== frontend\components\layout\Sidebar.tsx ===
+export default function Sidebar() {
+  return (
+    <aside>
+      <nav>
+        <ul>
+          <li>Dashboard</li>
+          <li>Bots</li>
+          <li>API Keys</li>
+          <li>Logs</li>
+          <li>Billing</li>
+          <li>Settings</li>
+        </ul>
+      </nav>
+    </aside>
+  )
+}
+
+
+=== frontend\components\ui\Button.tsx ===
+
+
+
+=== frontend\components\ui\Input.tsx ===
+
+
+
+=== frontend\lib\api.ts ===
+import axios from "axios"
+import { useAuthStore } from "@/store/auth.store"
+
+const api = axios.create({
+  baseURL: process.env.NEXT_PUBLIC_API_URL,
+  withCredentials: true, // ВАЖНО для cookie
+})
+
+let isRefreshing = false
+
+api.interceptors.request.use((config) => {
+  const token = useAuthStore.getState().accessToken
+
+  if (token) {
+    config.headers.Authorization = `Bearer ${token}`
+  }
+
+  return config
+})
+
+api.interceptors.response.use(
+  (response) => response,
+  async (error) => {
+    const originalRequest = error.config
+
+    if (
+      error.response?.status === 401 &&
+      !originalRequest._retry
+    ) {
+      originalRequest._retry = true
+
+      try {
+        if (!isRefreshing) {
+          isRefreshing = true
+
+          const res = await axios.post(
+            `${process.env.NEXT_PUBLIC_API_URL}/auth/refresh`,
+            {},
+            { withCredentials: true }
+          )
+
+          useAuthStore
+            .getState()
+            .setAccessToken(res.data.access_token)
+
+          isRefreshing = false
+        }
+
+        return api(originalRequest)
+      } catch (err) {
+        useAuthStore.getState().logout()
+        window.location.href = "/login"
+      }
+    }
+
+    return Promise.reject(error)
+  }
+)
+
+export default api
+
+
+=== frontend\lib\auth.ts ===
+export const getAccessToken = () => {
+  if (typeof window === "undefined") return null
+  return localStorage.getItem("access_token")
+}
+
+export const setAccessToken = (token: string) => {
+  localStorage.setItem("access_token", token)
+}
+
+export const logout = () => {
+  localStorage.removeItem("access_token")
+}
+
+
+=== frontend\lib\axios.ts ===
+
+
+
+=== frontend\services\auth.service.ts ===
+import api from "@/lib/axios"
+import { useAuthStore } from "@/store/auth.store"
+
+export const login = async (email: string, password: string) => {
+  const res = await api.post("/auth/login", {
+    email,
+    password,
+  })
+
+  useAuthStore
+    .getState()
+    .setAccessToken(res.data.access_token)
+}
+
+export const logout = async () => {
+  await api.post("/auth/logout")
+  useAuthStore.getState().logout()
+}
+
+
+=== frontend\store\authStore.ts ===
+import { create } from "zustand"
+
+interface AuthState {
+  accessToken: string | null
+  setAccessToken: (token: string | null) => void
+  logout: () => void
+}
+
+export const useAuthStore = create<AuthState>((set) => ({
+  accessToken: null,
+
+  setAccessToken: (token) =>
+    set({
+      accessToken: token,
+    }),
+
+  logout: () =>
+    set({
+      accessToken: null,
+    }),
+}))
+
+
+=== frontend\types\bot.ts ===
+
+
+
+=== frontend\types\user.ts ===
+

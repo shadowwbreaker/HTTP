@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechCore - Профессиональные комплектующие для ПК</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Общий фон сайта -->
+    <div class="site-background" id="siteBackground"></div>
+    
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="images/logo.png" alt="TechCore" class="logo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'">
+                    <div class="logo-placeholder" style="display: none;">TC</div>
+                    <span class="logo-text">TechCore</span>
+                </a>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#home"><i class="fas fa-home"></i> Главная</a></li>
+                    <li><a href="#categories"><i class="fas fa-th-large"></i> Категории</a></li>
+                    <li><a href="#products"><i class="fas fa-shopping-bag"></i> Товары</a></li>
+                    <li><a href="#about"><i class="fas fa-building"></i> О компании</a></li>
+                    <li><a href="#history"><i class="fas fa-history"></i> История</a></li>
+                    <li><a href="#contact"><i class="fas fa-phone"></i> Контакты</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <div class="search-container">
+                    <div class="wave-group">
+                        <input required="" type="text" class="input" id="searchInput">
+                        <span class="bar"></span>
+                        <label class="label">
+                            <span class="label-char" style="--index: 0">П</span>
+                            <span class="label-char" style="--index: 1">о</span>
+                            <span class="label-char" style="--index: 2">и</span>
+                            <span class="label-char" style="--index: 3">с</span>
+                            <span class="label-char" style="--index: 4">к</span>
+                        </label>
+                    </div>
+                    <button class="search-btn"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="user-actions">
+                    <a href="#" class="user-icon"><i class="fas fa-user"></i></a>
+                    <a href="#cart" class="cart-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Индикатор загрузки -->
+    <div class="loading-indicator"></div>
+    <div class="scroll-progress"></div>
+
+    <section id="home" class="hero section-with-bg" data-bg="main">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">Премиум компоненты</div>
+                <h1 class="hero-title">Профессиональные компоненты для высокопроизводительных систем</h1>
+                <p class="hero-subtitle">Эксклюзивные поставки комплектующих премиум-класса для сборки рабочих станций и игровых систем. Официальный дистрибьютор ведущих брендов с 2012 года.</p>
+                <div class="hero-actions">
+                    <button class="btn-primary"><i class="fas fa-shopping-cart"></i> Каталог товаров</button>
+                    <button class="btn-outline"><i class="fas fa-building"></i> О компании</button>
+                </div>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <div class="stat-number">12+</div>
+                    <div class="stat-label">лет на рынке</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">5000+</div>
+                    <div class="stat-label">довольных клиентов</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">98%</div>
+                    <div class="stat-label">положительных отзывов</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Разделительная полоса между героем и особенностями -->
+    <div class="section-divider"></div>
+
+    <section id="features" class="features section-with-bg" data-bg="delivery">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Гарантия 36 месяцев</h3>
+                    <p>Расширенная гарантия на все компоненты с бесплатным сервисным обслуживанием</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3>Быстрая доставка</h3>
+                    <p>Доставка по всей России за 1-3 дня. Самовывоз из 15 пунктов в Москве</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>Техподдержка 24/7</h3>
+                    <p>Квалифицированные инженеры помогут с выбором и настройкой компонентов</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3>Официальный дистрибьютор</h3>
+                    <p>Прямые поставки от производителей с полным пакетом документов</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="categories" class="categories">
+        <div class="container">
+            <h2 class="section-title">Ключевые категории</h2>
+            <p class="section-subtitle">Комплексные решения для профессиональных сборок</p>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <h3>Процессоры</h3>
+                    <p>Высокопроизводительные CPU для рабочих станций и серверов</p>
+                    <a href="#" class="category-link">Смотреть <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <h3>Видеокарты</h3>
+                    <p>Графические ускорители для рендеринга и вычислений</p>
+                    <a href="#" class="category-link">Смотреть <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <h3>Материнские платы</h3>
+                    <p>Платформы для построения стабильных систем</p>
+                    <a href="#" class="category-link">Смотреть <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-memory"></i>
+                    </div>
+                    <h3>Оперативная память</h3>
+                    <p>Высокоскоростные модули с ECC поддержкой</p>
+                    <a href="#" class="category-link">Смотреть <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="products section-with-bg" data-bg="products">
+        <div class="container">
+            <h2 class="section-title">Эксклюзивные компоненты</h2>
+            <p class="section-subtitle">Только проверенные решения от ведущих производителей</p>
+            
+            <div class="radio-filter">
+                <input type="radio" id="all" name="category" value="all" checked>
+                <label for="all" class="radio-option">
+                    <span class="radio-icon"><i class="fas fa-th-large"></i></span>
+                    <span class="radio-text">Все товары</span>
+                </label>
+                
+                <input type="radio" id="motherboard" name="category" value="motherboard">
+                <label for="motherboard" class="radio-option">
+                    <span class="radio-icon"><i class="fas fa-microchip"></i></span>
+                    <span class="radio-text">Материнские платы</span>
+                </label>
+                
+                <input type="radio" id="gpu" name="category" value="gpu">
+                <label for="gpu" class="radio-option">
+                    <span class="radio-icon"><i class="fas fa-gamepad"></i></span>
+                    <span class="radio-text">Видеокарты</span>
+                </label>
+                
+                <input type="radio" id="cpu" name="category" value="cpu">
+                <label for="cpu" class="radio-option">
+                    <span class="radio-icon"><i class="fas fa-microchip"></i></span>
+                    <span class="radio-text">Процессоры</span>
+                </label>
+                
+                <input type="radio" id="ram" name="category" value="ram">
+                <label for="ram" class="radio-option">
+                    <span class="radio-icon"><i class="fas fa-memory"></i></span>
+                    <span class="radio-text">Память</span>
+                </label>
+            </div>
+            
+            <div class="products-grid">
+                <!-- Товары будут добавляться динамически через JS -->
+            </div>
+            <div class="products-actions">
+                <button class="btn-outline"><i class="fas fa-list"></i> Весь каталог</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="partners" class="partners">
+        <div class="container">
+            <h2 class="section-title">Наши партнеры</h2>
+            <p class="section-subtitle">Официальный дистрибьютор ведущих брендов</p>
+            <div class="partners-grid">
+                <div class="partner-logo">
+                    <i class="fab fa-nvidia"></i>
+                    <span>NVIDIA</span>
+                </div>
+                <div class="partner-logo">
+                    <i class="fab fa-amd"></i>
+                    <span>AMD</span>
+                </div>
+                <div class="partner-logo">
+                    <i class="fas fa-microchip"></i>
+                    <span>Intel</span>
+                </div>
+                <div class="partner-logo">
+                    <i class="fas fa-desktop"></i>
+                    <span>ASUS</span>
+                </div>
+                <div class="partner-logo">
+                    <i class="fas fa-desktop"></i>
+                    <span>MSI</span>
+                </div>
+                <div class="partner-logo">
+                    <i class="fas fa-memory"></i>
+                    <span>Corsair</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about section-with-bg" data-bg="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">TechCore — партнер в создании высокопроизводительных систем</h2>
+                    <p class="about-description">С 2012 года мы специализируемся на поставках эксклюзивных компьютерных компонентов для бизнеса и профессиональных пользователей. Наш фокус — решения для рабочих станций, серверов и специализированных вычислительных систем.</p>
+                    
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <div class="feature-number">01</div>
+                            <div class="feature-content">
+                                <h3>Экспертный подход</h3>
+                                <p>Каждый компонент проходит тщательный отбор и тестирование на соответствие строгим стандартам надежности и производительности.</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <div class="feature-number">02</div>
+                            <div class="feature-content">
+                                <h3>Техническая поддержка</h3>
+                                <p>Наши инженеры обеспечивают полное сопровождение проектов — от консультации до постгарантийного обслуживания.</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <div class="feature-number">03</div>
+                            <div class="feature-content">
+                                <h3>Сервис премиум-класса</h3>
+                                <p>Индивидуальные условия поставки, расширенная гарантия и приоритетное обслуживание для корпоративных клиентов.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-building"></i>
+                        <p>Штаб-квартира TechCore</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="history" class="history section-with-bg" data-bg="history">
+        <div class="container">
+            <h2 class="section-title">История бренда TechCore</h2>
+            <p class="section-subtitle">12 лет инноваций и лидерства на рынке компьютерных компонентов</p>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-year">2012</div>
+                    <div class="timeline-content">
+                        <h3>Основание компании</h3>
+                        <p>TechCore был основан группой инженеров-энтузиастов с целью предоставления профессиональных решений для сборки высокопроизводительных систем.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">2014</div>
+                    <div class="timeline-content">
+                        <h3>Первый эксклюзивный контракт</h3>
+                        <p>Заключен первый эксклюзивный дистрибьюторский контракт с ведущим производителем материнских плат, что позволило предложить уникальные решения на рынке.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">2016</div>
+                    <div class="timeline-content">
+                        <h3>Расширение продуктовой линейки</h3>
+                        <p>Запущено направление серверных компонентов и решений для корпоративных клиентов, что значительно расширило целевую аудиторию компании.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">2018</div>
+                    <div class="timeline-content">
+                        <h3>Открытие R&D центра</h3>
+                        <p>Создан исследовательский центр для тестирования и валидации компонентов, что позволило гарантировать высочайшее качество поставляемой продукции.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">2020</div>
+                    <div class="timeline-content">
+                        <h3>Технологическое партнерство</h3>
+                        <p>Установлены стратегические партнерские отношения с лидерами индустрии, включая NVIDIA, AMD и Intel, для разработки специализированных решений.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">2023</div>
+                    <div class="timeline-content">
+                        <h3>Лидерство на рынке</h3>
+                        <p>TechCore становится признанным лидером в сегменте профессиональных компьютерных компонентов с долей рынка более 35% в премиальном сегменте.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="history-stats">
+                <div class="history-stat">
+                    <div class="history-stat-number">12</div>
+                    <div class="history-stat-label">лет на рынке</div>
+                </div>
+                <div class="history-stat">
+                    <div class="history-stat-number">50+</div>
+                    <div class="history-stat-label">партнеров</div>
+                </div>
+                <div class="history-stat">
+                    <div class="history-stat-number">5000+</div>
+                    <div class="history-stat-label">проектов</div>
+                </div>
+                <div class="history-stat">
+                    <div class="history-stat-number">15</div>
+                    <div class="history-stat-label">стран присутствия</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Разделительная полоса между историей и отзывами -->
+    <div class="section-divider"></div>
+
+    <section id="testimonials" class="testimonials section-with-bg" data-bg="testimonials">
+        <!-- Анимация загрузки как фон -->
+        <div class="loader">
+            <div class="circle">
+                <div class="dot"></div>
+                <div class="outline"></div>
+            </div>
+            <div class="circle">
+                <div class="dot"></div>
+                <div class="outline"></div>
+            </div>
+            <div class="circle">
+                <div class="dot"></div>
+                <div class="outline"></div>
+            </div>
+            <div class="circle">
+                <div class="dot"></div>
+                <div class="outline"></div>
+            </div>
+            <div class="circle">
+                <div class="dot"></div>
+                <div class="outline"></div>
+            </div>
+        </div>
+        
+        <div class="container">
+            <h2 class="section-title white-title">Отзывы клиентов</h2>
+            <p class="section-subtitle white-subtitle">Что говорят о нас корпоративные клиенты</p>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"TechCore поставляет компоненты для наших рабочих станций уже более 5 лет. Безупречное качество и сервис."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Александр Петров</h4>
+                            <p>IT-директор, ТехноИнвест</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Расширенная гарантия и техническая поддержка 24/7 — ключевые факторы выбора TechCore для нашего дата-центра."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Мария Соколова</h4>
+                            <p>CTO, DataSoft Systems</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Отличное соотношение цены и качества. Компоненты от TechCore обеспечивают стабильную работу наших серверов 24/7."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Иван Козлов</h4>
+                            <p>Технический директор, CloudHost</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Быстрая доставка по регионам и индивидуальный подход к каждому клиенту. Рекомендуем как надежного партнера."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Елена Воробьева</h4>
+                            <p>Директор по закупкам, ТехноПрофи</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="images/logo.png" alt="TechCore" class="logo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'">
+                        <div class="logo-placeholder" style="display: none;">TC</div>
+                        <span>TechCore</span>
+                    </div>
+                    <p>Эксклюзивные поставки компонентов для профессиональных систем с 2012 года</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-vk"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Для бизнеса</h4>
+                    <ul>
+                        <li><a href="#">Корпоративные решения</a></li>
+                        <li><a href="#">Серверные компоненты</a></li>
+                        <li><a href="#">Технический аудит</a></li>
+                        <li><a href="#">Интеграция систем</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Компания</h4>
+                    <ul>
+                        <li><a href="#">О нас</a></li>
+                        <li><a href="#">Партнеры</a></li>
+                        <li><a href="#">Доставка и оплата</a></li>
+                        <li><a href="#">Гарантия</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Контакты</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> Москва, ул. Технологическая, 15</p>
+                        <p><i class="fas fa-phone"></i> +7 (495) 123-45-67</p>
+                        <p><i class="fas fa-envelope"></i> corporate@techcore.ru</p>
+                    </div>
+                    <div class="business-hours">
+                        <p><strong>Пн-Пт:</strong> 9:00-20:00</p>
+                        <p><strong>Сб-Вс:</strong> 10:00-18:00</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2012-2023 TechCore. Все права защищены.</p>
+                <p>Официальный дистрибьютор компьютерных компонентов</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

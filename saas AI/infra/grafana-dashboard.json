@@ -1,0 +1,22 @@
+{
+  "dashboard": {
+    "id": null,
+    "title": "GPU & Job Monitoring",
+    "panels": [
+      {
+        "type": "graph",
+        "title": "Redis Queue Length",
+        "targets": [
+          { "expr": "redis_list_length{list='generation_jobs'}" }
+        ]
+      },
+      {
+        "type": "graph",
+        "title": "GPU Usage",
+        "targets": [
+          { "expr": "nvidia_gpu_utilization" }
+        ]
+      }
+    ]
+  }
+}

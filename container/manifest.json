@@ -1,0 +1,16 @@
+{
+    "name": "Global Container Logistics",
+    "short_name": "GCL",
+    "description": "Международные контейнерные перевозки",
+    "start_url": "./",
+    "display": "standalone",
+    "background_color": "#212529",
+    "theme_color": "#212529",
+    "icons": [
+        {
+            "src": "img/favicon.svg",
+            "sizes": "any",
+            "type": "image/svg+xml"
+        }
+    ]
+}

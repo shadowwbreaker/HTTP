@@ -1,0 +1,680 @@
+/* Основные стили для сайта помощи животным */
+:root {
+    /* Цветовая палитра */
+    --primary-color: #4CAF50;
+    --primary-dark: #388E3C;
+    --primary-light: #C8E6C9;
+    --secondary-color: #2196F3;
+    --accent-color: #FF9800;
+    --danger-color: #F44336;
+    --success-color: #4CAF50;
+    --warning-color: #FFC107;
+    
+    /* Нейтральные цвета */
+    --dark-color: #212121;
+    --gray-dark: #757575;
+    --gray: #BDBDBD;
+    --gray-light: #F5F5F5;
+    --light-color: #FFFFFF;
+    
+    /* Тени */
+    --shadow-sm: 0 2px 4px rgba(0,0,0,0.1);
+    --shadow-md: 0 4px 8px rgba(0,0,0,0.12);
+    --shadow-lg: 0 8px 16px rgba(0,0,0,0.15);
+    
+    /* Скругления */
+    --radius-sm: 4px;
+    --radius-md: 8px;
+    --radius-lg: 12px;
+    --radius-xl: 20px;
+    
+    /* Анимации */
+    --transition-fast: 0.2s ease;
+    --transition-normal: 0.3s ease;
+    --transition-slow: 0.5s ease;
+}
+
+/* Общие стили */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+    line-height: 1.6;
+    color: var(--dark-color);
+    background-color: var(--light-color);
+}
+
+/* Стили для новых разделов */
+
+/* Секция "Как помочь" */
+#help {
+    position: relative;
+    overflow: hidden;
+}
+
+#help::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, var(--primary-light) 0%, transparent 70%);
+    opacity: 0.3;
+    z-index: 0;
+}
+
+.help-card {
+    transition: all var(--transition-normal);
+    border: 1px solid rgba(0,0,0,0.05);
+    height: 100%;
+    padding: 2rem;
+    border-radius: var(--radius-lg);
+}
+
+.help-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--primary-color);
+}
+
+.help-card .list-box-icon {
+    width: 80px;
+    height: 80px;
+    transition: all var(--transition-normal);
+}
+
+.help-card:hover .list-box-icon {
+    transform: scale(1.1);
+    background-color: var(--primary-dark) !important;
+}
+
+/* Секция "Истории" */
+#stories {
+    background: linear-gradient(135deg, var(--gray-light) 0%, var(--light-color) 100%);
+}
+
+.story-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.story-item {
+    background: var(--light-color);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+    transition: all var(--transition-normal);
+}
+
+.story-item:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+.story-image {
+    position: relative;
+    height: 200px;
+    overflow: hidden;
+}
+
+.story-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform var(--transition-slow);
+}
+
+.story-item:hover .story-image img {
+    transform: scale(1.05);
+}
+
+.story-badge {
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+    background: var(--accent-color);
+    color: var(--light-color);
+    padding: 0.5rem 1rem;
+    border-radius: var(--radius-sm);
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.story-content {
+    padding: 1.5rem;
+}
+
+.story-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: var(--dark-color);
+}
+
+.story-description {
+    color: var(--gray-dark);
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+}
+
+.story-stats {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 1rem;
+    border-top: 1px solid var(--gray-light);
+    font-size: 0.85rem;
+}
+
+.stat-item {
+    text-align: center;
+}
+
+.stat-value {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    display: block;
+}
+
+.stat-label {
+    color: var(--gray-dark);
+    font-size: 0.8rem;
+}
+
+/* Секция "Почему доверяют" */
+#trust {
+    position: relative;
+}
+
+.trust-features {
+    counter-reset: trust-counter;
+}
+
+.trust-item {
+    position: relative;
+    padding-left: 4rem;
+    margin-bottom: 2rem;
+    counter-increment: trust-counter;
+}
+
+.trust-item::before {
+    content: counter(trust-counter);
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 3rem;
+    height: 3rem;
+    background: var(--primary-color);
+    color: var(--light-color);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.trust-item h5 {
+    color: var(--dark-color);
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+}
+
+.trust-item p {
+    color: var(--gray-dark);
+    font-size: 0.9rem;
+}
+
+.trust-badge {
+    display: inline-block;
+    background: var(--success-color);
+    color: var(--light-color);
+    padding: 0.25rem 0.75rem;
+    border-radius: var(--radius-sm);
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+/* Секция "Контакты" */
+#contact {
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+    color: var(--light-color);
+}
+
+#contact .small,
+#contact h2,
+#contact p {
+    color: var(--light-color) !important;
+}
+
+#contact .opacity-7 {
+    opacity: 0.9 !important;
+}
+
+.contact-info {
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    border-radius: var(--radius-lg);
+    padding: 2rem;
+    margin-top: 2rem;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    padding: 1rem;
+    background: rgba(255,255,255,0.05);
+    border-radius: var(--radius-md);
+    transition: all var(--transition-normal);
+}
+
+.contact-item:hover {
+    background: rgba(255,255,255,0.1);
+    transform: translateX(5px);
+}
+
+.contact-icon {
+    width: 50px;
+    height: 50px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 1rem;
+    font-size: 1.2rem;
+}
+
+.contact-details h5 {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.contact-details p {
+    margin: 0.25rem 0 0;
+    opacity: 0.9;
+    font-size: 0.9rem;
+}
+
+/* Карусель историй */
+.stories-carousel {
+    position: relative;
+    margin-top: 3rem;
+}
+
+.carousel-track {
+    display: flex;
+    gap: 2rem;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    padding: 1rem 0;
+    margin: 0 -1rem;
+}
+
+.carousel-track::-webkit-scrollbar {
+    display: none;
+}
+
+.carousel-item {
+    flex: 0 0 300px;
+    scroll-snap-align: start;
+}
+
+.carousel-nav {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.carousel-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--gray);
+    border: none;
+    cursor: pointer;
+    transition: all var(--transition-normal);
+    padding: 0;
+}
+
+.carousel-dot.active {
+    background: var(--primary-color);
+    transform: scale(1.2);
+}
+
+/* Текстовые логотипы партнеров */
+.logo-text {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--primary-color);
+    text-align: center;
+    line-height: 1.3;
+    padding: 0.5rem;
+}
+
+/* Заглушки для изображений */
+.image-placeholder {
+    width: 100%;
+    background: linear-gradient(135deg, #f5f5f5 0%, #e0e0e0 100%);
+    color: #666;
+    border-radius: var(--radius-md);
+}
+
+/* Анимации для новых разделов */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(76, 175, 80, 0.4);
+    }
+    70% {
+        box-shadow: 0 0 0 10px rgba(76, 175, 80, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(76, 175, 80, 0);
+    }
+}
+
+.pulse-animation {
+    animation: pulse 2s infinite;
+}
+
+/* Специальные классы для новых разделов */
+.section-divider {
+    position: relative;
+    height: 100px;
+    overflow: hidden;
+}
+
+.section-divider::before {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 100px;
+    background: linear-gradient(to bottom right, transparent 49%, var(--gray-light) 50%);
+}
+
+.cta-button {
+    position: relative;
+    overflow: hidden;
+    transition: all var(--transition-normal);
+}
+
+.cta-button::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    background: rgba(255,255,255,0.3);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    transition: width 0.6s, height 0.6s;
+}
+
+.cta-button:hover::after {
+    width: 300px;
+    height: 300px;
+}
+
+/* Эффекты наведения для карточек */
+.hover-lift {
+    transition: transform var(--transition-normal), box-shadow var(--transition-normal);
+}
+
+.hover-lift:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-lg);
+}
+
+/* Градиентные тексты */
+.gradient-text {
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Уведомления */
+.notification {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: var(--light-color);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-lg);
+    padding: 1rem 1.5rem;
+    min-width: 300px;
+    max-width: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 9999;
+    transform: translateX(400px);
+    transition: transform 0.3s ease;
+}
+
+.notification.show {
+    transform: translateX(0);
+}
+
+.notification-content {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.notification i {
+    font-size: 1.25rem;
+}
+
+.notification-success i {
+    color: var(--success-color);
+}
+
+.notification-info i {
+    color: var(--secondary-color);
+}
+
+.notification-warning i {
+    color: var(--warning-color);
+}
+
+.notification-error i {
+    color: var(--danger-color);
+}
+
+.notification-close {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    line-height: 1;
+    cursor: pointer;
+    color: var(--gray);
+    padding: 0;
+    margin-left: 1rem;
+}
+
+.notification-close:hover {
+    color: var(--dark-color);
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .story-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .trust-item {
+        padding-left: 3rem;
+    }
+    
+    .trust-item::before {
+        width: 2.5rem;
+        height: 2.5rem;
+        font-size: 1rem;
+    }
+    
+    .contact-item {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .contact-icon {
+        margin-right: 0;
+        margin-bottom: 1rem;
+    }
+    
+    .carousel-item {
+        flex: 0 0 250px;
+    }
+    
+    .logo-text {
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .help-card .list-box-icon {
+        width: 60px;
+        height: 60px;
+    }
+    
+    .story-badge {
+        font-size: 0.7rem;
+        padding: 0.25rem 0.5rem;
+    }
+    
+    .carousel-item {
+        flex: 0 0 200px;
+    }
+    
+    .logo-text {
+        font-size: 0.8rem;
+    }
+}
+
+/* Исправления для отображения изображений */
+
+/* Переопределяем фоновые цвета для секций с изображениями */
+.bg-primary {
+    background-color: transparent !important;
+}
+
+.bg-dark {
+    background-color: transparent !important;
+}
+
+/* Для изображений с затемнением */
+.list-box-icon-background::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 1;
+}
+
+.list-box-icon-background > * {
+    position: relative;
+    z-index: 2;
+}
+
+/* Исправление для главного баннера */
+#hero {
+    position: relative;
+}
+
+#hero .overlay-dark {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 0;
+}
+
+#hero .content-relative {
+    position: relative;
+}
+
+.z-index-1 {
+    z-index: 1;
+}
+
+/* Улучшение отображения фоновых изображений */
+.bg-cover {
+    background-size: cover !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+}
+
+/* Исправление для Owl Carousel */
+.owl-carousel .list-box-icon-background {
+    min-height: 400px !important;
+}
+
+/* Гарантия правильного отображения изображений */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Улучшение для карусели историй */
+.story-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Адаптивность для изображений */
+@media (max-width: 768px) {
+    .list-box-icon-background {
+        min-height: 300px !important;
+    }
+    
+    .owl-carousel .list-box-icon-background {
+        min-height: 250px !important;
+    }
+}
+
+@media (max-width: 576px) {
+    .list-box-icon-background {
+        min-height: 200px !important;
+    }
+    
+    .owl-carousel .list-box-icon-background {
+        min-height: 200px !important;
+    }
+}
+
+/* Улучшение контраста текста на изображениях */
+.list-box-info .text-white {
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
+}
+
+.list-box-overlay .text-white {
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.9);
+}

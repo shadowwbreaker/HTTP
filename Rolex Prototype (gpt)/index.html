@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rolex Store — Официальный дилер | Швейцарские часы премиум-класса</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container header-container">
+        <div class="logo">ROLEX STORE</div>
+        <nav class="nav">
+            <a href="#catalog">Каталог</a>
+            <a href="#about">О магазине</a>
+            <a href="#history">История</a>
+            <a href="#reviews">Отзывы</a>
+            <a href="#contact">Контакты</a>
+        </nav>
+        <button class="mobile-menu-btn" id="mobileMenuBtn">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </div>
+</header>
+
+<!-- ============================================= -->
+<!-- HERO -->
+<!-- ============================================= -->
+<section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content container">
+        <h1>Премиальные часы Rolex в России</h1>
+        <p>Официальная проверка, подлинность и гарантия. Премиальный сервис с 2012 года.</p>
+
+        <button class="cta" onclick="location.href='#catalog'">
+            <span class="hover-underline-animation">Перейти в каталог</span>
+            <svg width="20" height="20" viewBox="0 0 20 20">
+                <path d="M10 0 L8.5 1.5 15 8H0v2h15l-6.5 6.5L10 20l10-10z"/>
+            </svg>
+        </button>
+    </div>
+</section>
+
+<!-- ============================================= -->
+<!-- TRUST BAR -->
+<!-- ============================================= -->
+<section class="trust-bar gray-block container">
+    <div>✔ Подлинность 100%</div>
+    <div>✔ Гарантия 12–24 месяца</div>
+    <div>✔ Конфиденциальные сделки</div>
+    <div>✔ Доставка по РФ</div>
+</section>
+
+<!-- ============================================= -->
+<!-- БЫСТРЫЕ ФИЛЬТРЫ -->
+<!-- ============================================= -->
+<section class="filters container filters-bg">
+    <h2>Быстрый поиск</h2>
+    <div class="filters-grid">
+        <input type="text" id="searchInput" placeholder="Введите модель...">
+        <select id="filterModel">
+            <option value="all">Все модели</option>
+        </select>
+        <select id="filterCondition">
+            <option value="all">Любое состояние</option>
+            <option value="new">Новые</option>
+            <option value="preowned">Б/у</option>
+        </select>
+        <select id="filterYear">
+            <option value="all">Любой год</option>
+        </select>
+        <button class="Btn" id="clearFilters" style="width: auto; padding: 0 15px;">
+            Сбросить
+            <svg class="svgIcon" viewBox="0 0 512 512" height="1em" xmlns="http://www.w3.org/2000/svg">
+                <path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zm50.7-186.9L162.4 380.6c-19.4 7.5-38.5-11.6-31-31l55.5-144.3c3.3-8.5 9.9-15.1 18.4-18.4l144.3-55.5c19.4-7.5 38.5 11.6 31 31L325.1 306.7c-3.2 8.5-9.9 15.1-18.4 18.4zM288 256a32 32 0 1 0 -64 0 32 32 0 1 0 64 0z"></path>
+            </svg>
+        </button>
+    </div>
+</section>
+
+<!-- ============================================= -->
+<!-- КАТАЛОГ (ТОП МОДЕЛИ) -->
+<!-- ============================================= -->
+<section class="catalog container catalog-bg" id="catalog">
+    <h2>Хиты продаж</h2>
+    <div class="catalog-grid" id="catalogList">
+        <!-- Товары будут рендериться через JavaScript -->
+    </div>
+    
+    <div style="text-align: center; margin-top: 40px;">
+        <a href="catalog.html" class="Btn" style="width: auto; padding: 0 30px;">
+            Смотреть весь каталог
+            <svg class="svgIcon" viewBox="0 0 512 512" height="1em" xmlns="http://www.w3.org/2000/svg">
+                <path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zm50.7-186.9L162.4 380.6c-19.4 7.5-38.5-11.6-31-31l55.5-144.3c3.3-8.5 9.9-15.1 18.4-18.4l144.3-55.5c19.4-7.5 38.5 11.6 31 31L325.1 306.7c-3.2 8.5-9.9 15.1-18.4 18.4zM288 256a32 32 0 1 0 -64 0 32 32 0 1 0 64 0z"></path>
+            </svg>
+        </a>
+    </div>
+</section>
+
+<!-- ============================================= -->
+<!-- БЛОК О МАГАЗИНЕ -->
+<!-- ============================================= -->
+<section class="about container" id="about">
+    <h2>О нашем магазине</h2>
+    <div class="about-grid">
+        <div class="card shop-card">
+            <h3>ROLEX STORE</h3>
+            <p>Мы специализируемся на продаже оригинальных часов Rolex с 2012 года. 
+               Каждый экземпляр проходит проверку мастером с 20-летним опытом.</p>
+            <p>Мы работаем честно, прозрачно и предоставляем официальную гарантию.</p>
+            
+            <div class="stats-mini">
+                <div class="stat-mini">
+                    <strong>4,000+</strong>
+                    <span>Успешных сделок</span>
+                </div>
+                <div class="stat-mini">
+                    <strong>12</strong>
+                    <span>Лет на рынке</span>
+                </div>
+                <div class="stat-mini">
+                    <strong>100%</strong>
+                    <span>Подлинность</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="card shop-card dark">
+            <h3>Почему выбирают нас?</h3>
+            <div class="features-list">
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-crosshairs"></i>
+                    </div>
+                    <div>
+                        <h4>Точность</h4>
+                        <p>Все часы сертифицированы как хронометры</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-gem"></i>
+                    </div>
+                    <div>
+                        <h4>Качество</h4>
+                        <p>Используем только качественные материалы</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div>
+                        <h4>Надежность</h4>
+                        <p>Строгие испытания на водонепроницаемость</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <div>
+                        <h4>Гарантия</h4>
+                        <p>Международная гарантия 5 лет</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================= -->
+<!-- ИСТОРИЯ (ШАХМАТНЫЙ ПОРЯДОК) -->
+<!-- ============================================= -->
+<section class="history container history-bg" id="history">
+    <h2>История магазина</h2>
+
+    <!-- 1 - изображение слева, текст справа -->
+    <div class="history-row">
+        <img src="images/history-1.jpg" class="history-img" alt="Начало истории Rolex Store">
+        <div class="history-text">
+            <h3>Как всё началось</h3>
+            <p>Наш основатель начал с частных продаж редких моделей Rolex, 
+               работая только по рекомендациям. С 2012 года мы создали сообщество 
+               ценителей швейцарских часов.</p>
+            <p>Первые сделки заключались в формате личных встреч с полной проверкой 
+               каждого экземпляра.</p>
+        </div>
+    </div>
+
+    <!-- 2 - текст слева, изображение справа -->
+    <div class="history-row reverse">
+        <div class="history-text">
+            <h3>Рост и развитие</h3>
+            <p>В 2016 году мы получили статус доверенного поставщика, 
+               расширили команду и открыли сервисный центр.</p>
+            <p>Была внедрена система 15-точечной проверки каждого часового 
+               механизма, что позволило гарантировать 100% подлинность.</p>
+        </div>
+        <img src="images/history-2.jpg" class="history-img" alt="Развитие магазина Rolex">
+    </div>
+
+    <!-- 3 - изображение слева, текст справа -->
+    <div class="history-row">
+        <img src="images/history-3.jpg" class="history-img" alt="Современный Rolex Store">
+        <div class="history-text">
+            <h3>Сегодня</h3>
+            <p>Мы — один из самых надёжных салонов вторичного рынка Rolex в РФ. 
+               Более 4 000 успешных сделок и сотни довольных клиентов по всей России.</p>
+            <p>Продолжаем развивать культуру ношения премиальных часов в России.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================= -->
+<!-- ОТЗЫВЫ (ШАХМАТНЫЙ ПОРЯДОК) -->
+<!-- ============================================= -->
+<section class="reviews-section container" id="reviews">
+    <h2>Отзывы клиентов</h2>
+
+    <div class="review-row">
+        <img src="images/review-1.jpg" class="review-img" alt="Отзыв Алексея о Rolex">
+        <div class="review-text">
+            <h3>Алексей, Москва</h3>
+            <div class="stars">★★★★★</div>
+            <p>"Покупал Daytona — всё идеально. Проверка, документы, сервис на высшем уровне. 
+                Часы работают безупречно уже более года. Рекомендую!"</p>
+            <p class="review-date">15 января 2024</p>
+        </div>
+    </div>
+
+    <div class="review-row reverse">
+        <div class="review-text">
+            <h3>Илья, Санкт-Петербург</h3>
+            <div class="stars">★★★★★</div>
+            <p>"Очень доволен покупкой Submariner. Менеджер всё подробно рассказал, 
+                помог подобрать модель под мой стиль. Доставка быстрая, упаковка надёжная."</p>
+            <p class="review-date">3 февраля 2024</p>
+        </div>
+        <img src="images/review-2.jpg" class="review-img" alt="Отзыв Ильи о часах Rolex">
+    </div>
+
+    <div class="review-row">
+        <img src="images/review-3.jpg" class="review-img" alt="Отзыв Кирилла о Rolex Store">
+        <div class="review-text">
+            <h3>Кирилл, Екатеринбург</h3>
+            <div class="stars">★★★★★</div>
+            <p>"Самый честный магазин премиальных часов. Прозрачные условия, 
+                полная документация, профессиональная консультация. Буду покупать снова!"</p>
+            <p class="review-date">28 февраля 2024</p>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================= -->
+<!-- КОНТАКТЫ -->
+<!-- ============================================= -->
+<footer class="footer" id="contact">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>ROLEX STORE</h3>
+                <p>Официальный дилер швейцарских часов премиум-класса с полной гарантией и сертификатами подлинности.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Контакты</h3>
+                <p><i class="fas fa-phone"></i> +7 (495) 123-45-67</p>
+                <p><i class="fas fa-envelope"></i> info@rolex-store.ru</p>
+                <p><i class="fas fa-map-marker-alt"></i> Москва, ул. Тверская, 15</p>
+                <p><i class="fas fa-clock"></i> Пн-Пт: 10:00-20:00</p>
+            </div>
+            <div class="footer-section">
+                <h3>Социальные сети</h3>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-telegram"></i> Telegram</a>
+                    <a href="#"><i class="fab fa-instagram"></i> Instagram</a>
+                    <a href="#"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2024 Rolex Store • Все права защищены</p>
+            <p>Telegram для связи: @rolexstore</p>
+        </div>
+    </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

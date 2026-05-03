@@ -1,0 +1,9 @@
+{
+  "name": "ferrari-heritage-hub",
+  "version": "1.0.0",
+  "description": "Static site - Ferrari Heritage Hub",
+  "scripts": {
+    "start": "npx http-server public -p 8080 -c-1"
+  },
+  "devDependencies": {}
+}

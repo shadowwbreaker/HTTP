@@ -1,0 +1,338 @@
+/* Адаптивный дизайн для минималистичной версии */
+
+@media (max-width: 1200px) {
+    .hero-title {
+        font-size: 3rem;
+    }
+    
+    .services-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 992px) {
+    .container {
+        padding: 0 20px;
+    }
+    
+    section {
+        padding: 80px 0;
+    }
+    
+    .hero {
+        padding-top: 140px;
+        padding-bottom: 60px;
+        min-height: auto;
+    }
+    
+    .hero-title {
+        font-size: 2.5rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1.125rem;
+    }
+    
+    .hero-actions {
+        flex-direction: column;
+        gap: 12px;
+    }
+    
+    .hero-actions .btn {
+        width: 100%;
+        text-align: center;
+    }
+    
+    .nav-menu {
+        position: fixed;
+        top: 80px;
+        left: -100%;
+        width: 100%;
+        height: calc(100vh - 80px);
+        background-color: var(--bg-white);
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        padding: 40px 20px;
+        transition: var(--transition);
+        gap: 20px;
+        box-shadow: var(--shadow);
+    }
+    
+    .nav-menu.active {
+        left: 0;
+    }
+    
+    .nav-link {
+        font-size: 1.125rem;
+        padding: 12px 0;
+    }
+    
+    .menu-toggle {
+        display: block;
+    }
+    
+    .menu-toggle.active span:nth-child(1) {
+        transform: rotate(45deg);
+        top: 9px;
+    }
+    
+    .menu-toggle.active span:nth-child(2) {
+        opacity: 0;
+    }
+    
+    .menu-toggle.active span:nth-child(3) {
+        transform: rotate(-45deg);
+        top: 9px;
+    }
+    
+    .nav-contact {
+        display: none;
+    }
+    
+    .about-content,
+    .why-us-content {
+        flex-direction: column;
+        gap: 40px;
+    }
+    
+    .transport-content {
+        max-width: 100%;
+        margin: 0 !important;
+        padding: 40px;
+    }
+    
+    .transport-row::before {
+        background: linear-gradient(90deg, rgba(255,255,255,0.95) 0%, rgba(255,255,255,0.95) 100%) !important;
+    }
+    
+    .fleet-item {
+        flex-direction: column;
+        gap: 40px;
+        margin-bottom: 60px;
+    }
+    
+    .fleet-item.reverse {
+        flex-direction: column;
+    }
+    
+    .about-stats {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+    
+    .contact-wrapper {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    
+    .footer-links {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+    
+    .services-cards {
+        grid-template-columns: 1fr;
+        max-width: 500px;
+    }
+    
+    .truck-content {
+        max-width: 100%;
+        margin: 0 !important;
+        padding: 40px;
+    }
+}
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2.25rem;
+    }
+    
+    h2 {
+        font-size: 1.875rem;
+    }
+    
+    .hero-title {
+        font-size: 2rem;
+    }
+    
+    .section-title {
+        font-size: 1.75rem;
+    }
+    
+    .section-subtitle {
+        font-size: 1rem;
+        margin-bottom: 2rem;
+    }
+    
+    .cases-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .about-stats {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    
+    .stat-number {
+        font-size: 2.5rem;
+    }
+    
+    .contact-form {
+        padding: 24px;
+    }
+    
+    .social-buttons {
+        flex-direction: column;
+    }
+    
+    .social-btn {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .footer-links {
+        grid-template-columns: 1fr;
+    }
+    
+    .transport-content h3,
+    .fleet-text h3,
+    .truck-content h3 {
+        font-size: 1.5rem;
+    }
+    
+    .transport-content p,
+    .fleet-text p,
+    .why-us-text p,
+    .about-text p,
+    .truck-content p {
+        font-size: 1rem;
+    }
+    
+    .benefit-item {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .benefit-number {
+        min-width: auto;
+        font-size: 2rem;
+    }
+    
+    .truck-specs {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 576px) {
+    .container {
+        padding: 0 16px;
+    }
+    
+    section {
+        padding: 60px 0;
+    }
+    
+    .hero {
+        padding-top: 120px;
+        padding-bottom: 40px;
+    }
+    
+    .hero-title {
+        font-size: 1.75rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1rem;
+    }
+    
+    .btn {
+        padding: 12px 24px;
+        font-size: 0.95rem;
+    }
+    
+    .feature-item {
+        font-size: 0.9rem;
+        padding: 8px 16px;
+    }
+    
+    .service-card {
+        padding: 30px 20px;
+    }
+    
+    .transport-row {
+        min-height: 400px;
+    }
+    
+    .transport-content {
+        padding: 30px 20px;
+    }
+    
+    .case-image,
+    .truck-section {
+        min-height: 300px;
+    }
+    
+    .contact-details {
+        gap: 24px;
+    }
+    
+    .contact-item {
+        gap: 16px;
+    }
+    
+    .contact-icon {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .contact-icon i {
+        font-size: 1.125rem;
+    }
+    
+    .detail {
+        flex-direction: column;
+        gap: 4px;
+    }
+    
+    .detail-value {
+        text-align: left;
+        max-width: 100%;
+    }
+    
+    .fleet-specs .spec {
+        flex-direction: column;
+        gap: 4px;
+    }
+    
+    .fleet-specs .spec-label {
+        min-width: auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .logo-text {
+        font-size: 1.25rem;
+    }
+    
+    .hero-title {
+        font-size: 1.5rem;
+    }
+    
+    .transport-row {
+        min-height: 350px;
+    }
+    
+    .image-placeholder {
+        padding: 30px 20px;
+    }
+    
+    .image-placeholder i {
+        font-size: 3rem;
+    }
+}

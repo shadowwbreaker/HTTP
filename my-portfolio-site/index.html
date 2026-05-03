@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cosmic Crafts | Космические изделия ручной работы</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Анимированный фон с чёрным фоном и фото -->
+    <div class="cosmic-background">
+        <div class="stars"></div>
+        <div class="stars2"></div>
+        <div class="stars3"></div>
+        <div class="nebula"></div>
+    </div>
+
+    <!-- Шапка (Header) -->
+    <header class="header">
+        <div class="container header__container">
+            <a href="#" class="logo">
+                <span class="logo__glow">Cosmic</span>Crafts
+            </a>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li><a href="#home" class="nav__link"><span class="nav__number">01</span>Главная</a></li>
+                    <li><a href="#about" class="nav__link"><span class="nav__number">02</span>Философия</a></li>
+                    <li><a href="#portfolio" class="nav__link"><span class="nav__number">03</span>Портфолио</a></li>
+                    <li><a href="#process" class="nav__link"><span class="nav__number">04</span>Процесс</a></li>
+                    <li><a href="#contact" class="nav__link"><span class="nav__number">05</span>Контакты</a></li>
+                </ul>
+            </nav>
+            <a href="#contact" class="cta-button cta-button--header">
+                <span class="button__glow"></span>
+                Заказать
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Герой-секция (Hero Section) -->
+        <section id="home" class="hero">
+            <div class="hero__particles" id="particles-js"></div>
+            <div class="container hero__container">
+                <div class="hero__badge">
+                    <span>🚀 Исследуй космос творчества</span>
+                </div>
+                <h1 class="hero__title">
+                    <span class="title__line">Создаю вселенную</span>
+                    <span class="title__line title__line--accent">в каждом изделии</span>
+                </h1>
+                <p class="hero__subtitle">Уникальные космические изделия, вдохновлённые бесконечностью вселенной и тайнами далёких галактик.</p>
+                <div class="hero__actions">
+                    <a href="#portfolio" class="cta-button cta-button--hero">
+                        <span class="button__glow"></span>
+                        Исследовать коллекцию
+                    </a>
+                    <a href="#about" class="cta-button cta-button--secondary">
+                        Узнать больше
+                    </a>
+                </div>
+                <div class="hero__scroll">
+                    <div class="scroll__indicator"></div>
+                    <span>Прокрутите вниз</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Анимированный разделитель - ИСПРАВЛЕННЫЙ -->
+        <section class="divider" data-text="COSMIC CRAFTS">
+            <div class="divider__content">
+                <span class="divider__text">COSMIC CRAFTS</span>
+                <span class="divider__text">COSMIC CRAFTS</span>
+                <span class="divider__text">COSMIC CRAFTS</span>
+            </div>
+        </section>
+
+        <!-- Секция "Обо мне" -->
+        <section id="about" class="about">
+            <div class="container about__container">
+                <div class="about__image">
+                    <div class="image__frame">
+                        <img src="images/about-photo.jpg" alt="Автор портфолио">
+                        <div class="image__glow"></div>
+                    </div>
+                    <div class="about__stats">
+                        <div class="stat">
+                            <div class="stat__number">50+</div>
+                            <div class="stat__label">Космических проектов</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat__number">3</div>
+                            <div class="stat__label">Года в космосе</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about__content">
+                    <div class="section__header">
+                        <div class="section__badge">Философия</div>
+                        <h2 class="section-title">Исследую границы<br>космоса и творчества</h2>
+                    </div>
+                    <p>Каждое моё изделие — это портал в другую вселенную. Я черпаю вдохновение в глубинах космоса, туманностях, звёздных скоплениях и загадках чёрных дыр.</p>
+                    <p>Использую инновационные материалы и технологии, чтобы создавать произведения, которые будто прибыли к нам из далёкого будущего или параллельной реальности.</p>
+                    <div class="about__features">
+                        <div class="feature">
+                            <div class="feature__icon">🌌</div>
+                            <div class="feature__content">
+                                <h4>Глубокий космос</h4>
+                                <p>Вдохновляемся туманностями и галактиками</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature__icon">⚡</div>
+                            <div class="feature__content">
+                                <h4>Инновации</h4>
+                                <p>Современные материалы и технологии</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ещё один разделитель - ИСПРАВЛЕННЫЙ -->
+        <section class="divider" data-text="GALACTIC COLLECTION">
+            <div class="divider__content">
+                <span class="divider__text">GALACTIC COLLECTION</span>
+                <span class="divider__text">GALACTIC COLLECTION</span>
+                <span class="divider__text">GALACTIC COLLECTION</span>
+            </div>
+        </section>
+
+        <!-- Секция Портфолио -->
+        <section id="portfolio" class="portfolio">
+            <div class="container">
+                <div class="section__header">
+                    <div class="section__badge">Портфолио</div>
+                    <h2 class="section-title">Галактическая коллекция</h2>
+                    <p class="section-subtitle">Каждое изделие — уникальный артефакт из другой звёздной системы</p>
+                </div>
+
+                <div class="portfolio-grid">
+                    <!-- Карточка товара 1 -->
+                    <article class="portfolio-item">
+                        <div class="portfolio-item__image-wrapper">
+                            <img src="images/portfolio/item1.jpg" alt="Космический шлем 'Туманность'" class="portfolio-item__image">
+                            <div class="portfolio-item__overlay">
+                                <div class="item__badge">Бестселлер</div>
+                                <button class="portfolio-item__view-btn" data-id="1">
+                                    <span class="btn__glow"></span>
+                                    Исследовать артефакт
+                                </button>
+                            </div>
+                        </div>
+                        <div class="portfolio-item__info">
+                            <div class="item__meta">
+                                <span class="item__category">Космический шлем</span>
+                                <span class="item__year">2024</span>
+                            </div>
+                            <h3 class="portfolio-item__title">"Туманность Ориона"</h3>
+                            <p class="portfolio-item__description">Шлем исследователя дальнего космоса с системой дополненной реальности</p>
+                            <div class="portfolio-item__footer">
+                                <p class="portfolio-item__price">127,500 руб.</p>
+                                <div class="item__rating">
+                                    ⭐⭐⭐⭐⭐ <span>4.9</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Карточка товара 2 -->
+                    <article class="portfolio-item">
+                        <div class="portfolio-item__image-wrapper">
+                            <img src="images/portfolio/item2.jpg" alt="Планетарий 'Андромеда'" class="portfolio-item__image">
+                            <div class="portfolio-item__overlay">
+                                <div class="item__badge item__badge--new">Новинка</div>
+                                <button class="portfolio-item__view-btn" data-id="2">
+                                    <span class="btn__glow"></span>
+                                    Исследовать артефакт
+                                </button>
+                            </div>
+                        </div>
+                        <div class="portfolio-item__info">
+                            <div class="item__meta">
+                                <span class="item__category">Планетарий</span>
+                                <span class="item__year">2024</span>
+                            </div>
+                            <h3 class="portfolio-item__title">"Галактика Андромеда"</h3>
+                            <p class="portfolio-item__description">Персональный планетарий с проекцией 5 миллиардов звёзд</p>
+                            <div class="portfolio-item__footer">
+                                <p class="portfolio-item__price">89,700 руб.</p>
+                                <div class="item__rating">
+                                    ⭐⭐⭐⭐⭐ <span>5.0</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Карточка товара 3 -->
+                    <article class="portfolio-item">
+                        <div class="portfolio-item__image-wrapper">
+                            <img src="images/portfolio/item3.jpg" alt="Телескоп 'Хаббл'" class="portfolio-item__image">
+                            <div class="portfolio-item__overlay">
+                                <button class="portfolio-item__view-btn" data-id="3">
+                                    <span class="btn__glow"></span>
+                                    Исследовать артефакт
+                                </button>
+                            </div>
+                        </div>
+                        <div class="portfolio-item__info">
+                            <div class="item__meta">
+                                <span class="item__category">Телескоп</span>
+                                <span class="item__year">2024</span>
+                            </div>
+                            <h3 class="portfolio-item__title">"Телескоп Хаббл"</h3>
+                            <p class="portfolio-item__description">Профессиональный телескоп с AI-наведением на экзопланеты</p>
+                            <div class="portfolio-item__footer">
+                                <p class="portfolio-item__price">156,300 руб.</p>
+                                <div class="item__rating">
+                                    ⭐⭐⭐⭐ <span>4.7</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="portfolio__cta">
+                    <p>Не нашли нужный артефакт? Мы создадим его специально для вас!</p>
+                    <a href="#contact" class="cta-button cta-button--outline">
+                        <span class="button__glow"></span>
+                        Заказать кастомный проект
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Разделитель перед процессом - ИСПРАВЛЕННЫЙ -->
+        <section class="divider" data-text="CREATION PROCESS">
+            <div class="divider__content">
+                <span class="divider__text">CREATION PROCESS</span>
+                <span class="divider__text">CREATION PROCESS</span>
+                <span class="divider__text">CREATION PROCESS</span>
+            </div>
+        </section>
+
+        <!-- Секция "Процесс работы" -->
+        <section id="process" class="process">
+            <div class="container">
+                <div class="section__header">
+                    <div class="section__badge">Процесс</div>
+                    <h2 class="section-title">Путь создания космического артефакта</h2>
+                </div>
+
+                <div class="process-steps">
+                    <div class="process-step">
+                        <div class="process-step__number">
+                            <span>01</span>
+                            <div class="number__glow"></div>
+                        </div>
+                        <div class="process-step__content">
+                            <h3>Космическое исследование</h3>
+                            <p>Изучаем ваши потребности и погружаемся в исследование космической тематики. Определяем концепцию будущего артефакта.</p>
+                        </div>
+                        <div class="process-step__decoration">🚀</div>
+                    </div>
+
+                    <div class="process-step">
+                        <div class="process-step__number">
+                            <span>02</span>
+                            <div class="number__glow"></div>
+                        </div>
+                        <div class="process-step__content">
+                            <h3>Звёздное проектирование</h3>
+                            <p>Создаём 3D-модель и прототип. Прорабатываем каждую деталь с учётом эргономики и космической эстетики.</p>
+                        </div>
+                        <div class="process-step__decoration">✨</div>
+                    </div>
+
+                    <div class="process-step">
+                        <div class="process-step__number">
+                            <span>03</span>
+                            <div class="number__glow"></div>
+                        </div>
+                        <div class="process-step__content">
+                            <h3>Галактическое производство</h3>
+                            <p>Используем передовые технологии: 3D-печать, лазерную резку, умные материалы. Каждый этап контролируется.</p>
+                        </div>
+                        <div class="process-step__decoration">🛸</div>
+                    </div>
+
+                    <div class="process-step">
+                        <div class="process-step__number">
+                            <span>04</span>
+                            <div class="number__glow"></div>
+                        </div>
+                        <div class="process-step__content">
+                            <h3>Запуск в космос</h3>
+                            <p>Тщательная проверка, упаковка в специальный кейс и отправка к вам. Ваш космический артефакт готов к миссии!</p>
+                        </div>
+                        <div class="process-step__decoration">🌠</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция CTA -->
+        <section id="contact" class="cta">
+            <div class="container">
+                <div class="cta__content">
+                    <div class="section__header">
+                        <div class="section__badge">Контакты</div>
+                        <h2 class="section-title">Готовы к космическому путешествию?</h2>
+                        <p class="section-subtitle">Оставьте заявку, и мы создадим для вас уникальный артефакт из глубин вселенной</p>
+                    </div>
+                    
+                    <div class="contact__wrapper">
+                        <form class="contact-form">
+                            <div class="form__row">
+                                <div class="form-group">
+                                    <label for="name">Ваше имя</label>
+                                    <input type="text" id="name" name="name" placeholder="Как к вам обращаться?" required>
+                                    <div class="input__glow"></div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Космическая почта</label>
+                                    <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                                    <div class="input__glow"></div>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="project">Тип проекта</label>
+                                <select id="project" name="project">
+                                    <option value="">Выберите тип артефакта</option>
+                                    <option value="cosmic-helmet">Космический шлем</option>
+                                    <option value="planetarium">Планетарий</option>
+                                    <option value="telescope">Телескоп</option>
+                                    <option value="other">Другое</option>
+                                </select>
+                                <div class="input__glow"></div>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Сообщение для космического инженера</label>
+                                <textarea id="message" name="message" placeholder="Опишите вашу идею или задайте вопрос..." rows="5"></textarea>
+                                <div class="input__glow"></div>
+                            </div>
+                            <button type="submit" class="cta-button cta-button--large">
+                                <span class="button__glow"></span>
+                                Отправить в космос
+                            </button>
+                        </form>
+
+                        <div class="contact__info">
+                            <div class="info__card">
+                                <h4>📡 Космическая связь</h4>
+                                <p>Email: contact@cosmic-crafts.ru</p>
+                                <p>Телеграм: @cosmic_crafts</p>
+                                <p>Частоты: 24/7</p>
+                            </div>
+                            <div class="info__card">
+                                <h4>🛰️ Координаты</h4>
+                                <p>Время ответа: 1-2 земных часа</p>
+                                <p>Доставка: по всей галактике</p>
+                                <p>Гарантия: 1 световой год</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Подвал -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__info">
+                    <div class="logo">
+                        <span class="logo__glow">Cosmic</span>Crafts
+                    </div>
+                    <p>Создаём космические артефакты, которые переносят в другие вселенные. Исследуем границы возможного.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <span class="social__icon">🪐</span>
+                            <span>Orbit</span>
+                        </a>
+                        <a href="#" class="social-link">
+                            <span class="social__icon">🌌</span>
+                            <span>Nebula</span>
+                        </a>
+                        <a href="#" class="social-link">
+                            <span class="social__icon">🛸</span>
+                            <span>UFO</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer__nav">
+                    <h4>Навигация</h4>
+                    <ul>
+                        <li><a href="#home">🚀 Главная</a></li>
+                        <li><a href="#about">🌠 Философия</a></li>
+                        <li><a href="#portfolio">🛰️ Портфолио</a></li>
+                        <li><a href="#process">✨ Процесс</a></li>
+                        <li><a href="#contact">📡 Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer__contact">
+                    <h4>Космические координаты</h4>
+                    <div class="contact-item">
+                        <span class="contact__icon">📧</span>
+                        <span>contact@cosmic-crafts.ru</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact__icon">📱</span>
+                        <span>+7 (999) 123-45-67</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact__icon">🕒</span>
+                        <span>24/7 по земному времени</span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2024 Cosmic Crafts. Вселенная прав защищена.</p>
+                <p>Сделано с ♥ на планете Земля</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальное окно для быстрого просмотра -->
+    <div id="modal" class="modal">
+        <div class="modal__content">
+            <span class="modal__close">&times;</span>
+            <div class="modal__body">
+                <!-- Контент модального окна подгружается через JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- ПОДКЛЮЧЕНИЕ БИБЛИОТЕК И СКРИПТОВ -->
+    <!-- Сначала подключаем particles.js через CDN -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    
+    <!-- Затем ваш основной скрипт -->
+    <script src="js/script.js"></script>
+</body>
+</html>
